@@ -1,0 +1,11 @@
+# 中间结果（可由 analysis/ 脚本重新生成）
+work/wikipali/cache/
+work/wikipali/samples/
+work/match_hits.tsv
+work/diff/
+work/q_alt.tsv
+work/screenshot_match.v1.tsv
+work/report_tables/
+work/*.log
+work/wikipali/chapter-channels/
+__pycache__/
