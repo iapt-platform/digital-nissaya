@@ -1,7 +1,7 @@
 """汇总推断 bio / palimyanmarpitaka 基础本 / WikiPali channel 的版本名。
 
 证据链：
-  1. 截图（nissaya-app manifest 版本名）→ palimyanmarpitaka 带标签本子：验证网站版本标签可信
+  1. 截图（nissaya-app manifest 版本名）→ palimyanmarpitaka 带标签本子：验证 palimyanmarpitaka 版本标签可信
      （reports/screenshot_match.tsv）。
   2. 无标签文本（bio 文件、pmp 基础本）↔ 全部带标签本子 的全文包含度（20-gram 哈希抽样；
      20 字连续串必然跨入缅文释文，不同版本即使共用巴利原文也很难重合），
@@ -9,7 +9,7 @@
         同一版本       s1 ≥ 0.4 且 s1 - s2 ≥ 0.15
         很可能同一版本 s1 ≥ 0.3 且 s1 - s2 ≥ 0.1
         相近版本(存疑) 0.15 ≤ s1 < 0.3（释文措辞多处相同但非同一本，如修订本/同系传本）
-        未匹配         s1 < 0.15（网站没有该版本）
+        未匹配         s1 < 0.15（palimyanmarpitaka 没有该版本）
      分数取 max(A⊂B, B⊂A)（分册不同时单向包含度更有意义）。
   3. WikiPali channel 样本（reports/wikipali_vs_corpus.tsv）：最佳匹配若为带标签本子则取其标签；
      若为 bio / 基础本，则沿用 2 的推断结果。
@@ -136,7 +136,7 @@ def main():
         f.write("channel\tchannel名\tbook\tpara\t书名\tprogress\t样本章节数\t最佳匹配\t包含度\t次佳匹配\t包含度2\t推断版本\t推断依据\t置信度\n")
         for k, xs in sorted(grp.items(), key=lambda kv: (int(kv[0][1]), int(kv[0][2]))):
             xs.sort(key=lambda x: int(x["名次"]))
-            # 旧版 html-nissaya 是网站基础本的早期下载，不作为推断依据
+            # 旧版 html-nissaya 是 palimyanmarpitaka 基础本的早期下载，不作为推断依据
             xs = [x for x in xs if not x["文件"].startswith("html-nissaya/")] or xs
             b1 = xs[0]
             b2 = next((x for x in xs[1:] if x["文件"] != b1["文件"]), None)

@@ -1,0 +1,5276 @@
+[
+  {
+    "id": 1678,
+    "book": 1,
+    "paragraph": 2,
+    "title": "namakkārapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 1,
+    "pcd_book_id": 1,
+    "toc": "Namakkārapāḷi",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "namakkāra",
+      "namakkārapāḷi"
+    ],
+    "related_name": "NK"
+  },
+  {
+    "id": 1679,
+    "book": 1,
+    "paragraph": 159,
+    "title": "namakkāraṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 2,
+    "pcd_book_id": 2,
+    "toc": "Namakkāraṭīkā",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "namakkāra",
+      "namakkāraṭīkā",
+      "ṭīkā"
+    ],
+    "related_name": "NK"
+  },
+  {
+    "id": 1680,
+    "book": 2,
+    "paragraph": 2,
+    "title": "mahāpaṇāmapāṭha",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 3,
+    "pcd_book_id": 3,
+    "toc": "Mahāpaṇāmapāṭha",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "mahāpaṇāmapāṭha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1681,
+    "book": 2,
+    "paragraph": 428,
+    "title": "tigumbacetiya thomanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 4,
+    "pcd_book_id": 4,
+    "toc": "Tigumbacetiya thomanā",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "mahāpaṇāmapāṭha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1682,
+    "book": 2,
+    "paragraph": 479,
+    "title": "vāsamālinīkya",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 5,
+    "pcd_book_id": 5,
+    "toc": "Vāsamālinīkya",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "mahāpaṇāmapāṭha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1683,
+    "book": 3,
+    "paragraph": 2,
+    "title": "lakkhaṇāto",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 6,
+    "pcd_book_id": 6,
+    "toc": "Lakkhaṇāto",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "lakkhaṇāto"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1684,
+    "book": 4,
+    "paragraph": 2,
+    "title": "suttavandanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 7,
+    "pcd_book_id": 7,
+    "toc": "Suttavandanā",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "suttavandanā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1685,
+    "book": 5,
+    "paragraph": 2,
+    "title": "jinālaṅkāra",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 8,
+    "pcd_book_id": 8,
+    "toc": "Jinālaṅkāra",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "jinālaṅkāra"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1686,
+    "book": 6,
+    "paragraph": 2,
+    "title": "kamalāñjali",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 9,
+    "pcd_book_id": 9,
+    "toc": "Kamalāñjali",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "kamalāñjali"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1687,
+    "book": 7,
+    "paragraph": 2,
+    "title": "pajjamadhu",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 10,
+    "pcd_book_id": 10,
+    "toc": "Pajjamadhu",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "pajjamadhu"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1688,
+    "book": 8,
+    "paragraph": 2,
+    "title": "buddhaguṇagāthāvalī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 11,
+    "pcd_book_id": 11,
+    "toc": "Buddhaguṇagāthāvalī",
+    "tags": [
+      "añña",
+      "buddha-vandanā ganthasaṅgaha",
+      "buddhaguṇagāthāvalī"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1689,
+    "book": 9,
+    "paragraph": 2,
+    "title": "abhidhānappadīpikāṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 12,
+    "pcd_book_id": 12,
+    "toc": "Abhidhānappadīpikāṭīkā",
+    "tags": [
+      "abhidhānappadīpikā",
+      "abhidhānappadīpikāṭīkā",
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti"
+    ],
+    "related_name": "dict"
+  },
+  {
+    "id": 1690,
+    "book": 10,
+    "paragraph": 2,
+    "title": "subodhālaṅkāro",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 13,
+    "pcd_book_id": 13,
+    "toc": "Subodhālaṅkāro",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti",
+      "subodhālaṅkāra"
+    ],
+    "related_name": "subo"
+  },
+  {
+    "id": 1691,
+    "book": 11,
+    "paragraph": 2,
+    "title": "subodhālaṅkāraṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 14,
+    "pcd_book_id": 14,
+    "toc": "Subodhālaṅkāraṭīkā",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti",
+      "subodhālaṅkāra",
+      "subodhālaṅkāraṭīkā"
+    ],
+    "related_name": "subo"
+  },
+  {
+    "id": 1692,
+    "book": 12,
+    "paragraph": 2,
+    "title": "bālāvatāra",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 15,
+    "pcd_book_id": 15,
+    "toc": "Bālāvatāra",
+    "tags": [
+      "avatāra",
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "bālāvatāra",
+      "nirutti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1693,
+    "book": 13,
+    "paragraph": 2,
+    "title": "moggallānasuttapāṭho",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 16,
+    "pcd_book_id": 16,
+    "toc": "Moggallānasuttapāṭho",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "moggallānasuttapāṭha",
+      "nirutti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1694,
+    "book": 13,
+    "paragraph": 1105,
+    "title": "moggallānabyākaraṇaṃ",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 17,
+    "pcd_book_id": 17,
+    "toc": "Moggallānabyākaraṇaṃ",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "moggallānabyākaraṇa",
+      "nirutti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1695,
+    "book": 14,
+    "paragraph": 2,
+    "title": "kaccāyanabyākaraṇaṃ",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 18,
+    "pcd_book_id": 18,
+    "toc": "Kaccāyanabyākaraṇaṃ",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "kaccāyanabyākaraṇa",
+      "nirutti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1696,
+    "book": 14,
+    "paragraph": 715,
+    "title": "mahākaccāyanasaddāpāṭha",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 19,
+    "pcd_book_id": 19,
+    "toc": "Mahākaccāyanasaddāpāṭha",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "kaccāyanabyākaraṇa",
+      "nirutti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1697,
+    "book": 15,
+    "paragraph": 2,
+    "title": "saddanītippakaraṇaṃ (padamālā)",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 20,
+    "pcd_book_id": 20,
+    "toc": "Saddanītippakaraṇaṃ (padamālā)",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti",
+      "padamālā",
+      "saddanītippakaraṇa"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1698,
+    "book": 16,
+    "paragraph": 2,
+    "title": "saddanītippakaraṇaṃ (dhātumālā)",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 21,
+    "pcd_book_id": 21,
+    "toc": "Saddanītippakaraṇaṃ (dhātumālā)",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "dhātumālā",
+      "nirutti",
+      "saddanītippakaraṇa"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1699,
+    "book": 17,
+    "paragraph": 2,
+    "title": "padarūpasiddhi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 22,
+    "pcd_book_id": 22,
+    "toc": "Padarūpasiddhi",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti",
+      "padarūpasiddhi"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1700,
+    "book": 18,
+    "paragraph": 2,
+    "title": "moggallāna-pañcikā-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 23,
+    "pcd_book_id": 23,
+    "toc": "Moggallāna pañcikā ṭīkā",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "moggallāna pañcikā ṭīkā",
+      "nirutti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1701,
+    "book": 19,
+    "paragraph": 2,
+    "title": "payogasiddhipāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 24,
+    "pcd_book_id": 24,
+    "toc": "Payogasiddhipāḷi",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti",
+      "payogasiddhipāḷi"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1702,
+    "book": 20,
+    "paragraph": 2,
+    "title": "vuttodayaṃ",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 25,
+    "pcd_book_id": 25,
+    "toc": "Vuttodayaṃ",
+    "tags": [
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti",
+      "vuttodaya"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1703,
+    "book": 21,
+    "paragraph": 2,
+    "title": "abhidhānappadīpikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 26,
+    "pcd_book_id": 26,
+    "toc": "Abhidhānappadīpikā",
+    "tags": [
+      "abhidhānappadīpikā",
+      "añña",
+      "byākaraṇa ganthasaṅgaha",
+      "nirutti"
+    ],
+    "related_name": "dict"
+  },
+  {
+    "id": 1704,
+    "book": 22,
+    "paragraph": 2,
+    "title": "niruttidīpanīpāṭha",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 27,
+    "pcd_book_id": 27,
+    "toc": "Niruttidīpanīpāṭha",
+    "tags": [
+      "añña",
+      "leḍī sayādo",
+      "nirutti",
+      "niruttidīpanīpāṭha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1705,
+    "book": 23,
+    "paragraph": 2,
+    "title": "paramatthadīpanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 28,
+    "pcd_book_id": 28,
+    "toc": "Paramatthadīpanī",
+    "tags": [
+      "abhidhamma",
+      "abhidhammatthasaṅgaha",
+      "añña",
+      "leḍī sayādo",
+      "paramatthadīpanī"
+    ],
+    "related_name": "abhi9"
+  },
+  {
+    "id": 1706,
+    "book": 24,
+    "paragraph": 2,
+    "title": "anudīpanīpāṭha",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 29,
+    "pcd_book_id": 29,
+    "toc": "Anudīpanīpāṭha",
+    "tags": [
+      "abhidhamma",
+      "abhidhammatthasaṅgaha",
+      "anudīpanīpāṭha",
+      "añña",
+      "leḍī sayādo"
+    ],
+    "related_name": "abhi9"
+  },
+  {
+    "id": 1707,
+    "book": 25,
+    "paragraph": 2,
+    "title": "paṭṭhānuddesa dīpanīpāṭha",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 30,
+    "pcd_book_id": 30,
+    "toc": "Paṭṭhānuddesa dīpanīpāṭha",
+    "tags": [
+      "abhidhamma",
+      "añña",
+      "leḍī sayādo",
+      "paṭṭhāna",
+      "paṭṭhānuddesa dīpanīpāṭha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1708,
+    "book": 26,
+    "paragraph": 2,
+    "title": "caturārakkhadīpanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 31,
+    "pcd_book_id": 31,
+    "toc": "Caturārakkhadīpanī",
+    "tags": [
+      "añña",
+      "caturārakkhadīpanī",
+      "dīpanī",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1709,
+    "book": 27,
+    "paragraph": 2,
+    "title": "kavidappaṇanīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 32,
+    "pcd_book_id": 32,
+    "toc": "Kavidappaṇanīti",
+    "tags": [
+      "añña",
+      "kavidappaṇanīti",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1710,
+    "book": 28,
+    "paragraph": 2,
+    "title": "nītimañjarī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 33,
+    "pcd_book_id": 33,
+    "toc": "Nītimañjarī",
+    "tags": [
+      "añña",
+      "nīti-ganthasaṅgaha",
+      "nītimañjarī"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1711,
+    "book": 29,
+    "paragraph": 2,
+    "title": "dhammanīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 34,
+    "pcd_book_id": 34,
+    "toc": "Dhammanīti",
+    "tags": [
+      "añña",
+      "dhammanīti",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1712,
+    "book": 30,
+    "paragraph": 2,
+    "title": "mahārahanīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 35,
+    "pcd_book_id": 35,
+    "toc": "Mahārahanīti",
+    "tags": [
+      "añña",
+      "mahārahanīti",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1713,
+    "book": 31,
+    "paragraph": 2,
+    "title": "lokanīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 36,
+    "pcd_book_id": 36,
+    "toc": "Lokanīti",
+    "tags": [
+      "añña",
+      "lokanīti",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1714,
+    "book": 32,
+    "paragraph": 2,
+    "title": "suttantanīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 37,
+    "pcd_book_id": 37,
+    "toc": "Suttantanīti",
+    "tags": [
+      "añña",
+      "nīti-ganthasaṅgaha",
+      "suttantanīti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1715,
+    "book": 32,
+    "paragraph": 134,
+    "title": "vasalasutta",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 38,
+    "pcd_book_id": 38,
+    "toc": "Vasalasutta",
+    "tags": [
+      "añña",
+      "nīti-ganthasaṅgaha",
+      "suttantanīti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1716,
+    "book": 33,
+    "paragraph": 2,
+    "title": "sūrassatīnīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 39,
+    "pcd_book_id": 39,
+    "toc": "Sūrassatīnīti",
+    "tags": [
+      "añña",
+      "nīti-ganthasaṅgaha",
+      "sūrassatīnīti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1717,
+    "book": 34,
+    "paragraph": 2,
+    "title": "cāṇakyanītipāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 40,
+    "pcd_book_id": 40,
+    "toc": "Cāṇakyanītipāḷi",
+    "tags": [
+      "añña",
+      "cāṇakyanītipāḷi",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1718,
+    "book": 35,
+    "paragraph": 2,
+    "title": "naradakkhadīpanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 41,
+    "pcd_book_id": 41,
+    "toc": "Naradakkhadīpanī",
+    "tags": [
+      "añña",
+      "naradakkhadīpanī",
+      "nīti-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1719,
+    "book": 36,
+    "paragraph": 2,
+    "title": "rasavāhinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 42,
+    "pcd_book_id": 42,
+    "toc": "Rasavāhinī",
+    "tags": [
+      "añña",
+      "pakiṇṇaka-ganthasaṅgaha",
+      "rasavāhinī"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1720,
+    "book": 37,
+    "paragraph": 2,
+    "title": "sīmavisodhanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 43,
+    "pcd_book_id": 43,
+    "toc": "Sīmavisodhanī",
+    "tags": [
+      "añña",
+      "pakiṇṇaka",
+      "pakiṇṇaka-ganthasaṅgaha",
+      "sīmavisodhanī"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1721,
+    "book": 38,
+    "paragraph": 2,
+    "title": "vessantarāgīti",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 44,
+    "pcd_book_id": 44,
+    "toc": "Vessantarāgīti",
+    "tags": [
+      "añña",
+      "pakiṇṇaka-ganthasaṅgaha",
+      "vessantarāgīti"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1722,
+    "book": 39,
+    "paragraph": 3,
+    "title": "(saṅgayana-puccha vissajjanā) dīghanikāye",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 45,
+    "pcd_book_id": 45,
+    "toc": "(saṅgayana-puccha vissajjanā) Dīghanikāye",
+    "tags": [
+      "añña",
+      "dīghanikāya",
+      "saṅgayana-puccha vissajjanā",
+      "sutta"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1723,
+    "book": 40,
+    "paragraph": 3,
+    "title": "(saṅgayana-puccha vissajjanā) majjhimanikāya",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 46,
+    "pcd_book_id": 46,
+    "toc": "(saṅgayana-puccha vissajjanā) Majjhimanikāya",
+    "tags": [
+      "añña",
+      "majjhimanikāya",
+      "saṅgayana-puccha vissajjanā",
+      "sutta"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1724,
+    "book": 41,
+    "paragraph": 3,
+    "title": "(saṅgayana-puccha vissajjanā) saṃyuttanikāye",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 47,
+    "pcd_book_id": 47,
+    "toc": "(saṅgayana-puccha vissajjanā) Saṃyuttanikāye",
+    "tags": [
+      "añña",
+      "saṃyuttanikāya",
+      "saṅgayana-puccha vissajjanā",
+      "sutta"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1725,
+    "book": 42,
+    "paragraph": 3,
+    "title": "(saṅgayana-puccha vissajjanā) aṅguttaranikāye",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 48,
+    "pcd_book_id": 48,
+    "toc": "(saṅgayana-puccha vissajjanā) Aṅguttaranikāye",
+    "tags": [
+      "añña",
+      "aṅguttaranikāya",
+      "saṅgayana-puccha vissajjanā",
+      "sutta"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1726,
+    "book": 43,
+    "paragraph": 2,
+    "title": "(saṅgayana-puccha vissajjanā) vinayapiṭaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 49,
+    "pcd_book_id": 49,
+    "toc": "(saṅgayana-puccha vissajjanā) Vinayapiṭaka",
+    "tags": [
+      "añña",
+      "saṅgayana-puccha vissajjanā",
+      "vinaya",
+      "vinayapiṭaka"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1727,
+    "book": 44,
+    "paragraph": 2,
+    "title": "(saṅgayana-puccha vissajjanā) abhidhammapiṭaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 50,
+    "pcd_book_id": 50,
+    "toc": "(saṅgayana-puccha vissajjanā) Abhidhammapiṭaka",
+    "tags": [
+      "abhidhamma",
+      "abhidhammapiṭaka",
+      "añña",
+      "saṅgayana-puccha vissajjanā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1728,
+    "book": 45,
+    "paragraph": 2,
+    "title": "(saṅgayana-puccha vissajjanā) aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 51,
+    "pcd_book_id": 51,
+    "toc": "(saṅgayana-puccha vissajjanā) Aṭṭhakathā",
+    "tags": [
+      "añña",
+      "aṭṭhakathā",
+      "saṅgayana-puccha vissajjanā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1729,
+    "book": 46,
+    "paragraph": 1,
+    "title": "milidaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 52,
+    "pcd_book_id": 52,
+    "toc": "Milidaṭīkā",
+    "tags": [
+      "añña",
+      "khuddakanikāya",
+      "milidaṭīkā",
+      "milindapañha",
+      "sihaḷa-ganthasaṅgaha",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "kn18"
+  },
+  {
+    "id": 1730,
+    "book": 47,
+    "paragraph": 1,
+    "title": "padamañjarī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 53,
+    "pcd_book_id": 53,
+    "toc": "Padamañjarī ",
+    "tags": [
+      "añña",
+      "nirutti",
+      "padamañjarī",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1731,
+    "book": 48,
+    "paragraph": 1,
+    "title": "padasādhanaṃ",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 54,
+    "pcd_book_id": 54,
+    "toc": "Padasādhanaṃ ",
+    "tags": [
+      "añña",
+      "nirutti",
+      "padasādhana",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1732,
+    "book": 49,
+    "paragraph": 1,
+    "title": "saddabindu pakaraṇaṃ",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 55,
+    "pcd_book_id": 55,
+    "toc": "Saddabindu pakaraṇaṃ",
+    "tags": [
+      "añña",
+      "nirutti",
+      "saddabindupakaraṇa",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1733,
+    "book": 50,
+    "paragraph": 1,
+    "title": "kaccāyana  dhātu mañjūsā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 56,
+    "pcd_book_id": 56,
+    "toc": "Kaccāyana  dhātu mañjūsā",
+    "tags": [
+      "añña",
+      "kaccāyana",
+      "kaccāyanadhātumañjūsā",
+      "nirutti",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1734,
+    "book": 51,
+    "paragraph": 1,
+    "title": "samantakūṭavaṇṇanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 57,
+    "pcd_book_id": 57,
+    "toc": "Samantakūṭavaṇṇanā ",
+    "tags": [
+      "añña",
+      "samantakūṭavaṇṇanā",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1735,
+    "book": 52,
+    "paragraph": 1,
+    "title": "moggallāna vuttivivaraṇapañcikā.",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 58,
+    "pcd_book_id": 58,
+    "toc": "Moggallāna vuttivivaraṇapañcikā. ",
+    "tags": [
+      "añña",
+      "moggallāna vuttivivaraṇapañcikā",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1736,
+    "book": 53,
+    "paragraph": 1,
+    "title": "thupavaṃsa",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 59,
+    "pcd_book_id": 59,
+    "toc": "Thupavaṃso ",
+    "tags": [
+      "añña",
+      "sihaḷa-ganthasaṅgaha",
+      "thupavaṃsa"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1737,
+    "book": 54,
+    "paragraph": 1,
+    "title": "dāṭhāvaṃsa",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 60,
+    "pcd_book_id": 60,
+    "toc": "Dāṭhāvaṃso ",
+    "tags": [
+      "añña",
+      "dāṭhāvaṃsa",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1738,
+    "book": 55,
+    "paragraph": 1,
+    "title": "dhātupāṭha  vilāsiniyā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 61,
+    "pcd_book_id": 61,
+    "toc": "Dhātupāṭha  vilāsiniyā",
+    "tags": [
+      "añña",
+      "dhātupāṭha vilāsiniyā",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1739,
+    "book": 56,
+    "paragraph": 1,
+    "title": "dhātuvaṃsa",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 62,
+    "pcd_book_id": 62,
+    "toc": "Dhātuvaṃso ",
+    "tags": [
+      "añña",
+      "dhātuvaṃsa",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1740,
+    "book": 57,
+    "paragraph": 1,
+    "title": "hatthavanagallavihāra  vaṃso",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 63,
+    "pcd_book_id": 63,
+    "toc": "Hatthavanagallavihāra  vaṃso",
+    "tags": [
+      "añña",
+      "hatthavanagallavihāravaṃsa",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1741,
+    "book": 58,
+    "paragraph": 1,
+    "title": "jinacaritaya",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 64,
+    "pcd_book_id": 64,
+    "toc": "Jinacaritaya ",
+    "tags": [
+      "añña",
+      "jinacaritaya",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1742,
+    "book": 59,
+    "paragraph": 1,
+    "title": "jinavaṃsadīpaṃ",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 65,
+    "pcd_book_id": 65,
+    "toc": "Jinavaṃsadīpaṃ ",
+    "tags": [
+      "añña",
+      "jinavaṃsadīpa",
+      "sihaḷa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1743,
+    "book": 60,
+    "paragraph": 1,
+    "title": "telakaṭāhagāthā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 66,
+    "pcd_book_id": 66,
+    "toc": "Telakaṭāhagāthā ",
+    "tags": [
+      "añña",
+      "sihaḷa-ganthasaṅgaha",
+      "telakaṭāhagāthā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1744,
+    "book": 61,
+    "paragraph": 2,
+    "title": "cūḷaganthavaṃsapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 67,
+    "pcd_book_id": 67,
+    "toc": "Cūḷaganthavaṃsapāḷi",
+    "tags": [
+      "añña",
+      "cūḷaganthavaṃsapāḷi",
+      "vaṃsa ganthasaṅgaha",
+      "vaṃsa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1745,
+    "book": 62,
+    "paragraph": 2,
+    "title": "sāsanavaṃsappadīpikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 68,
+    "pcd_book_id": 68,
+    "toc": "Sāsanavaṃsappadīpikā",
+    "tags": [
+      "añña",
+      "sāsanavaṃsappadīpikā",
+      "vaṃsa ganthasaṅgaha",
+      "vaṃsa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1746,
+    "book": 63,
+    "paragraph": 2,
+    "title": "mahāvaṃsapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 69,
+    "pcd_book_id": 69,
+    "toc": "Mahāvaṃsapāḷi",
+    "tags": [
+      "añña",
+      "mahāvaṃsapāḷi",
+      "vaṃsa ganthasaṅgaha",
+      "vaṃsa-ganthasaṅgaha"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1747,
+    "book": 64,
+    "paragraph": 2,
+    "title": "visuddhimagga",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 70,
+    "pcd_book_id": 70,
+    "toc": "Visuddhimaggo(Paṭhamo bhāgo)",
+    "tags": [
+      "añña",
+      "aṭṭhakathā",
+      "paṭhamo bhāgo",
+      "visuddhimagga"
+    ],
+    "related_name": "vism"
+  },
+  {
+    "id": 1748,
+    "book": 65,
+    "paragraph": 2,
+    "title": "visuddhimagga",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 71,
+    "pcd_book_id": 71,
+    "toc": "Visuddhimaggo(Dutiyo bhāgo)",
+    "tags": [
+      "añña",
+      "aṭṭhakathā",
+      "dutiyo bhāgo",
+      "visuddhimagga"
+    ],
+    "related_name": "vism"
+  },
+  {
+    "id": 1749,
+    "book": 66,
+    "paragraph": 2,
+    "title": "visuddhimagga-mahāṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 72,
+    "pcd_book_id": 72,
+    "toc": "Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)",
+    "tags": [
+      "añña",
+      "mahāṭīkā",
+      "paṭhamo bhāgo",
+      "visuddhimagga",
+      "ṭīkā"
+    ],
+    "related_name": "vism"
+  },
+  {
+    "id": 1750,
+    "book": 67,
+    "paragraph": 2,
+    "title": "visuddhimagga-mahāṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 73,
+    "pcd_book_id": 73,
+    "toc": "Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)",
+    "tags": [
+      "añña",
+      "dutiyo bhāgo",
+      "mahāṭīkā",
+      "visuddhimagga",
+      "ṭīkā"
+    ],
+    "related_name": "vism"
+  },
+  {
+    "id": 1751,
+    "book": 68,
+    "paragraph": 2,
+    "title": "visuddhimagga nidānakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 74,
+    "pcd_book_id": 74,
+    "toc": "Visuddhimagga nidānakathā",
+    "tags": [
+      "añña",
+      "nidānakathā",
+      "visuddhimagga",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1752,
+    "book": 69,
+    "paragraph": 3,
+    "title": "paṭṭhānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 75,
+    "pcd_book_id": 75,
+    "toc": "Paṭṭhānapāḷi(Dutiyo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "paṭṭhāna",
+      "paṭṭhānapāḷi",
+      "pāḷi"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1753,
+    "book": 70,
+    "paragraph": 3,
+    "title": "paṭṭhānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 76,
+    "pcd_book_id": 76,
+    "toc": "Paṭṭhānapāḷi(Tatiyo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "paṭṭhāna",
+      "paṭṭhānapāḷi",
+      "pāḷi"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1754,
+    "book": 71,
+    "paragraph": 3,
+    "title": "paṭṭhānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 77,
+    "pcd_book_id": 77,
+    "toc": "Paṭṭhānapāḷi(Catuttho bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "paṭṭhāna",
+      "paṭṭhānapāḷi",
+      "pāḷi"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1755,
+    "book": 72,
+    "paragraph": 3,
+    "title": "paṭṭhānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 78,
+    "pcd_book_id": 78,
+    "toc": "Paṭṭhānapāḷi(Pañcamo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "paṭṭhāna",
+      "paṭṭhānapāḷi",
+      "pāḷi"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1756,
+    "book": 73,
+    "paragraph": 3,
+    "title": "dhammasaṅgaṇīpāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 79,
+    "pcd_book_id": 79,
+    "toc": "Dhammasaṅgaṇīpāḷi",
+    "tags": [
+      "abhidhamma",
+      "dhammasaṅgaṇī",
+      "mūla",
+      "pāḷi"
+    ],
+    "related_name": "abhi1"
+  },
+  {
+    "id": 1757,
+    "book": 74,
+    "paragraph": 3,
+    "title": "vibhaṅgapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 80,
+    "pcd_book_id": 80,
+    "toc": "Vibhaṅgapāḷi",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "pāḷi",
+      "vibhaṅga"
+    ],
+    "related_name": "abhi2"
+  },
+  {
+    "id": 1758,
+    "book": 75,
+    "paragraph": 3,
+    "title": "dhātukathāpāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 81,
+    "pcd_book_id": 81,
+    "toc": "Dhātukathāpāḷi",
+    "tags": [
+      "abhidhamma",
+      "dhātukathā",
+      "mūla",
+      "pāḷi"
+    ],
+    "related_name": "abhi3"
+  },
+  {
+    "id": 1759,
+    "book": 76,
+    "paragraph": 3,
+    "title": "puggalapaññattipāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 82,
+    "pcd_book_id": 82,
+    "toc": "Puggalapaññattipāḷi",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "puggalapaññatti",
+      "pāḷi"
+    ],
+    "related_name": "abhi4"
+  },
+  {
+    "id": 1760,
+    "book": 77,
+    "paragraph": 3,
+    "title": "kathāvatthupāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 83,
+    "pcd_book_id": 83,
+    "toc": "Kathāvatthupāḷi",
+    "tags": [
+      "abhidhamma",
+      "kathāvatthu",
+      "mūla",
+      "pāḷi"
+    ],
+    "related_name": "abhi5"
+  },
+  {
+    "id": 1761,
+    "book": 78,
+    "paragraph": 3,
+    "title": "yamakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 84,
+    "pcd_book_id": 84,
+    "toc": "Yamakapāḷi (paṭhamo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "pāḷi",
+      "yamaka",
+      "yamakapāḷi"
+    ],
+    "related_name": "abhi6"
+  },
+  {
+    "id": 1762,
+    "book": 79,
+    "paragraph": 3,
+    "title": "yamakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 85,
+    "pcd_book_id": 85,
+    "toc": "Yamakapāḷi (dutiyo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "pāḷi",
+      "yamaka",
+      "yamakapāḷi"
+    ],
+    "related_name": "abhi6"
+  },
+  {
+    "id": 1763,
+    "book": 80,
+    "paragraph": 3,
+    "title": "yamakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 86,
+    "pcd_book_id": 86,
+    "toc": "Yamakapāḷi (tatiyo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "pāḷi",
+      "yamaka",
+      "yamakapāḷi"
+    ],
+    "related_name": "abhi6"
+  },
+  {
+    "id": 1764,
+    "book": 81,
+    "paragraph": 3,
+    "title": "paṭṭhānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 87,
+    "pcd_book_id": 87,
+    "toc": "Paṭṭhānapāḷi(Paṭhamo bhāgo)",
+    "tags": [
+      "abhidhamma",
+      "mūla",
+      "paṭṭhāna",
+      "paṭṭhānapāḷi",
+      "pāḷi"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1765,
+    "book": 82,
+    "paragraph": 3,
+    "title": "dasakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 88,
+    "pcd_book_id": 88,
+    "toc": "Dasakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "dasakanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an10"
+  },
+  {
+    "id": 1766,
+    "book": 83,
+    "paragraph": 3,
+    "title": "ekādasakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 89,
+    "pcd_book_id": 89,
+    "toc": "Ekādasakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "ekādasakanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an11"
+  },
+  {
+    "id": 1767,
+    "book": 84,
+    "paragraph": 3,
+    "title": "ekakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 90,
+    "pcd_book_id": 90,
+    "toc": "Ekakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "ekakanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an1"
+  },
+  {
+    "id": 1768,
+    "book": 85,
+    "paragraph": 3,
+    "title": "dukanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 91,
+    "pcd_book_id": 91,
+    "toc": "Dukanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "dukanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an2"
+  },
+  {
+    "id": 1769,
+    "book": 86,
+    "paragraph": 3,
+    "title": "tikanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 92,
+    "pcd_book_id": 92,
+    "toc": "Tikanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta",
+      "tikanipāta"
+    ],
+    "related_name": "an3"
+  },
+  {
+    "id": 1770,
+    "book": 87,
+    "paragraph": 3,
+    "title": "catukkanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 93,
+    "pcd_book_id": 93,
+    "toc": "Catukkanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "catukkanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an4"
+  },
+  {
+    "id": 1771,
+    "book": 88,
+    "paragraph": 3,
+    "title": "pañcakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 94,
+    "pcd_book_id": 94,
+    "toc": "Pañcakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "mūla",
+      "nipāta",
+      "pañcakanipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an5"
+  },
+  {
+    "id": 1772,
+    "book": 89,
+    "paragraph": 3,
+    "title": "chakkanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 95,
+    "pcd_book_id": 95,
+    "toc": "Chakkanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "chakkanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an6"
+  },
+  {
+    "id": 1773,
+    "book": 90,
+    "paragraph": 3,
+    "title": "sattakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 96,
+    "pcd_book_id": 96,
+    "toc": "Sattakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sattakanipāta",
+      "sutta"
+    ],
+    "related_name": "an7"
+  },
+  {
+    "id": 1774,
+    "book": 91,
+    "paragraph": 3,
+    "title": "aṭṭhakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 97,
+    "pcd_book_id": 97,
+    "toc": "Aṭṭhakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakanipāta",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an8"
+  },
+  {
+    "id": 1775,
+    "book": 92,
+    "paragraph": 3,
+    "title": "navakanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 98,
+    "pcd_book_id": 98,
+    "toc": "Navakanipātapāḷi",
+    "tags": [
+      "aṅguttaranikāya",
+      "mūla",
+      "navakanipāta",
+      "nipāta",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "an9"
+  },
+  {
+    "id": 1776,
+    "book": 93,
+    "paragraph": 3,
+    "title": "dīghanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 99,
+    "pcd_book_id": 99,
+    "toc": "(DN) Sīlakkhandhavaggapāḷi",
+    "tags": [
+      "dīghanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "sīlakkhandhavagga"
+    ],
+    "related_name": "dn1"
+  },
+  {
+    "id": 1777,
+    "book": 94,
+    "paragraph": 3,
+    "title": "dīghanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 100,
+    "pcd_book_id": 100,
+    "toc": "(DN) Mahāvaggapāḷi",
+    "tags": [
+      "dīghanikāya",
+      "mahāvagga",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "dn2"
+  },
+  {
+    "id": 1778,
+    "book": 95,
+    "paragraph": 3,
+    "title": "dīghanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 101,
+    "pcd_book_id": 101,
+    "toc": "(DN) Pāthikavaggapāḷi",
+    "tags": [
+      "dīghanikāya",
+      "mūla",
+      "pāthikavagga",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "dn3"
+  },
+  {
+    "id": 1779,
+    "book": 96,
+    "paragraph": 4,
+    "title": "dhammasaṅgaṇī-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 102,
+    "pcd_book_id": 102,
+    "toc": "Dhammasaṅgaṇī-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "aṭṭhasālinī",
+      "dhammasaṅgaṇī"
+    ],
+    "related_name": "abhi1"
+  },
+  {
+    "id": 1780,
+    "book": 97,
+    "paragraph": 4,
+    "title": "vibhaṅga-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 103,
+    "pcd_book_id": 103,
+    "toc": "Vibhaṅga-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "sammohavinodanī",
+      "vibhaṅga"
+    ],
+    "related_name": "abhi2"
+  },
+  {
+    "id": 1781,
+    "book": 98,
+    "paragraph": 4,
+    "title": "dhātukathā-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 104,
+    "pcd_book_id": 104,
+    "toc": "Dhātukathā-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "dhātukathā",
+      "pañcapakaraṇa"
+    ],
+    "related_name": "abhi3"
+  },
+  {
+    "id": 1782,
+    "book": 98,
+    "paragraph": 173,
+    "title": "puggalapaññatti-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 105,
+    "pcd_book_id": 105,
+    "toc": "Puggalapaññatti-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "pañcapakaraṇa",
+      "puggalapaññatti"
+    ],
+    "related_name": "abhi4"
+  },
+  {
+    "id": 1783,
+    "book": 98,
+    "paragraph": 474,
+    "title": "kathāvatthu-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 106,
+    "pcd_book_id": 106,
+    "toc": "Kathāvatthu-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "kathāvatthu",
+      "pañcapakaraṇa"
+    ],
+    "related_name": "abhi5"
+  },
+  {
+    "id": 1784,
+    "book": 98,
+    "paragraph": 1623,
+    "title": "yamakappakaraṇa-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 107,
+    "pcd_book_id": 107,
+    "toc": "Yamakappakaraṇa-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "pañcapakaraṇa",
+      "yamaka"
+    ],
+    "related_name": "abhi6"
+  },
+  {
+    "id": 1785,
+    "book": 98,
+    "paragraph": 1880,
+    "title": "paṭṭhānappakaraṇa-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 108,
+    "pcd_book_id": 108,
+    "toc": "Paṭṭhānappakaraṇa-aṭṭhakathā",
+    "tags": [
+      "abhidhamma",
+      "aṭṭhakathā",
+      "pañcapakaraṇa",
+      "paṭṭhāna"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1786,
+    "book": 99,
+    "paragraph": 3,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 109,
+    "pcd_book_id": 109,
+    "toc": "Ekakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "ekakanipāta",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an1_A"
+  },
+  {
+    "id": 1787,
+    "book": 100,
+    "paragraph": 3,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 110,
+    "pcd_book_id": 110,
+    "toc": "Dukanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "dukanipāta",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an2"
+  },
+  {
+    "id": 1788,
+    "book": 100,
+    "paragraph": 325,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 111,
+    "pcd_book_id": 111,
+    "toc": "Tikanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta",
+      "tikanipāta"
+    ],
+    "related_name": "an3"
+  },
+  {
+    "id": 1789,
+    "book": 100,
+    "paragraph": 997,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 112,
+    "pcd_book_id": 112,
+    "toc": "Catukkanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "catukkanipāta",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an4"
+  },
+  {
+    "id": 1790,
+    "book": 101,
+    "paragraph": 3,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 113,
+    "pcd_book_id": 113,
+    "toc": "Pañcakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "manorathapūraṇī",
+      "nipāta",
+      "pañcakanipāta",
+      "sutta"
+    ],
+    "related_name": "an5"
+  },
+  {
+    "id": 1791,
+    "book": 101,
+    "paragraph": 503,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 114,
+    "pcd_book_id": 114,
+    "toc": "Chakkanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "chakkanipāta",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an6"
+  },
+  {
+    "id": 1792,
+    "book": 101,
+    "paragraph": 792,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 115,
+    "pcd_book_id": 115,
+    "toc": "Sattakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "manorathapūraṇī",
+      "nipāta",
+      "sattakanipāta",
+      "sutta"
+    ],
+    "related_name": "an7"
+  },
+  {
+    "id": 1793,
+    "book": 102,
+    "paragraph": 3,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 116,
+    "pcd_book_id": 116,
+    "toc": "Aṭṭhakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakanipāta",
+      "aṭṭhakathā",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an8"
+  },
+  {
+    "id": 1794,
+    "book": 102,
+    "paragraph": 275,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 117,
+    "pcd_book_id": 117,
+    "toc": "Navakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "manorathapūraṇī",
+      "navakanipāta",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an9"
+  },
+  {
+    "id": 1795,
+    "book": 102,
+    "paragraph": 409,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 118,
+    "pcd_book_id": 118,
+    "toc": "Dasakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "dasakanipāta",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an10"
+  },
+  {
+    "id": 1796,
+    "book": 102,
+    "paragraph": 706,
+    "title": "manorathapūraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 119,
+    "pcd_book_id": 119,
+    "toc": "Ekādasakanipāta-aṭṭhakathā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakathā",
+      "ekādasakanipāta",
+      "manorathapūraṇī",
+      "nipāta",
+      "sutta"
+    ],
+    "related_name": "an11"
+  },
+  {
+    "id": 1797,
+    "book": 103,
+    "paragraph": 3,
+    "title": "sumaṅgalavilāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 120,
+    "pcd_book_id": 120,
+    "toc": "(DN) Sīlakkhandhavaggaṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "dīghanikāya",
+      "sumaṅgalavilāsinī",
+      "sutta",
+      "sīlakkhandhavagga"
+    ],
+    "related_name": "dn1_A"
+  },
+  {
+    "id": 1798,
+    "book": 104,
+    "paragraph": 3,
+    "title": "sumaṅgalavilāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 121,
+    "pcd_book_id": 121,
+    "toc": "(DN) Mahāvaggaṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "dīghanikāya",
+      "mahāvagga",
+      "sumaṅgalavilāsinī",
+      "sutta"
+    ],
+    "related_name": "dn2"
+  },
+  {
+    "id": 1799,
+    "book": 105,
+    "paragraph": 3,
+    "title": "sumaṅgalavilāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 122,
+    "pcd_book_id": 122,
+    "toc": "(DN) Pāthikavaggaṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "dīghanikāya",
+      "pāthikavagga",
+      "sumaṅgalavilāsinī",
+      "sutta"
+    ],
+    "related_name": "dn3"
+  },
+  {
+    "id": 1800,
+    "book": 106,
+    "paragraph": 3,
+    "title": "therīgāthā-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 123,
+    "pcd_book_id": 123,
+    "toc": "Therīgāthā-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "sutta",
+      "therīgāthā"
+    ],
+    "related_name": "kn9"
+  },
+  {
+    "id": 1801,
+    "book": 107,
+    "paragraph": 3,
+    "title": "apadāna-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 124,
+    "pcd_book_id": 124,
+    "toc": "Apadāna-aṭṭhakathā",
+    "tags": [
+      "apadāna",
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "sutta",
+      "therāpadāna"
+    ],
+    "related_name": "kn10_A"
+  },
+  {
+    "id": 1802,
+    "book": 108,
+    "paragraph": 3,
+    "title": "buddhavaṃsa-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 125,
+    "pcd_book_id": 125,
+    "toc": "Buddhavaṃsa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "buddhavaṃsa",
+      "khuddakanikāya",
+      "sutta",
+      "vaṃsa ganthasaṅgaha"
+    ],
+    "related_name": "kn12"
+  },
+  {
+    "id": 1803,
+    "book": 109,
+    "paragraph": 3,
+    "title": "cariyāpiṭaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 126,
+    "pcd_book_id": 126,
+    "toc": "Cariyāpiṭaka-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "carita",
+      "cariyāpiṭaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn13"
+  },
+  {
+    "id": 1804,
+    "book": 110,
+    "paragraph": 4,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 127,
+    "pcd_book_id": 127,
+    "toc": "Jātaka-aṭṭhakathā(Paṭhamo bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1805,
+    "book": 111,
+    "paragraph": 3,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 128,
+    "pcd_book_id": 128,
+    "toc": "Jātaka-aṭṭhakathā(Dutiyo bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1806,
+    "book": 112,
+    "paragraph": 4,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 129,
+    "pcd_book_id": 129,
+    "toc": "Jātaka-aṭṭhakathā(Tatiyo bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1807,
+    "book": 113,
+    "paragraph": 4,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 130,
+    "pcd_book_id": 130,
+    "toc": "Jātaka-aṭṭhakathā(Catuttho bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1808,
+    "book": 113,
+    "paragraph": 5312,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 131,
+    "pcd_book_id": 131,
+    "toc": "Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1809,
+    "book": 114,
+    "paragraph": 1,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 132,
+    "pcd_book_id": 132,
+    "toc": "Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1810,
+    "book": 115,
+    "paragraph": 3,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 133,
+    "pcd_book_id": 133,
+    "toc": "Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1811,
+    "book": 116,
+    "paragraph": 3,
+    "title": "khuddakapāṭha-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 134,
+    "pcd_book_id": 134,
+    "toc": "Khuddakapāṭha-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "khuddakapāṭha",
+      "paramatthajotika",
+      "sutta"
+    ],
+    "related_name": "kn1"
+  },
+  {
+    "id": 1812,
+    "book": 117,
+    "paragraph": 3,
+    "title": "jātaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 135,
+    "pcd_book_id": 135,
+    "toc": "Jātaka-aṭṭhakathā(Sattamo bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "jātaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1813,
+    "book": 118,
+    "paragraph": 3,
+    "title": "mahāniddesa-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 136,
+    "pcd_book_id": 136,
+    "toc": "Mahāniddesa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "mahāniddesa",
+      "niddesa",
+      "sutta"
+    ],
+    "related_name": "kn15"
+  },
+  {
+    "id": 1814,
+    "book": 119,
+    "paragraph": 3,
+    "title": "cūḷaniddesa-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 137,
+    "pcd_book_id": 137,
+    "toc": "Cūḷaniddesa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "cūḷaniddesa",
+      "khuddakanikāya",
+      "niddesa",
+      "sutta"
+    ],
+    "related_name": "kn16"
+  },
+  {
+    "id": 1815,
+    "book": 120,
+    "paragraph": 3,
+    "title": "paṭisambhidāmagga-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 138,
+    "pcd_book_id": 138,
+    "toc": "Paṭisambhidāmagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "paṭisambhidāmagga",
+      "saddhammappakāsinī",
+      "sutta"
+    ],
+    "related_name": "kn17"
+  },
+  {
+    "id": 1816,
+    "book": 121,
+    "paragraph": 3,
+    "title": "nettippakaraṇa-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 139,
+    "pcd_book_id": 139,
+    "toc": "Nettippakaraṇa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "netti",
+      "nettippakaraṇa",
+      "sutta"
+    ],
+    "related_name": "kn19"
+  },
+  {
+    "id": 1817,
+    "book": 122,
+    "paragraph": 3,
+    "title": "dhammapada-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 140,
+    "pcd_book_id": 140,
+    "toc": "Dhammapada-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "dhammapada",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn2"
+  },
+  {
+    "id": 1818,
+    "book": 123,
+    "paragraph": 3,
+    "title": "udāna-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 141,
+    "pcd_book_id": 141,
+    "toc": "Udāna-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "sutta",
+      "udāna"
+    ],
+    "related_name": "kn3"
+  },
+  {
+    "id": 1819,
+    "book": 124,
+    "paragraph": 3,
+    "title": "itivuttaka-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 142,
+    "pcd_book_id": 142,
+    "toc": "Itivuttaka-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "itivuttaka",
+      "khuddakanikāya",
+      "sutta"
+    ],
+    "related_name": "kn4"
+  },
+  {
+    "id": 1820,
+    "book": 125,
+    "paragraph": 3,
+    "title": "suttanipāta-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 143,
+    "pcd_book_id": 143,
+    "toc": "Suttanipāta-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "nipāta",
+      "paramatthajotika",
+      "sutta",
+      "suttanipāta"
+    ],
+    "related_name": "kn5"
+  },
+  {
+    "id": 1821,
+    "book": 126,
+    "paragraph": 3,
+    "title": "vimānavatthu-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 144,
+    "pcd_book_id": 144,
+    "toc": "Vimānavatthu-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "sutta",
+      "vimānavatthu"
+    ],
+    "related_name": "kn6"
+  },
+  {
+    "id": 1822,
+    "book": 127,
+    "paragraph": 3,
+    "title": "petavatthu-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 145,
+    "pcd_book_id": 145,
+    "toc": "Petavatthu-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "petavatthu",
+      "sutta"
+    ],
+    "related_name": "kn7"
+  },
+  {
+    "id": 1823,
+    "book": 128,
+    "paragraph": 3,
+    "title": "theragāthā-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 146,
+    "pcd_book_id": 146,
+    "toc": "Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "sutta",
+      "theragāthā"
+    ],
+    "related_name": "kn8"
+  },
+  {
+    "id": 1824,
+    "book": 129,
+    "paragraph": 3,
+    "title": "theragāthā-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 147,
+    "pcd_book_id": 147,
+    "toc": "Theragāthā-aṭṭhakathā(Dutiyo bhāgo)",
+    "tags": [
+      "aṭṭhakathā",
+      "khuddakanikāya",
+      "sutta",
+      "theragāthā"
+    ],
+    "related_name": "kn8"
+  },
+  {
+    "id": 1825,
+    "book": 130,
+    "paragraph": 3,
+    "title": "papañcasūdanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 148,
+    "pcd_book_id": 148,
+    "toc": "(MN) Mūlapaṇṇāsa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "majjhimanikāya",
+      "mūlapaṇṇāsa",
+      "papañcasūdanī",
+      "sutta"
+    ],
+    "related_name": "mn1_A"
+  },
+  {
+    "id": 1826,
+    "book": 131,
+    "paragraph": 3,
+    "title": "papañcasūdanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 149,
+    "pcd_book_id": 149,
+    "toc": "(MN) Majjhimapaṇṇāsa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "majjhimanikāya",
+      "majjhimapaṇṇāsa",
+      "papañcasūdanī",
+      "sutta"
+    ],
+    "related_name": "mn2"
+  },
+  {
+    "id": 1827,
+    "book": 132,
+    "paragraph": 3,
+    "title": "papañcasūdanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 150,
+    "pcd_book_id": 150,
+    "toc": "(MN) Uparipaṇṇāsa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "majjhimanikāya",
+      "papañcasūdanī",
+      "sutta",
+      "uparipaṇṇāsa"
+    ],
+    "related_name": "mn3"
+  },
+  {
+    "id": 1828,
+    "book": 133,
+    "paragraph": 3,
+    "title": "sāratthappakāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 151,
+    "pcd_book_id": 151,
+    "toc": "(SN) Sagāthāvagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "sagāthāvagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "sāratthappakāsinī"
+    ],
+    "related_name": "sn1_A"
+  },
+  {
+    "id": 1829,
+    "book": 134,
+    "paragraph": 3,
+    "title": "sāratthappakāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 152,
+    "pcd_book_id": 152,
+    "toc": "(SN) Nidānavagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "nidānavagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "sāratthappakāsinī"
+    ],
+    "related_name": "sn2"
+  },
+  {
+    "id": 1830,
+    "book": 135,
+    "paragraph": 3,
+    "title": "sāratthappakāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 153,
+    "pcd_book_id": 153,
+    "toc": "(SN) Khandhavagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khandhavagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "sāratthappakāsinī"
+    ],
+    "related_name": "sn3"
+  },
+  {
+    "id": 1831,
+    "book": 136,
+    "paragraph": 3,
+    "title": "sāratthappakāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 154,
+    "pcd_book_id": 154,
+    "toc": "(SN) Saḷāyatanavagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "saḷāyatanavagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "sāratthappakāsinī"
+    ],
+    "related_name": "sn4"
+  },
+  {
+    "id": 1832,
+    "book": 137,
+    "paragraph": 3,
+    "title": "sāratthappakāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 155,
+    "pcd_book_id": 155,
+    "toc": "(SN) Mahāvagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "mahāvagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "sāratthappakāsinī"
+    ],
+    "related_name": "sn5"
+  },
+  {
+    "id": 1833,
+    "book": 138,
+    "paragraph": 3,
+    "title": "samantapāsādikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 156,
+    "pcd_book_id": 156,
+    "toc": "Pārājikakaṇḍa-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "mahāvibhaṅga",
+      "pārājika",
+      "pārājikakaṇḍa",
+      "samantapāsādikā",
+      "suttavibhaṅga",
+      "vinaya"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1834,
+    "book": 139,
+    "paragraph": 3,
+    "title": "samantapāsādikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 157,
+    "pcd_book_id": 157,
+    "toc": "(SP) Pācittiya-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "mahāvibhaṅga",
+      "pācittiya",
+      "pācittiya-aṭṭhakathā",
+      "samantapāsādikā",
+      "suttavibhaṅga",
+      "vinaya"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1835,
+    "book": 140,
+    "paragraph": 3,
+    "title": "samantapāsādikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 158,
+    "pcd_book_id": 158,
+    "toc": "(SP) Mahāvagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "khandhaka",
+      "mahāvagga",
+      "samantapāsādikā",
+      "vinaya"
+    ],
+    "related_name": "vin3"
+  },
+  {
+    "id": 1836,
+    "book": 141,
+    "paragraph": 3,
+    "title": "samantapāsādikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 159,
+    "pcd_book_id": 159,
+    "toc": "(SP) Cūḷavagga-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "cūḷavagga",
+      "khandhaka",
+      "samantapāsādikā",
+      "vinaya"
+    ],
+    "related_name": "vin4"
+  },
+  {
+    "id": 1837,
+    "book": 142,
+    "paragraph": 3,
+    "title": "samantapāsādikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 160,
+    "pcd_book_id": 160,
+    "toc": "(SP) Parivāra-aṭṭhakathā",
+    "tags": [
+      "aṭṭhakathā",
+      "parivāra",
+      "parivārapāḷi",
+      "samantapāsādikā",
+      "vinaya"
+    ],
+    "related_name": "vin5"
+  },
+  {
+    "id": 1838,
+    "book": 143,
+    "paragraph": 3,
+    "title": "therāpadānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 161,
+    "pcd_book_id": 161,
+    "toc": "Therāpadānapāḷi(Paṭhamo bhāgo)",
+    "tags": [
+      "apadāna",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "therāpadāna"
+    ],
+    "related_name": "kn10_A"
+  },
+  {
+    "id": 1839,
+    "book": 144,
+    "paragraph": 3,
+    "title": "therāpadānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 162,
+    "pcd_book_id": 162,
+    "toc": "Therāpadānapāḷi(Dutiyo bhāgo)",
+    "tags": [
+      "apadāna",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "therāpadāna"
+    ],
+    "related_name": "kn10_B"
+  },
+  {
+    "id": 1840,
+    "book": 144,
+    "paragraph": 6534,
+    "title": "therīapadānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 163,
+    "pcd_book_id": 163,
+    "toc": "Therīapadānapāḷi",
+    "tags": [
+      "apadāna",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "therīapadāna"
+    ],
+    "related_name": "kn10_B"
+  },
+  {
+    "id": 1841,
+    "book": 145,
+    "paragraph": 3,
+    "title": "buddhavaṃsapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 164,
+    "pcd_book_id": 164,
+    "toc": "Buddhavaṃsapāḷi",
+    "tags": [
+      "buddhavaṃsa",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "vaṃsa ganthasaṅgaha"
+    ],
+    "related_name": "kn12"
+  },
+  {
+    "id": 1842,
+    "book": 146,
+    "paragraph": 3,
+    "title": "cariyāpiṭakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 165,
+    "pcd_book_id": 165,
+    "toc": "Cariyāpiṭakapāḷi",
+    "tags": [
+      "carita",
+      "cariyāpiṭaka",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn13"
+  },
+  {
+    "id": 1843,
+    "book": 147,
+    "paragraph": 3,
+    "title": "jātakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 166,
+    "pcd_book_id": 166,
+    "toc": "Jātakapāḷi(Dutiyo bhāgo)",
+    "tags": [
+      "jātaka",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1844,
+    "book": 148,
+    "paragraph": 3,
+    "title": "jātakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 167,
+    "pcd_book_id": 167,
+    "toc": "Jātakapāḷi(Paṭhamo bhāgo)",
+    "tags": [
+      "jātaka",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn14"
+  },
+  {
+    "id": 1845,
+    "book": 149,
+    "paragraph": 3,
+    "title": "mahāniddesapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 168,
+    "pcd_book_id": 168,
+    "toc": "Mahāniddesapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mahāniddesa",
+      "mūla",
+      "niddesa",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn15"
+  },
+  {
+    "id": 1846,
+    "book": 150,
+    "paragraph": 3,
+    "title": "cūḷaniddesapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 169,
+    "pcd_book_id": 169,
+    "toc": "Cūḷaniddesapāḷi",
+    "tags": [
+      "cūḷaniddesa",
+      "khuddakanikāya",
+      "mūla",
+      "niddesa",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn16"
+  },
+  {
+    "id": 1847,
+    "book": 151,
+    "paragraph": 3,
+    "title": "paṭisambhidāmaggapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 170,
+    "pcd_book_id": 170,
+    "toc": "Paṭisambhidāmaggapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "paṭisambhidāmagga",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn17"
+  },
+  {
+    "id": 1848,
+    "book": 152,
+    "paragraph": 3,
+    "title": "milindapañhapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 171,
+    "pcd_book_id": 171,
+    "toc": "Milindapañhapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "milindapañha",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn18"
+  },
+  {
+    "id": 1849,
+    "book": 153,
+    "paragraph": 3,
+    "title": "nettippakaraṇapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 172,
+    "pcd_book_id": 172,
+    "toc": "Nettippakaraṇapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "netti",
+      "nettippakaraṇa",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn19"
+  },
+  {
+    "id": 1850,
+    "book": 154,
+    "paragraph": 3,
+    "title": "khuddakapāṭhapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 173,
+    "pcd_book_id": 173,
+    "toc": "Khuddakapāṭhapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "khuddakapāṭha",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn1"
+  },
+  {
+    "id": 1851,
+    "book": 155,
+    "paragraph": 3,
+    "title": "peṭakopadesapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 174,
+    "pcd_book_id": 174,
+    "toc": "Peṭakopadesapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "peṭakopadesa",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn20"
+  },
+  {
+    "id": 1852,
+    "book": 156,
+    "paragraph": 3,
+    "title": "dhammapadapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 175,
+    "pcd_book_id": 175,
+    "toc": "Dhammapadapāḷi",
+    "tags": [
+      "dhammapada",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn2"
+  },
+  {
+    "id": 1853,
+    "book": 157,
+    "paragraph": 3,
+    "title": "udānapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 176,
+    "pcd_book_id": 176,
+    "toc": "Udānapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "udāna"
+    ],
+    "related_name": "kn3"
+  },
+  {
+    "id": 1854,
+    "book": 158,
+    "paragraph": 3,
+    "title": "itivuttakapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 177,
+    "pcd_book_id": 177,
+    "toc": "Itivuttakapāḷi",
+    "tags": [
+      "itivuttaka",
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn4"
+  },
+  {
+    "id": 1855,
+    "book": 159,
+    "paragraph": 3,
+    "title": "suttanipātapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 178,
+    "pcd_book_id": 178,
+    "toc": "Suttanipātapāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "nipāta",
+      "pāḷi",
+      "sutta",
+      "suttanipāta"
+    ],
+    "related_name": "kn5"
+  },
+  {
+    "id": 1856,
+    "book": 160,
+    "paragraph": 3,
+    "title": "vimānavatthupāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 179,
+    "pcd_book_id": 179,
+    "toc": "Vimānavatthupāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "vimānavatthu"
+    ],
+    "related_name": "kn6"
+  },
+  {
+    "id": 1857,
+    "book": 161,
+    "paragraph": 3,
+    "title": "petavatthupāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 180,
+    "pcd_book_id": 180,
+    "toc": "Petavatthupāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "petavatthu",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "kn7"
+  },
+  {
+    "id": 1858,
+    "book": 162,
+    "paragraph": 3,
+    "title": "theragāthāpāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 181,
+    "pcd_book_id": 181,
+    "toc": "Theragāthāpāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "theragāthā"
+    ],
+    "related_name": "kn8"
+  },
+  {
+    "id": 1859,
+    "book": 163,
+    "paragraph": 3,
+    "title": "therīgāthāpāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 182,
+    "pcd_book_id": 182,
+    "toc": "Therīgāthāpāḷi",
+    "tags": [
+      "khuddakanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "therīgāthā"
+    ],
+    "related_name": "kn9"
+  },
+  {
+    "id": 1860,
+    "book": 164,
+    "paragraph": 3,
+    "title": "majjhimanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 183,
+    "pcd_book_id": 183,
+    "toc": "(MN)Mūlapaṇṇāsapāḷi",
+    "tags": [
+      "majjhimanikāya",
+      "mūla",
+      "mūlapaṇṇāsa",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "mn1"
+  },
+  {
+    "id": 1861,
+    "book": 165,
+    "paragraph": 3,
+    "title": "majjhimanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 184,
+    "pcd_book_id": 184,
+    "toc": "(MN)Majjhimapaṇṇāsapāḷi",
+    "tags": [
+      "majjhimanikāya",
+      "majjhimapaṇṇāsa",
+      "mūla",
+      "pāḷi",
+      "sutta"
+    ],
+    "related_name": "mn2"
+  },
+  {
+    "id": 1862,
+    "book": 166,
+    "paragraph": 3,
+    "title": "majjhimanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 185,
+    "pcd_book_id": 185,
+    "toc": "(MN)Uparipaṇṇāsapāḷi",
+    "tags": [
+      "majjhimanikāya",
+      "mūla",
+      "pāḷi",
+      "sutta",
+      "uparipaṇṇāsa"
+    ],
+    "related_name": "mn3"
+  },
+  {
+    "id": 1863,
+    "book": 167,
+    "paragraph": 3,
+    "title": "saṃyuttanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 186,
+    "pcd_book_id": 186,
+    "toc": "(SN)Sagāthāvaggo",
+    "tags": [
+      "mūla",
+      "pāḷi",
+      "sagāthāvagga",
+      "saṃyuttanikāya",
+      "sutta"
+    ],
+    "related_name": "sn1"
+  },
+  {
+    "id": 1864,
+    "book": 168,
+    "paragraph": 3,
+    "title": "saṃyuttanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 187,
+    "pcd_book_id": 187,
+    "toc": "(SN)Nidānavaggo",
+    "tags": [
+      "mūla",
+      "nidānavagga",
+      "pāḷi",
+      "saṃyuttanikāya",
+      "sutta"
+    ],
+    "related_name": "sn2"
+  },
+  {
+    "id": 1865,
+    "book": 169,
+    "paragraph": 3,
+    "title": "saṃyuttanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 188,
+    "pcd_book_id": 188,
+    "toc": "(SN)Khandhavaggo",
+    "tags": [
+      "khandhavagga",
+      "mūla",
+      "pāḷi",
+      "saṃyuttanikāya",
+      "sutta"
+    ],
+    "related_name": "sn3"
+  },
+  {
+    "id": 1866,
+    "book": 170,
+    "paragraph": 3,
+    "title": "saṃyuttanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 189,
+    "pcd_book_id": 189,
+    "toc": "(SN)Saḷāyatanavaggo",
+    "tags": [
+      "mūla",
+      "pāḷi",
+      "saḷāyatanavagga",
+      "saṃyuttanikāya",
+      "sutta"
+    ],
+    "related_name": "sn4"
+  },
+  {
+    "id": 1867,
+    "book": 171,
+    "paragraph": 3,
+    "title": "saṃyuttanikāyapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 190,
+    "pcd_book_id": 190,
+    "toc": "(SN)Mahāvaggo",
+    "tags": [
+      "mahāvagga",
+      "mūla",
+      "pāḷi",
+      "saṃyuttanikāya",
+      "sutta"
+    ],
+    "related_name": "sn5"
+  },
+  {
+    "id": 1868,
+    "book": 172,
+    "paragraph": 3,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 191,
+    "pcd_book_id": 191,
+    "toc": "Dhammasaṅgaṇī-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "dhammasaṅgaṇī",
+      "mūlaṭīkā",
+      "ṭīkā"
+    ],
+    "related_name": "abhi1"
+  },
+  {
+    "id": 1869,
+    "book": 173,
+    "paragraph": 3,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 192,
+    "pcd_book_id": 192,
+    "toc": "Vibhaṅga-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "mūlaṭīkā",
+      "vibhaṅga",
+      "ṭīkā"
+    ],
+    "related_name": "abhi2"
+  },
+  {
+    "id": 1870,
+    "book": 173,
+    "paragraph": 1155,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 193,
+    "pcd_book_id": 193,
+    "toc": "Vibhaṅga-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "mūlaṭīkā",
+      "vibhaṅga",
+      "ṭīkā"
+    ],
+    "related_name": "abhi2"
+  },
+  {
+    "id": 1871,
+    "book": 174,
+    "paragraph": 4,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 194,
+    "pcd_book_id": 194,
+    "toc": "Dhātukathāpakaraṇa-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "dhātukathā",
+      "mūlaṭīkā",
+      "pañcapakaraṇa",
+      "ṭīkā"
+    ],
+    "related_name": "abhi3"
+  },
+  {
+    "id": 1872,
+    "book": 174,
+    "paragraph": 100,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 195,
+    "pcd_book_id": 195,
+    "toc": "Puggalapaññattipakaraṇa-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "mūlaṭīkā",
+      "pañcapakaraṇa",
+      "puggalapaññatti",
+      "ṭīkā"
+    ],
+    "related_name": "abhi4"
+  },
+  {
+    "id": 1873,
+    "book": 174,
+    "paragraph": 201,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 196,
+    "pcd_book_id": 196,
+    "toc": "Kathāvatthupakaraṇa-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "kathāvatthu",
+      "mūlaṭīkā",
+      "pañcapakaraṇa",
+      "ṭīkā"
+    ],
+    "related_name": "abhi5"
+  },
+  {
+    "id": 1874,
+    "book": 174,
+    "paragraph": 865,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 197,
+    "pcd_book_id": 197,
+    "toc": "Yamakapakaraṇa-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "mūlaṭīkā",
+      "pañcapakaraṇa",
+      "yamaka",
+      "ṭīkā"
+    ],
+    "related_name": "abhi6"
+  },
+  {
+    "id": 1875,
+    "book": 174,
+    "paragraph": 1059,
+    "title": "mūlaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 198,
+    "pcd_book_id": 198,
+    "toc": "Paṭṭhānapakaraṇa-mūlaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "mūlaṭīkā",
+      "pañcapakaraṇa",
+      "paṭṭhāna",
+      "ṭīkā"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1876,
+    "book": 175,
+    "paragraph": 3,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 199,
+    "pcd_book_id": 199,
+    "toc": "Dhammasaṅgaṇī-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "anuṭīkā",
+      "dhammasaṅgaṇī",
+      "ṭīkā"
+    ],
+    "related_name": "abhi1"
+  },
+  {
+    "id": 1877,
+    "book": 176,
+    "paragraph": 4,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 200,
+    "pcd_book_id": 200,
+    "toc": "Dhātukathāpakaraṇa-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "anuṭīkā",
+      "dhātukathā",
+      "pañcapakaraṇa",
+      "ṭīkā"
+    ],
+    "related_name": "abhi3"
+  },
+  {
+    "id": 1878,
+    "book": 176,
+    "paragraph": 117,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 201,
+    "pcd_book_id": 201,
+    "toc": "Puggalapaññattipakaraṇa-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "anuṭīkā",
+      "pañcapakaraṇa",
+      "puggalapaññatti",
+      "ṭīkā"
+    ],
+    "related_name": "abhi4"
+  },
+  {
+    "id": 1879,
+    "book": 176,
+    "paragraph": 213,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 202,
+    "pcd_book_id": 202,
+    "toc": "Kathāvatthupakaraṇa-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "anuṭīkā",
+      "kathāvatthu",
+      "pañcapakaraṇa",
+      "ṭīkā"
+    ],
+    "related_name": "abhi5"
+  },
+  {
+    "id": 1880,
+    "book": 176,
+    "paragraph": 917,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 203,
+    "pcd_book_id": 203,
+    "toc": "Yamakapakaraṇa-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "anuṭīkā",
+      "pañcapakaraṇa",
+      "yamaka",
+      "ṭīkā"
+    ],
+    "related_name": "abhi6"
+  },
+  {
+    "id": 1881,
+    "book": 176,
+    "paragraph": 1139,
+    "title": "anuṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 204,
+    "pcd_book_id": 204,
+    "toc": "Paṭṭhānapakaraṇa-anuṭīkā",
+    "tags": [
+      "abhidhamma",
+      "anuṭīkā",
+      "pañcapakaraṇa",
+      "paṭṭhāna",
+      "ṭīkā"
+    ],
+    "related_name": "abhi7"
+  },
+  {
+    "id": 1882,
+    "book": 177,
+    "paragraph": 2,
+    "title": "abhidhammāvatāro",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 205,
+    "pcd_book_id": 205,
+    "toc": "Abhidhammāvatāro",
+    "tags": [
+      "abhidhamma",
+      "abhidhammāvatāra",
+      "abhidhammāvatāro",
+      "ṭīkā"
+    ],
+    "related_name": "abhi8"
+  },
+  {
+    "id": 1883,
+    "book": 177,
+    "paragraph": 4805,
+    "title": "nāmarūpaparicchedo",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 206,
+    "pcd_book_id": 206,
+    "toc": "Nāmarūpaparicchedo",
+    "tags": [
+      "abhidhamma",
+      "abhidhammāvatāro",
+      "nāmarūpapariccheda",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1884,
+    "book": 177,
+    "paragraph": 10627,
+    "title": "paramatthavinicchayo",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 207,
+    "pcd_book_id": 207,
+    "toc": "Paramatthavinicchayo",
+    "tags": [
+      "abhidhamma",
+      "abhidhammāvatāro",
+      "paramatthavinicchaya",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1885,
+    "book": 177,
+    "paragraph": 14272,
+    "title": "saccasaṅkhepo",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 208,
+    "pcd_book_id": 208,
+    "toc": "Saccasaṅkhepo",
+    "tags": [
+      "abhidhamma",
+      "abhidhammāvatāro",
+      "saccasaṅkhepa",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1886,
+    "book": 178,
+    "paragraph": 2,
+    "title": "abhidhammatthasaṅgaho",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 209,
+    "pcd_book_id": 209,
+    "toc": "Abhidhammatthasaṅgaho",
+    "tags": [
+      "abhidhamma",
+      "abhidhammatthasaṅgaha",
+      "ṭīkā"
+    ],
+    "related_name": "abhi9"
+  },
+  {
+    "id": 1887,
+    "book": 178,
+    "paragraph": 875,
+    "title": "abhidhammatthavibhāvinīṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 210,
+    "pcd_book_id": 210,
+    "toc": "Abhidhammatthavibhāvinīṭīkā",
+    "tags": [
+      "abhidhamma",
+      "abhidhammatthasaṅgaha",
+      "ṭīkā"
+    ],
+    "related_name": "abhi9"
+  },
+  {
+    "id": 1888,
+    "book": 179,
+    "paragraph": 2,
+    "title": "abhidhammāvatāra-purāṇaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 211,
+    "pcd_book_id": 211,
+    "toc": "Abhidhammāvatāra-purāṇaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "abhidhammāvatāra",
+      "avatāra",
+      "purāṇaṭīkā",
+      "ṭīkā"
+    ],
+    "related_name": "abhi8"
+  },
+  {
+    "id": 1889,
+    "book": 179,
+    "paragraph": 872,
+    "title": "abhidhammāvatāra-abhinavaṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 212,
+    "pcd_book_id": 212,
+    "toc": "Abhidhammāvatāra-abhinavaṭīkā",
+    "tags": [
+      "abhidhamma",
+      "abhidhammāvatāra",
+      "abhinavaṭīkā",
+      "avatāra",
+      "ṭīkā"
+    ],
+    "related_name": "abhi8"
+  },
+  {
+    "id": 1890,
+    "book": 180,
+    "paragraph": 2,
+    "title": "abhidhammamātikāpāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 213,
+    "pcd_book_id": 213,
+    "toc": "Abhidhammamātikāpāḷi",
+    "tags": [
+      "abhidhamma",
+      "abhidhammamātikā",
+      "abhidhammamātikāpāḷi",
+      "mātikā",
+      "pāḷi",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1891,
+    "book": 180,
+    "paragraph": 1221,
+    "title": "mohavicchedanī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 214,
+    "pcd_book_id": 214,
+    "toc": "Mohavicchedanī",
+    "tags": [
+      "abhidhamma",
+      "abhidhammamātikā",
+      "mohavicchedanī",
+      "mātikā",
+      "pāḷi",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1892,
+    "book": 181,
+    "paragraph": 3,
+    "title": "ekakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 215,
+    "pcd_book_id": 215,
+    "toc": "Ekakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "ekakanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an1_A"
+  },
+  {
+    "id": 1893,
+    "book": 182,
+    "paragraph": 3,
+    "title": "dukanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 216,
+    "pcd_book_id": 216,
+    "toc": "Dukanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "dukanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an2"
+  },
+  {
+    "id": 1894,
+    "book": 182,
+    "paragraph": 324,
+    "title": "tikanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 217,
+    "pcd_book_id": 217,
+    "toc": "Tikanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "tikanipāta",
+      "ṭīkā"
+    ],
+    "related_name": "an3"
+  },
+  {
+    "id": 1895,
+    "book": 182,
+    "paragraph": 1023,
+    "title": "catukkanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 218,
+    "pcd_book_id": 218,
+    "toc": "Catukkanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "catukkanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an4"
+  },
+  {
+    "id": 1896,
+    "book": 183,
+    "paragraph": 3,
+    "title": "pañcakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 219,
+    "pcd_book_id": 219,
+    "toc": "Pañcakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "nipāta",
+      "pañcakanipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an5"
+  },
+  {
+    "id": 1897,
+    "book": 183,
+    "paragraph": 470,
+    "title": "chakkanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 220,
+    "pcd_book_id": 220,
+    "toc": "Chakkanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "chakkanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an6"
+  },
+  {
+    "id": 1898,
+    "book": 183,
+    "paragraph": 793,
+    "title": "sattakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 221,
+    "pcd_book_id": 221,
+    "toc": "Sattakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "nipāta",
+      "sattakanipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an7"
+  },
+  {
+    "id": 1899,
+    "book": 184,
+    "paragraph": 3,
+    "title": "aṭṭhakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 222,
+    "pcd_book_id": 222,
+    "toc": "Aṭṭhakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "aṭṭhakanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an8"
+  },
+  {
+    "id": 1900,
+    "book": 184,
+    "paragraph": 278,
+    "title": "navakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 223,
+    "pcd_book_id": 223,
+    "toc": "Navakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "navakanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an9"
+  },
+  {
+    "id": 1901,
+    "book": 184,
+    "paragraph": 466,
+    "title": "dasakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 224,
+    "pcd_book_id": 224,
+    "toc": "Dasakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "dasakanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an10"
+  },
+  {
+    "id": 1902,
+    "book": 184,
+    "paragraph": 776,
+    "title": "ekādasakanipāta-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 225,
+    "pcd_book_id": 225,
+    "toc": "Ekādasakanipāta-ṭīkā",
+    "tags": [
+      "aṅguttaranikāya",
+      "ekādasakanipāta",
+      "nipāta",
+      "sutta",
+      "sāratthamañjūsā",
+      "ṭīkā"
+    ],
+    "related_name": "an11"
+  },
+  {
+    "id": 1903,
+    "book": 185,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 226,
+    "pcd_book_id": 226,
+    "toc": "(DN)Sīlakkhandhavaggaṭīkā",
+    "tags": [
+      "dīghanikāya",
+      "līnatthappakāsanā",
+      "sutta",
+      "sīlakkhandhavagga",
+      "sīlakkhandhavaggaṭīkā",
+      "ṭīkā"
+    ],
+    "related_name": "dn1_A"
+  },
+  {
+    "id": 1904,
+    "book": 186,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 227,
+    "pcd_book_id": 227,
+    "toc": "(DN)Mahāvaggaṭīkā",
+    "tags": [
+      "dīghanikāya",
+      "līnatthappakāsanā",
+      "mahāvagga",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "dn2"
+  },
+  {
+    "id": 1905,
+    "book": 187,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 228,
+    "pcd_book_id": 228,
+    "toc": "(DN)Pāthikavaggaṭīkā",
+    "tags": [
+      "dīghanikāya",
+      "līnatthappakāsanā",
+      "pāthikavagga",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "dn3"
+  },
+  {
+    "id": 1906,
+    "book": 188,
+    "paragraph": 3,
+    "title": "sādhuvilāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 229,
+    "pcd_book_id": 229,
+    "toc": "(DN)Sīlakkhandhavaggaabhinavaṭīkā",
+    "tags": [
+      "abhinavaṭīkā",
+      "dīghanikāya",
+      "sutta",
+      "sādhuvilāsinī",
+      "sīlakkhandhavagga",
+      "ṭīkā"
+    ],
+    "related_name": "dn1_A"
+  },
+  {
+    "id": 1907,
+    "book": 189,
+    "paragraph": 3,
+    "title": "sādhuvilāsinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 230,
+    "pcd_book_id": 230,
+    "toc": "(DN)Sīlakkhandhavaggaabhinavaṭīkā",
+    "tags": [
+      "abhinavaṭīkā",
+      "dīghanikāya",
+      "sutta",
+      "sādhuvilāsinī",
+      "sīlakkhandhavagga",
+      "ṭīkā"
+    ],
+    "related_name": "dn1"
+  },
+  {
+    "id": 1908,
+    "book": 190,
+    "paragraph": 3,
+    "title": "nettippakaraṇa-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 231,
+    "pcd_book_id": 231,
+    "toc": "Nettippakaraṇa-ṭīkā",
+    "tags": [
+      "khuddakanikāya",
+      "netti",
+      "nettippakaraṇa",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "kn19"
+  },
+  {
+    "id": 1909,
+    "book": 191,
+    "paragraph": 3,
+    "title": "nettivibhāvinī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 232,
+    "pcd_book_id": 232,
+    "toc": "Nettivibhāvinī",
+    "tags": [
+      "khuddakanikāya",
+      "netti",
+      "nettivibhāvinī",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "kn19"
+  },
+  {
+    "id": 1910,
+    "book": 192,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 233,
+    "pcd_book_id": 233,
+    "toc": "(MN)Mūlapaṇṇāsa-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "majjhimanikāya",
+      "mūlapaṇṇāsa",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "mn1_A"
+  },
+  {
+    "id": 1911,
+    "book": 193,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 234,
+    "pcd_book_id": 234,
+    "toc": "(MN)Majjhimapaṇṇāsa-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "majjhimanikāya",
+      "majjhimapaṇṇāsa",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "mn2"
+  },
+  {
+    "id": 1912,
+    "book": 194,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 235,
+    "pcd_book_id": 235,
+    "toc": "(MN)Uparipaṇṇāsa-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "majjhimanikāya",
+      "sutta",
+      "uparipaṇṇāsa",
+      "ṭīkā"
+    ],
+    "related_name": "mn3"
+  },
+  {
+    "id": 1913,
+    "book": 195,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 236,
+    "pcd_book_id": 236,
+    "toc": "(SN)Sagāthāvagga-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "sagāthāvagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "sn1"
+  },
+  {
+    "id": 1914,
+    "book": 196,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 237,
+    "pcd_book_id": 237,
+    "toc": "(SN)Nidānavagga-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "nidānavagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "sn2"
+  },
+  {
+    "id": 1915,
+    "book": 197,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 238,
+    "pcd_book_id": 238,
+    "toc": "(SN)Khandhavagga-ṭīkā",
+    "tags": [
+      "khandhavagga",
+      "līnatthappakāsanā",
+      "saṃyuttanikāya",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "sn3"
+  },
+  {
+    "id": 1916,
+    "book": 198,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 239,
+    "pcd_book_id": 239,
+    "toc": "(SN)Saḷāyatanavagga-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "saḷāyatanavagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "sn4"
+  },
+  {
+    "id": 1917,
+    "book": 199,
+    "paragraph": 3,
+    "title": "līnatthappakāsanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 240,
+    "pcd_book_id": 240,
+    "toc": "(SN)Mahāvagga-ṭīkā",
+    "tags": [
+      "līnatthappakāsanā",
+      "mahāvagga",
+      "saṃyuttanikāya",
+      "sutta",
+      "ṭīkā"
+    ],
+    "related_name": "sn5"
+  },
+  {
+    "id": 1918,
+    "book": 200,
+    "paragraph": 2,
+    "title": "vinayavinicchayo",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 241,
+    "pcd_book_id": 241,
+    "toc": "Vinayavinicchayo",
+    "tags": [
+      "vinaya",
+      "vinayavinicchaya",
+      "vinicchaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin8"
+  },
+  {
+    "id": 1919,
+    "book": 200,
+    "paragraph": 10176,
+    "title": "uttaravinicchayo",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 242,
+    "pcd_book_id": 242,
+    "toc": "Uttaravinicchayo",
+    "tags": [
+      "uttaravinicchaya",
+      "vinaya",
+      "vinicchaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin9"
+  },
+  {
+    "id": 1920,
+    "book": 201,
+    "paragraph": 2,
+    "title": "vinayavinicchaya-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 243,
+    "pcd_book_id": 243,
+    "toc": "Vinayavinicchaya-ṭīkā",
+    "tags": [
+      "vinaya",
+      "vinayavinicchaya",
+      "vinayavinicchayaṭīkā",
+      "vinicchaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin8"
+  },
+  {
+    "id": 1921,
+    "book": 201,
+    "paragraph": 4270,
+    "title": "uttaravinicchaya-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 244,
+    "pcd_book_id": 244,
+    "toc": "Uttaravinicchaya-ṭīkā",
+    "tags": [
+      "uttaravinicchaya",
+      "uttaravinicchayaṭīkā",
+      "vinaya",
+      "vinicchaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin9"
+  },
+  {
+    "id": 1922,
+    "book": 202,
+    "paragraph": 3,
+    "title": "pācityādiyojanā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 245,
+    "pcd_book_id": 245,
+    "toc": "Pācityādiyojanā",
+    "tags": [
+      "pācittiyapāḷi",
+      "pācityādiyojanā",
+      "suttavibhaṅga",
+      "uttaravinicchayaṭīkā",
+      "vinaya",
+      "yojanā",
+      "ṭīkā"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1923,
+    "book": 203,
+    "paragraph": 3,
+    "title": "khuddasikkhā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 246,
+    "pcd_book_id": 246,
+    "toc": "Khuddasikkhā",
+    "tags": [
+      "khuddasikkhā",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin10"
+  },
+  {
+    "id": 1924,
+    "book": 203,
+    "paragraph": 1620,
+    "title": "khuddasikkhā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 247,
+    "pcd_book_id": 247,
+    "toc": "Khuddasikkhā-purāṇaṭīkā",
+    "tags": [
+      "khuddasikkhā",
+      "purāṇaṭīkā",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin10"
+  },
+  {
+    "id": 1925,
+    "book": 203,
+    "paragraph": 2361,
+    "title": "khuddasikkhā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 248,
+    "pcd_book_id": 248,
+    "toc": "Khuddasikkhā-abhinavaṭīkā",
+    "tags": [
+      "abhinavaṭīkā",
+      "khuddasikkhā",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1926,
+    "book": 203,
+    "paragraph": 3100,
+    "title": "mūlasikkhā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 249,
+    "pcd_book_id": 249,
+    "toc": "Mūlasikkhā",
+    "tags": [
+      "mūlasikkhā",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1927,
+    "book": 203,
+    "paragraph": 3481,
+    "title": "mūlasikkhā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 250,
+    "pcd_book_id": 250,
+    "toc": "Mūlasikkhā-ṭīkā",
+    "tags": [
+      "mūlasikkhā",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin11"
+  },
+  {
+    "id": 1928,
+    "book": 204,
+    "paragraph": 3,
+    "title": "sāratthadīpanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 251,
+    "pcd_book_id": 251,
+    "toc": "Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)",
+    "tags": [
+      "dīpanī",
+      "mahāvibhaṅga",
+      "paṭhamo bhāgo",
+      "pārājikapāḷi",
+      "suttavibhaṅga",
+      "sāratthadīpanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1929,
+    "book": 205,
+    "paragraph": 3,
+    "title": "sāratthadīpanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 252,
+    "pcd_book_id": 252,
+    "toc": "(SAD) Pārājika-ṭīkā",
+    "tags": [
+      "dutiyo bhāgo",
+      "dīpanī",
+      "mahāvibhaṅga",
+      "pārājikapāḷi",
+      "suttavibhaṅga",
+      "sāratthadīpanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1930,
+    "book": 206,
+    "paragraph": 3,
+    "title": "sāratthadīpanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 253,
+    "pcd_book_id": 253,
+    "toc": "(SAD) Pācittiya-ṭīkā",
+    "tags": [
+      "dīpanī",
+      "mahāvibhaṅga",
+      "pācittiyapāḷi",
+      "suttavibhaṅga",
+      "sāratthadīpanī",
+      "tatiyo bhāgo",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1931,
+    "book": 206,
+    "paragraph": 717,
+    "title": "sāratthadīpanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 254,
+    "pcd_book_id": 254,
+    "toc": "(SAD) Mahāvagga-ṭīkā",
+    "tags": [
+      "dīpanī",
+      "khandhaka",
+      "mahāvagga",
+      "sāratthadīpanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin3"
+  },
+  {
+    "id": 1932,
+    "book": 206,
+    "paragraph": 1753,
+    "title": "sāratthadīpanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 255,
+    "pcd_book_id": 255,
+    "toc": "(SAD) Cūḷavagga-ṭīkā",
+    "tags": [
+      "cūḷavagga",
+      "dīpanī",
+      "khandhaka",
+      "sāratthadīpanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin4"
+  },
+  {
+    "id": 1933,
+    "book": 206,
+    "paragraph": 2154,
+    "title": "sāratthadīpanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 256,
+    "pcd_book_id": 256,
+    "toc": "(SAD) Parivāra-ṭīkā",
+    "tags": [
+      "dīpanī",
+      "parivāra",
+      "parivārapāḷi",
+      "sāratthadīpanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin5"
+  },
+  {
+    "id": 1934,
+    "book": 207,
+    "paragraph": 3,
+    "title": "pātimokkhapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 257,
+    "pcd_book_id": 257,
+    "toc": "Bhikkhupātimokkhapāḷi",
+    "tags": [
+      "bhikkhupātimokkha",
+      "dvemātikāpāḷi",
+      "pātimokkha",
+      "pāḷi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin6"
+  },
+  {
+    "id": 1935,
+    "book": 207,
+    "paragraph": 524,
+    "title": "pātimokkhapāḷi",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 258,
+    "pcd_book_id": 258,
+    "toc": "Bhikkhunīpātimokkhapāḷi",
+    "tags": [
+      "bhikkhunī",
+      "bhikkhupātimokkha",
+      "dvemātikāpāḷi",
+      "pātimokkha",
+      "pāḷi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin6"
+  },
+  {
+    "id": 1936,
+    "book": 207,
+    "paragraph": 1215,
+    "title": "kaṅkhāvitaraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 259,
+    "pcd_book_id": 259,
+    "toc": "Kaṅkhāvitaraṇī-aṭṭhakathā",
+    "tags": [
+      "dvemātikāpāḷi",
+      "kaṅkhāvitaraṇī",
+      "pātimokkha",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin6"
+  },
+  {
+    "id": 1937,
+    "book": 208,
+    "paragraph": 3,
+    "title": "vinayasaṅgaha-aṭṭhakathā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 260,
+    "pcd_book_id": 260,
+    "toc": "Vinayasaṅgaha-aṭṭhakathā",
+    "tags": [
+      "vinaya",
+      "vinayasaṅgaha",
+      "ṭīkā"
+    ],
+    "related_name": "vin7"
+  },
+  {
+    "id": 1938,
+    "book": 209,
+    "paragraph": 3,
+    "title": "vajirabuddhi-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 261,
+    "pcd_book_id": 261,
+    "toc": "Vajirabuddhi-ṭīkā",
+    "tags": [
+      "vajirabuddhi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1939,
+    "book": 209,
+    "paragraph": 166,
+    "title": "vajirabuddhi-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 262,
+    "pcd_book_id": 262,
+    "toc": "Pārājikavaṇṇanā",
+    "tags": [
+      "mahāvibhaṅga",
+      "pārājika",
+      "pārājikapāḷi",
+      "suttavibhaṅga",
+      "vajirabuddhi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1940,
+    "book": 209,
+    "paragraph": 992,
+    "title": "vajirabuddhi-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 263,
+    "pcd_book_id": 263,
+    "toc": "Pācittiyavaṇṇanā",
+    "tags": [
+      "pācittiya",
+      "pācittiyapāḷi",
+      "suttavibhaṅga",
+      "vajirabuddhi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1941,
+    "book": 209,
+    "paragraph": 1708,
+    "title": "vajirabuddhi-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 264,
+    "pcd_book_id": 264,
+    "toc": "Mahāvaggavaṇṇanā",
+    "tags": [
+      "khandhaka",
+      "mahāvagga",
+      "vajirabuddhi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": null
+  },
+  {
+    "id": 1942,
+    "book": 209,
+    "paragraph": 2217,
+    "title": "vajirabuddhi-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 265,
+    "pcd_book_id": 265,
+    "toc": "Cūḷavaggavaṇṇanā",
+    "tags": [
+      "cūḷavagga",
+      "khandhaka",
+      "vajirabuddhi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin4"
+  },
+  {
+    "id": 1943,
+    "book": 209,
+    "paragraph": 2428,
+    "title": "vajirabuddhi-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 266,
+    "pcd_book_id": 266,
+    "toc": "Parivāravaṇṇanā",
+    "tags": [
+      "parivāra",
+      "parivārapāḷi",
+      "vajirabuddhi",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin5"
+  },
+  {
+    "id": 1944,
+    "book": 210,
+    "paragraph": 3,
+    "title": "vimativinodanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 267,
+    "pcd_book_id": 267,
+    "toc": "Bhikkhuvibhaṅgavaṇṇanā",
+    "tags": [
+      "mahāvibhaṅga",
+      "pārājikapāḷi",
+      "suttavibhaṅga",
+      "vimativinodanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1945,
+    "book": 210,
+    "paragraph": 1658,
+    "title": "vimativinodanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 268,
+    "pcd_book_id": 268,
+    "toc": "Bhikkhunīvibhaṅgavaṇṇanā",
+    "tags": [
+      "bhikkhunī",
+      "bhikkhunīvibhaṅga",
+      "pācittiyapāḷi",
+      "suttavibhaṅga",
+      "vimativinodanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1946,
+    "book": 210,
+    "paragraph": 1779,
+    "title": "vimativinodanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 269,
+    "pcd_book_id": 269,
+    "toc": "Mahāvaggavaṇṇanā",
+    "tags": [
+      "khandhaka",
+      "mahāvagga",
+      "vimativinodanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin3"
+  },
+  {
+    "id": 1947,
+    "book": 210,
+    "paragraph": 2431,
+    "title": "vimativinodanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 270,
+    "pcd_book_id": 270,
+    "toc": "Cūḷavaggavaṇṇanā",
+    "tags": [
+      "cūḷavagga",
+      "khandhaka",
+      "vimativinodanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin4"
+  },
+  {
+    "id": 1948,
+    "book": 210,
+    "paragraph": 2792,
+    "title": "vimativinodanī-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 271,
+    "pcd_book_id": 271,
+    "toc": "Parivāravaṇṇanā",
+    "tags": [
+      "parivāra",
+      "parivārapāḷi",
+      "vimativinodanī",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin5"
+  },
+  {
+    "id": 1949,
+    "book": 211,
+    "paragraph": 3,
+    "title": "vinayālaṅkāra-ṭīkā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 272,
+    "pcd_book_id": 272,
+    "toc": "Vinayālaṅkāra-ṭīkā",
+    "tags": [
+      "vinaya",
+      "vinayālaṅkāra",
+      "ṭīkā"
+    ],
+    "related_name": "vin7"
+  },
+  {
+    "id": 1950,
+    "book": 212,
+    "paragraph": 2,
+    "title": "kaṅkhāvitaraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 273,
+    "pcd_book_id": 273,
+    "toc": "Kaṅkhāvitaraṇīpurāṇa-ṭīkā",
+    "tags": [
+      "kaṅkhāvitaraṇī",
+      "purāṇaṭīkā",
+      "pātimokkha",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin6"
+  },
+  {
+    "id": 1951,
+    "book": 212,
+    "paragraph": 671,
+    "title": "kaṅkhāvitaraṇī",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 274,
+    "pcd_book_id": 274,
+    "toc": "Kaṅkhāvitaraṇī-abhinavaṭīkā",
+    "tags": [
+      "abhinavaṭīkā",
+      "kaṅkhāvitaraṇī",
+      "pātimokkha",
+      "vinaya",
+      "ṭīkā"
+    ],
+    "related_name": "vin6"
+  },
+  {
+    "id": 1952,
+    "book": 213,
+    "paragraph": 3,
+    "title": "vinayapitaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 275,
+    "pcd_book_id": 275,
+    "toc": "(VN)Pārājikapāḷi",
+    "tags": [
+      "mahāvibhaṅga",
+      "mūla",
+      "pārājika",
+      "pārājikapāḷi",
+      "pāḷi",
+      "suttavibhaṅga",
+      "vinaya"
+    ],
+    "related_name": "vin1"
+  },
+  {
+    "id": 1953,
+    "book": 214,
+    "paragraph": 3,
+    "title": "vinayapitaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 276,
+    "pcd_book_id": 276,
+    "toc": "(VN)Pācittiyapāḷi",
+    "tags": [
+      "mahāvibhaṅga",
+      "mūla",
+      "pācittiyapāḷi",
+      "pāḷi",
+      "suttavibhaṅga",
+      "vinaya"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1954,
+    "book": 215,
+    "paragraph": 3,
+    "title": "vinayapitaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 277,
+    "pcd_book_id": 277,
+    "toc": "(VN)Mahāvaggapāḷi",
+    "tags": [
+      "khandhaka",
+      "mahāvagga",
+      "mūla",
+      "pāḷi",
+      "vinaya"
+    ],
+    "related_name": "vin3"
+  },
+  {
+    "id": 1955,
+    "book": 216,
+    "paragraph": 3,
+    "title": "vinayapitaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 278,
+    "pcd_book_id": 278,
+    "toc": "(VN)Cūḷavaggapāḷi",
+    "tags": [
+      "cūḷavagga",
+      "khandhaka",
+      "mūla",
+      "pāḷi",
+      "vinaya"
+    ],
+    "related_name": "vin4"
+  },
+  {
+    "id": 1956,
+    "book": 217,
+    "paragraph": 3,
+    "title": "vinayapitaka",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 279,
+    "pcd_book_id": 279,
+    "toc": "(VN)Parivārapāḷi",
+    "tags": [
+      "mūla",
+      "parivāra",
+      "pāḷi",
+      "vinaya"
+    ],
+    "related_name": "vin5"
+  },
+  {
+    "id": 1957,
+    "book": 139,
+    "paragraph": 925,
+    "title": "samantapāsādikā",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 280,
+    "pcd_book_id": 280,
+    "toc": "Bhikkhunīvibhaṅgavaṇṇanā",
+    "tags": [
+      "aṭṭhakathā",
+      "bhikkhunī",
+      "bhikkhunīvibhaṅga",
+      "pācittiya",
+      "pācittiya-aṭṭhakathā",
+      "samantapāsādikā",
+      "suttavibhaṅga",
+      "vinaya"
+    ],
+    "related_name": "vin2"
+  },
+  {
+    "id": 1958,
+    "book": 214,
+    "paragraph": 2162,
+    "title": "(VN)Bhikkhunīvibhaṅgo",
+    "created_at": "2023-11-24T22:20:49.000000Z",
+    "updated_at": "2023-11-24T22:20:49.000000Z",
+    "sn": 281,
+    "pcd_book_id": 281,
+    "toc": "(VN)Bhikkhunīvibhaṅgo",
+    "tags": [
+      "bhikkhunī",
+      "bhikkhunīvibhaṅga",
+      "mūla",
+      "pācittiyapāḷi",
+      "pāḷi",
+      "suttavibhaṅga",
+      "vinaya"
+    ],
+    "related_name": "vin2"
+  }
+]
