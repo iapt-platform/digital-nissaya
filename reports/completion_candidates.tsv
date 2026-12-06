@@ -1,0 +1,64 @@
+book	para	书名	channel名	channel	progress	版本	版本置信度	样本包含度	候选文本
+116	3	Khuddakapāṭha-aṭṭhakathā	similar nissaya-谢卿	af412adb-1731-4fa1-af49-54f8efb2361c	0.001	မိုးထိမူ (ပ)	确定	0.961	pmp/attha_ku_05_01 pmp/attha_ku_05_01_sheet140 bio/109
+118	3	Mahāniddesa-aṭṭhakathā	nissaya	90d27c2b-f4b6-420d-a511-87db7a1e93ff	0.018	မိုးထိမူ (ပ)	很可能	0.699	pmp/mula_ku_16_sheet054 pmp/mula_ku_16 bio/098
+75	3	Dhātukathāpāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.038	ဘာသာဋီကာ	确定	0.951	pmp/mula_bi_03_bhasatika
+74	3	Vibhaṅgapāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.048	ဘာသာဋီကာ	确定	0.941	pmp/mula_bi_02_bhasatika
+149	3	Mahāniddesapāḷi	miuthi-မိုးထိ	a63d2257-29a9-4467-9f87-4b7d8995f6b0	0.056	မိုးထိမူ (ပ)	确定	0.894	pmp/mula_ku_16 pmp/mula_ku_16_sheet054 bio/098
+165	3	(MN)Majjhimapaṇṇāsapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.11	သာသနာရေးမူ	确定	0.942	pmp/mula_ma_02_sheet024
+115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	danatiuna-ဒန့်တိုင်	df088075-0e67-42e6-b71f-ec052fed394c	0.115	ဒန့်တိုင်	确定	0.875	bio/125 pmp/attha_ku_zat_06_sheet153
+73	3	Dhammasaṅgaṇīpāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.146	ဘာသာဋီကာ	确定	0.906	pmp/mula_bi_01_bhasatika
+215	3	(VN)Mahāvaggapāḷi	နိဿယ-2	1bff124a-1d29-419a-a3f3-08c8d06609d4	0.157	ဘာသာဋီကာ	确定	0.944	pmp/mula_vi_03_bhasatika
+217	3	(VN)Parivārapāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.207	ဘာသာဋီကာ	确定	0.934	pmp/mula_vi_05_bhasatika
+125	3	Suttanipāta-aṭṭhakathā	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.267	မိုးထိမူ (တ)	很可能	0.707	pmp/attha_ku_05_02_sheet142
+96	4	Dhammasaṅgaṇī-aṭṭhakathā	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.276	ပြည်မူ (ပ)	很可能	0.821	pmp/attha_bi_01_sheet173
+94	3	(DN) Mahāvaggapāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.282	ဘာသာဋီကာ	很可能	0.849	pmp/mula_di_02_bhasatika
+216	3	(VN)Cūḷavaggapāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.298	ဘာသာဋီကာ	确定	0.869	pmp/mula_vi_04_bhasatika
+77	3	Kathāvatthupāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.322	ဘာသာဋီကာ	确定	0.892	pmp/mula_bi_05_bhasatika
+169	3	(SN)Khandhavaggo	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.361	သာသနာရေးမူ	很可能	0.841	pmp/mula_sa_03_sheet028
+205	3	(SAD) Pārājika-ṭīkā	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.368	ရှေးမူ	确定	0.969	pmp/tika_vi_02_sheet529
+213	3	(VN)Pārājikapāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.374	ဘာသာဋီကာ	确定	0.896	pmp/mula_vi_01_bhasatika
+76	3	Puggalapaññattipāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.38	ဘာသာဋီကာ	确定	0.95	pmp/mula_bi_04_bhasatika
+105	3	(DN) Pāthikavaggaṭṭhakathā	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.387	ဘာဋီ	很可能	0.786	pmp/attha_di_03_sheet111
+111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	9e4355fa-243b-4288-b194-d67f8d6db75e	0.389	မဟာဇေယျမင်းကျောင်း	确定	0.903	pmp/attha_ku_zat_02_sheet510
+149	3	Mahāniddesapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.448	မိုးထိမူ (ပ)	确定	0.883	bio/098 pmp/mula_ku_16_sheet054 pmp/mula_ku_16
+124	3	Itivuttaka-aṭṭhakathā	miuthi-မိုးထိ	a63d2257-29a9-4467-9f87-4b7d8995f6b0	0.468	မိုးထိမူ (ပ)	很可能	0.763	pmp/attha_ku_04_sheet139
+83	3	Ekādasakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.49	ဦးပညိဿရမူ (ပဉ္စ)	确定	0.94	pmp/mula_an_11_sheet035
+167	3	(SN)Sagāthāvaggo	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.506	သာသနာရေးမူ	确定	0.888	pmp/mula_sa_01_sheet026
+203	3	Khuddasikkhā	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.521	ဘာသာဋီကာ	很可能	0.663	pmp/annya_vi_05_01_bhasatika
+87	3	Catukkanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.534	ဦးပညိဿရမူ (ဒု)	确定	0.97	pmp/mula_an_04_sheet032
+170	3	(SN)Saḷāyatanavaggo	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.553	သာသနာရေးမူ	确定	0.866	pmp/mula_sa_04_sheet029
+82	3	Dasakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.568	ဦးပညိဿရမူ (ပဉ္စ)	确定	0.945	pmp/mula_an_10_sheet035
+93	3	(DN) Sīlakkhandhavaggapāḷi	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.577	ဘာသာဋီကာ	确定	0.927	pmp/mula_di_01_bhasatika
+84	3	Ekakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.578	ဦးပညိဿရမူ (ပ)	确定	0.909	pmp/mula_an_01_sheet031
+166	3	(MN)Uparipaṇṇāsapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.579	သာသနာရေးမူ	很可能	0.837	pmp/mula_ma_03_sheet025
+122	3	Dhammapada-aṭṭhakathā	Sujanābhivaṃsa-သုဇနာဘိဝံသ	6d8338f0-8cfe-4e04-80b9-52802a2495d0	0.58	ဘာဋီ	很可能	0.842	pmp/attha_ku_02_01
+159	3	Suttanipātapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.585	မိုးထိမူ	很可能	0.956	bio/087 pmp/mula_ku_05_sheet040 pmp/mula_ku_05
+85	3	Dukanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.601	ဦးပညိဿရမူ (ပ)	确定	0.891	pmp/mula_an_02_sheet031
+164	3	(MN)Mūlapaṇṇāsapāḷi	Sujanābhivaṃsa-သုဇနာဘိဝံသ	6d8338f0-8cfe-4e04-80b9-52802a2495d0	0.61	သာသနာရေးမူ	确定	0.919	pmp/mula_ma_01_sheet023
+122	3	Dhammapada-aṭṭhakathā	သာရဒဿီ-sāradassī	a5c8e52c-9028-43d5-b0e1-6596681af41a	0.612	ပြာသာဒ်မူ (စ)	很可能	0.723	bio/106 pmp/attha_ku_02_02_sheet136
+91	3	Aṭṭhakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.626	ဦးပညိဿရမူ (စ)	确定	0.973	pmp/mula_an_08_sheet034
+171	3	(SN)Mahāvaggo	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.634	သာသနာရေးမူ	确定	0.888	pmp/mula_sa_05_sheet030
+168	3	(SN)Nidānavaggo	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.637	သာသနာရေးမူ	很可能	0.772	pmp/mula_sa_02_sheet027
+86	3	Tikanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.639	ဦးပညိဿရမူ (ပ)	确定	0.9	pmp/mula_an_03_sheet031
+151	3	Paṭisambhidāmaggapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.64	သာသနာရေးမူ	确定	0.937	pmp/mula_ku_18_sheet057
+88	3	Pañcakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.641	ဦးပညိဿရမူ (တ)	确定	0.953	pmp/mula_an_05_sheet033
+89	3	Chakkanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.644	ဦးပညိဿရမူ (တ)	确定	0.948	pmp/mula_an_06_sheet033
+154	3	Khuddakapāṭhapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.646	မိုးထိမူ	很可能	0.941	pmp/mula_ku_01 pmp/mula_ku_01_sheet036 bio/083
+143	3	Therāpadānapāḷi(Paṭhamo bhāgo)	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.658	မိုးထိမူ (ဒု)	确定	0.889	pmp/mula_ku_10 pmp/mula_ku_10_sheet046 bio/092
+125	3	Suttanipāta-aṭṭhakathā	miuthi-မိုးထိ	a63d2257-29a9-4467-9f87-4b7d8995f6b0	0.662	မိုးထိမူ (ဒု)	很可能	0.727	pmp/attha_ku_05_02 pmp/attha_ku_05_02_sheet141 bio/110
+121	3	Nettippakaraṇa-aṭṭhakathā	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္	91982216-b908-478a-90b7-b0dbf2427cac	0.664	ချောင်းကောက်မူ (ဒု)	确定	0.936	bio/131 pmp/attha_ku_20_sheet167 pmp/attha_ku_20
+158	3	Itivuttakapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.685	သဇ္ဇနောဒယ	确定	0.886	pmp/mula_ku_04_sheet520
+92	3	Navakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.693	ဦးပညိဿရမူ (ပဉ္စ)	确定	0.913	pmp/mula_an_09_sheet035
+113	4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	9e4355fa-243b-4288-b194-d67f8d6db75e	0.695	မဟာဇေယျမင်းကျောင်း	很可能	0.791	pmp/attha_ku_zat_04_sheet511
+117	3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.711	ဒန့်တိုင်	很可能	0.823	bio/126 pmp/attha_ku_zat_07_sheet160
+90	3	Sattakanipātapāḷi	sāsanāre-သာသနာရေး	ece657a7-9dcd-426a-9ec0-1e5585c79614	0.722	ဦးပညိဿရမူ (စ)	确定	0.964	pmp/mula_an_07_sheet034
+172	3	Dhammasaṅgaṇī-mūlaṭīkā	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.773	ဘာဋီမူ (ဒု)	确定	0.888	bio/150 pmp/tika_bi_01_sheet525 pmp/tika_bi_01
+139	925	Bhikkhunīvibhaṅgavaṇṇanā	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.795	ဘာဋီမူ (ဒု)	确定	0.928	pmp/attha_vi_02_sheet085
+106	3	Therīgāthā-aṭṭhakathā	kusalavatī-ကုသလဝတီ	288d7230-cb51-4df9-a721-9dd300fc3bbf	0.834	သကျဓီတာ	确定	0.907	pmp/attha_ku_09_sheet334
+99	3	Ekakanipāta-aṭṭhakathā	miuthi-မိုးထိ	a63d2257-29a9-4467-9f87-4b7d8995f6b0	0.837	မိုးထိမူ (ဒု)	很可能	0.743	pmp/attha_an_01 pmp/attha_an_01_sheet127 bio/075
+98	173	Puggalapaññatti-aṭṭhakathā	Bhāsāṭīkā-ဘာသာဋီကာ	136fcd1a-3ef1-432c-8cfa-51eec1b68211	0.845	ဘာဋီ	确定	0.974	bio/149 pmp/attha_bi_03_sheet183
+157	3	Udānapāḷi	miuthi-မိုးထိ	a63d2257-29a9-4467-9f87-4b7d8995f6b0	0.849	သဇ္ဇနောဒယ	确定	0.912	pmp/mula_ku_03_sheet519
+152	3	Milindapañhapāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.869	အာဒိစ္စဝံသမူ	很可能	0.683	pmp/mula_ku_19_sheet522
+161	3	Petavatthupāḷi	နိဿယ	a73e1d78-9666-4cb2-b909-f235aa3362e5	0.872	မိုးထိမူ	很可能	0.845	bio/089 pmp/mula_ku_07_sheet042 pmp/mula_ku_07
+108	3	Buddhavaṃsa-aṭṭhakathā	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	9e4355fa-243b-4288-b194-d67f8d6db75e	0.898	မဟာဇေယျမင်းကျောင်း	很可能	0.829	pmp/attha_ku_12_sheet336
+127	3	Petavatthu-aṭṭhakathā	miuthi-မိုးထိ	a63d2257-29a9-4467-9f87-4b7d8995f6b0	0.899	မိုးထိ	很可能	0.749	pmp/attha_ku_07_sheet145

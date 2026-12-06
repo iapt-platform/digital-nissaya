@@ -1,0 +1,2759 @@
+{
+ "mula_vi_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_vi_01"
+  },
+  {
+   "label": "ပခုက္ကူမူ",
+   "file": "mula_vi_01_pakhokku",
+   "pg": "1-381",
+   "from": 1,
+   "to": 381
+  },
+  {
+   "label": "ဘုရားကြီးမူ",
+   "file": "mula_vi_01_bhurakyi",
+   "from": 1,
+   "to": 381,
+   "pg": "1-381"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_vi_01_bhasatika",
+   "from": 1,
+   "to": 381,
+   "pg": "1-381"
+  }
+ ],
+ "mula_vi_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_vi_02"
+  },
+  {
+   "label": "ဘုရားကြီးမူ",
+   "file": "mula_vi_02_bhurakyi",
+   "pg": "1-470",
+   "from": 1,
+   "to": 470
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_vi_02_bhasatika",
+   "from": 1,
+   "to": 470,
+   "pg": "1-470"
+  }
+ ],
+ "mula_di_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_di_01"
+  },
+  {
+   "label": "ပခုက္ကူမူ",
+   "file": "mula_di_01_pakhokku",
+   "pg": "1-236",
+   "from": 1,
+   "to": 236
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_di_01_bhasatika",
+   "from": 1,
+   "to": 236,
+   "pg": "1-236"
+  },
+  {
+   "label": "နေရင်းမူ",
+   "file": "mula_di_01_sheet014",
+   "from": 1,
+   "to": 236,
+   "pg": "1-236"
+  }
+ ],
+ "mula_di_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_di_02"
+  },
+  {
+   "label": "ပခုက္ကူမူ",
+   "file": "mula_di_02_pakhokku",
+   "pg": "1-283",
+   "from": 1,
+   "to": 283
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_di_02_bhasatika",
+   "from": 1,
+   "to": 283,
+   "pg": "1-283"
+  },
+  {
+   "label": "နေရင်းမူ (ပ)",
+   "file": "mula_di_02_sheet017",
+   "from": 1,
+   "to": 161,
+   "pg": "1-161"
+  },
+  {
+   "label": "နေရင်းမူ (ဒု)",
+   "file": "mula_di_02_sheet018",
+   "from": 162,
+   "to": 283,
+   "pg": "162-283"
+  }
+ ],
+ "mula_di_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_di_03"
+  },
+  {
+   "label": "ပခုက္ကူမူ",
+   "file": "mula_di_03_pakhokku",
+   "from": 1,
+   "to": 260,
+   "pg": "1-260"
+  },
+  {
+   "label": "နေရင်းမူ",
+   "file": "mula_di_03_sheet022",
+   "from": 1,
+   "to": 260,
+   "pg": "1-260"
+  }
+ ],
+ "attha_di_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_di_01"
+  },
+  {
+   "label": "ပခုက္ကူမူ (ဒု)",
+   "file": "attha_di_01_sheet098",
+   "from": 122,
+   "to": 338,
+   "pg": "122-338"
+  },
+  {
+   "label": "နေရင်းမူ (ဒု)",
+   "file": "attha_di_01_sheet100",
+   "from": 122,
+   "to": 338,
+   "pg": "122-338"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_di_01_sheet101",
+   "from": 1,
+   "to": 92,
+   "pg": "1-92"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_di_01_sheet102",
+   "from": 93,
+   "to": 165,
+   "pg": "93-165"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "attha_di_01_sheet103",
+   "from": 166,
+   "to": 262,
+   "pg": "166-262"
+  },
+  {
+   "label": "ဘာဋီမူ (စ)",
+   "file": "attha_di_01_sheet104",
+   "from": 263,
+   "to": 338,
+   "pg": "263-338"
+  },
+  {
+   "label": "ပခုက္ကူမူ (ပ)",
+   "file": "attha_di_01_sheet097",
+   "from": 1,
+   "to": 121,
+   "pg": "1-121"
+  },
+  {
+   "label": "နေရင်းမူ (ပ)",
+   "file": "attha_di_01_sheet099",
+   "from": 1,
+   "to": 121,
+   "pg": "1-121"
+  }
+ ],
+ "attha_di_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_di_02"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_di_02_sheet108",
+   "from": 106,
+   "to": 207,
+   "pg": "106-207"
+  },
+  {
+   "label": "ပခုက္ကူမူ (ပ)",
+   "file": "attha_di_02_sheet105",
+   "from": 1,
+   "to": 207,
+   "pg": "1-207"
+  },
+  {
+   "label": "ပခုက္ကူမူ (ဒု)",
+   "file": "attha_di_02_sheet106",
+   "from": 208,
+   "to": 403,
+   "pg": "208-403"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_di_02_sheet107",
+   "from": 1,
+   "to": 105,
+   "pg": "1-105"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "attha_di_02_sheet109",
+   "from": 208,
+   "to": 403,
+   "pg": "208-403"
+  }
+ ],
+ "attha_di_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_di_03"
+  },
+  {
+   "label": "ပခုက္ကူ",
+   "file": "attha_di_03_sheet110",
+   "from": 1,
+   "to": 251,
+   "pg": "1-251"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_di_03_sheet111",
+   "from": 1,
+   "to": 100,
+   "pg": "1-100"
+  }
+ ],
+ "annya_bi_01": [
+  {
+   "label": "ပြည်မူ (ပ)",
+   "file": "annya_bi_01_sheet168",
+   "from": 1,
+   "to": 190,
+   "pg": "1-190"
+  },
+  {
+   "label": "ပြည်မူ (ဒု)",
+   "file": "annya_bi_01_sheet169",
+   "from": 191,
+   "to": 370,
+   "pg": "191-370"
+  }
+ ],
+ "annya_bi_02": [
+  {
+   "label": "ပြည်မူ (တ)",
+   "file": "annya_bi_02_sheet170",
+   "from": 1,
+   "to": 147,
+   "pg": "1-147"
+  },
+  {
+   "label": "ပြည်မူ (စ)",
+   "file": "annya_bi_02_sheet171",
+   "from": 148,
+   "to": 221,
+   "pg": "148-221"
+  },
+  {
+   "label": "ပြည်မူ (မ)",
+   "file": "annya_bi_02_sheet172",
+   "from": 222,
+   "to": 356,
+   "pg": "222-356"
+  }
+ ],
+ "attha_bi_01": [
+  {
+   "label": "ပြည်မူ (ပ)",
+   "file": "attha_bi_01_sheet173",
+   "from": 1,
+   "to": 149,
+   "pg": "1-149"
+  },
+  {
+   "label": "ပြည်မူ (တ)",
+   "file": "attha_bi_01_sheet175",
+   "from": 290,
+   "to": 454,
+   "pg": "290-454"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_bi_01_sheet176",
+   "from": 1,
+   "to": 96,
+   "pg": "1-96"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_bi_01_sheet177",
+   "from": 97,
+   "to": 223,
+   "pg": "97-223"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "attha_bi_01_sheet178",
+   "from": 224,
+   "to": 355,
+   "pg": "224-355"
+  },
+  {
+   "label": "ဘာဋီမူ (စ)",
+   "file": "attha_bi_01_sheet179",
+   "from": 356,
+   "to": 454,
+   "pg": "356-454"
+  },
+  {
+   "label": "ပြည်မူ (ဒု)",
+   "file": "attha_bi_01_sheet174",
+   "from": 150,
+   "to": 289,
+   "pg": "150-289"
+  }
+ ],
+ "annya_sadda_07": [
+  {
+   "label": "ဦးဗုဓ် (ပ)",
+   "file": "annya_sadda_07_sheet404",
+   "from": 1,
+   "to": 222,
+   "pg": "1-222"
+  },
+  {
+   "label": "ဦးဗုဓ် (ဒု)",
+   "file": "annya_sadda_07_sheet405",
+   "from": 223,
+   "to": 418,
+   "pg": "223-418"
+  }
+ ],
+ "annya_sadda_08": [
+  {
+   "label": "ဦးဗုဓ် (ပ)",
+   "file": "annya_sadda_08_sheet406",
+   "from": 1,
+   "to": 212,
+   "pg": "1-212"
+  },
+  {
+   "label": "ဦးဗုဓ် (ဒု)",
+   "file": "annya_sadda_08_sheet407",
+   "from": 212,
+   "to": 391,
+   "pg": "212-391"
+  }
+ ],
+ "annya_sadda_09": [
+  {
+   "label": "ဦးဗုဓ် (ပ)",
+   "file": "annya_sadda_09_sheet408",
+   "from": 1,
+   "to": 230,
+   "pg": "1-230"
+  },
+  {
+   "label": "ဦးဗုဓ် (ဒု)",
+   "file": "annya_sadda_09_sheet409",
+   "from": 230,
+   "to": 482,
+   "pg": "230-294,296-482"
+  }
+ ],
+ "mula_ma_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ma_01"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_ma_01_sheet023",
+   "from": 1,
+   "to": 415,
+   "pg": "1-415"
+  }
+ ],
+ "mula_ma_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ma_02"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_ma_02_sheet024",
+   "from": 1,
+   "to": 439,
+   "pg": "1-439"
+  }
+ ],
+ "mula_ma_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ma_03"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_ma_03_sheet025",
+   "from": 1,
+   "to": 352,
+   "pg": "1-352"
+  }
+ ],
+ "mula_sa_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_sa_01"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_sa_01_sheet026",
+   "from": 1,
+   "to": 242,
+   "pg": "1-242"
+  }
+ ],
+ "mula_sa_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_sa_02"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_sa_02_sheet027",
+   "from": 243,
+   "to": 472,
+   "pg": "243-472"
+  }
+ ],
+ "mula_sa_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_sa_03"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_sa_03_sheet028",
+   "from": 1,
+   "to": 235,
+   "pg": "1-235"
+  }
+ ],
+ "attha_ma_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ma_02"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ma_02_sheet116",
+   "from": 155,
+   "to": 309,
+   "pg": "155-309"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ma_02_sheet115",
+   "from": 1,
+   "to": 153,
+   "pg": "1-153"
+  }
+ ],
+ "attha_ma_01_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ma_01_01"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ma_01_01_sheet112",
+   "from": 1,
+   "to": 230,
+   "pg": "1-230"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ma_01_01_sheet113",
+   "from": 231,
+   "to": 398,
+   "pg": "231-398"
+  }
+ ],
+ "attha_ma_01_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ma_01_02"
+  },
+  {
+   "label": "မိုးထိမူ (တ)",
+   "file": "attha_ma_01_02_sheet114",
+   "from": 70,
+   "to": 320,
+   "pg": "70-320"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ma_01_02_sheet113",
+   "from": 1,
+   "to": 69,
+   "pg": "1-69"
+  }
+ ],
+ "attha_ma_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ma_03"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ma_03_sheet117",
+   "from": 1,
+   "to": 135,
+   "pg": "1-135"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ma_03_sheet118",
+   "from": 136,
+   "to": 254,
+   "pg": "136-254"
+  }
+ ],
+ "attha_ku_20": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_20"
+  },
+  {
+   "label": "ချောင်းကောက်မူ (ဒု)",
+   "file": "attha_ku_20_sheet167",
+   "from": 141,
+   "to": 276,
+   "pg": "141-276"
+  },
+  {
+   "label": "ချောင်းကောက်မူ (ပ)",
+   "file": "attha_ku_20_sheet166",
+   "from": 1,
+   "to": 140,
+   "pg": "1-140"
+  }
+ ],
+ "attha_ku_18_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_18_01"
+  },
+  {
+   "label": "သာသနာရေးမူ (ပ)",
+   "file": "attha_ku_18_01_sheet164",
+   "from": 1,
+   "to": 345,
+   "pg": "1-345"
+  }
+ ],
+ "attha_ku_zat_06": [
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet151",
+   "from": 1,
+   "to": 37,
+   "pg": "1-37"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet157",
+   "from": 275,
+   "to": 332,
+   "pg": "275-332"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet156",
+   "from": 223,
+   "to": 274,
+   "pg": "223-274"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet155",
+   "from": 163,
+   "to": 222,
+   "pg": "163-222"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet154",
+   "from": 119,
+   "to": 162,
+   "pg": "119-162"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet153",
+   "from": 85,
+   "to": 117,
+   "pg": "85-117"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_06_sheet152",
+   "from": 39,
+   "to": 84,
+   "pg": "39-84"
+  }
+ ],
+ "attha_ku_zat_07": [
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_07_sheet162",
+   "from": 241,
+   "to": 318,
+   "pg": "241-318"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_07_sheet161",
+   "from": 151,
+   "to": 240,
+   "pg": "151-240"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_07_sheet163",
+   "from": 319,
+   "to": 387,
+   "pg": "319-387"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_07_sheet160",
+   "from": 105,
+   "to": 149,
+   "pg": "105-149"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_07_sheet159",
+   "from": 71,
+   "to": 104,
+   "pg": "71-104"
+  },
+  {
+   "label": "ဒန့်တိုင်",
+   "file": "attha_ku_zat_07_sheet158",
+   "from": 1,
+   "to": 70,
+   "pg": "1-70"
+  }
+ ],
+ "attha_ku_18_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_18_02"
+  },
+  {
+   "label": "သာသနာရေးမူ (ဒု)",
+   "file": "attha_ku_18_02_sheet165",
+   "from": 1,
+   "to": 323,
+   "pg": "1-323"
+  }
+ ],
+ "attha_ku_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_03"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ku_03_sheet137",
+   "from": 1,
+   "to": 195,
+   "pg": "1-195"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ku_03_sheet138",
+   "from": 196,
+   "to": 393,
+   "pg": "196-393"
+  }
+ ],
+ "attha_ku_04": [
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ku_04_sheet139",
+   "from": 1,
+   "to": 171,
+   "pg": "1-171"
+  }
+ ],
+ "attha_ku_05_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_05_01"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ku_05_01_sheet140",
+   "from": 1,
+   "to": 212,
+   "pg": "1-212"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ku_05_01_sheet141",
+   "from": 213,
+   "to": 314,
+   "pg": "213-314"
+  }
+ ],
+ "attha_ku_05_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_05_02"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ku_05_02_sheet141",
+   "from": 1,
+   "to": 109,
+   "pg": "1-109"
+  },
+  {
+   "label": "မိုးထိမူ (တ)",
+   "file": "attha_ku_05_02_sheet142",
+   "from": 110,
+   "to": 324,
+   "pg": "110-324"
+  }
+ ],
+ "attha_ku_06": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_06"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ku_06_sheet144",
+   "from": 161,
+   "to": 335,
+   "pg": "161-335"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ku_06_sheet143",
+   "from": 1,
+   "to": 160,
+   "pg": "1-160"
+  }
+ ],
+ "attha_ku_07": [
+  {
+   "label": "မိုးထိ",
+   "file": "attha_ku_07_sheet145",
+   "from": 1,
+   "to": 270,
+   "pg": "1-270"
+  }
+ ],
+ "attha_ku_08_01": [
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_ku_08_01_sheet146",
+   "from": 1,
+   "to": 215,
+   "pg": "1-215"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_ku_08_01_sheet147",
+   "from": 216,
+   "to": 485,
+   "pg": "216-485"
+  }
+ ],
+ "attha_ku_08_02": [
+  {
+   "label": "မိုးထိမူ (တ)",
+   "file": "attha_ku_08_02_sheet148",
+   "from": 1,
+   "to": 263,
+   "pg": "1-263"
+  },
+  {
+   "label": "မိုးထိမူ (စ)",
+   "file": "attha_ku_08_02_sheet149",
+   "from": 264,
+   "to": 546,
+   "pg": "264-546"
+  }
+ ],
+ "attha_ku_13": [
+  {
+   "label": "ရှေးဆရာတော်",
+   "file": "attha_ku_13_sheet150",
+   "from": 1,
+   "to": 148,
+   "pg": "1-148"
+  }
+ ],
+ "attha_bi_02": [
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_bi_02_sheet180",
+   "from": 1,
+   "to": 117,
+   "pg": "1-117"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_bi_02_sheet181",
+   "from": 118,
+   "to": 309,
+   "pg": "118-309"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "attha_bi_02_sheet182",
+   "from": 310,
+   "to": 508,
+   "pg": "310-508"
+  }
+ ],
+ "attha_bi_03": [
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_bi_03_sheet184",
+   "from": 105,
+   "to": 204,
+   "pg": "105-204"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_bi_03_sheet183",
+   "from": 1,
+   "to": 104,
+   "pg": "1-104"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_bi_03_sheet185",
+   "from": 205,
+   "to": 285,
+   "pg": "205-285"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_bi_03_sheet186",
+   "from": 287,
+   "to": 339,
+   "pg": "287-339"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_bi_03_sheet187",
+   "from": 341,
+   "to": 498,
+   "pg": "341-498"
+  }
+ ],
+ "annya_sadda_14": [
+  {
+   "label": "ဘာသာဋီကာ-အလင်္ကာ",
+   "file": "annya_sadda_14_sheet418",
+   "from": 1,
+   "to": 77,
+   "pg": "1-77"
+  }
+ ],
+ "annya_sadda_16": [
+  {
+   "label": "ဘာသာဋီကာ-ကစ္စာယနသာရ",
+   "file": "annya_sadda_16_sheet424",
+   "from": 1,
+   "to": 15,
+   "pg": "1-15"
+  }
+ ],
+ "annya_sadda_17": [
+  {
+   "label": "ဘာသာဋီကာ-ဘေဒစိန္တာ",
+   "file": "annya_sadda_17_sheet421",
+   "from": 1,
+   "to": 80,
+   "pg": "1-80"
+  }
+ ],
+ "annya_vi_01_02": [
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "annya_vi_01_02_sheet093",
+   "from": 83,
+   "to": 189,
+   "pg": "83-189"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "annya_vi_01_02_sheet094",
+   "from": 190,
+   "to": 357,
+   "pg": "190-357"
+  },
+  {
+   "label": "ဘာသာဋီကာ (ပ)",
+   "file": "annya_vi_01_02_sheet429",
+   "from": 83,
+   "to": 189,
+   "pg": "83-189"
+  },
+  {
+   "label": "ဘာသာဋီကာ (ဒု)",
+   "file": "annya_vi_01_02_sheet430",
+   "from": 190,
+   "to": 357,
+   "pg": "190-357"
+  }
+ ],
+ "mula_vi_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_vi_03"
+  },
+  {
+   "label": "ဝေယံဘုံသာမူ (ပ)",
+   "file": "mula_vi_03_sheet006",
+   "from": 1,
+   "to": 219,
+   "pg": "1-219"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_vi_03_bhasatika",
+   "from": 1,
+   "to": 511,
+   "pg": "1-511"
+  },
+  {
+   "label": "ဝေယံဘုံသာမူ (ဒု)",
+   "file": "mula_vi_03_sheet007",
+   "from": 220,
+   "to": 511,
+   "pg": "220-511"
+  }
+ ],
+ "mula_vi_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_vi_04"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_vi_04_bhasatika",
+   "from": 1,
+   "to": 508,
+   "pg": "1-508"
+  },
+  {
+   "label": "စံကျောင်းမူ (ဒု)",
+   "file": "mula_vi_04_sheet010",
+   "from": 336,
+   "to": 508,
+   "pg": "336-508"
+  },
+  {
+   "label": "စံကျောင်းမူ (ပ)",
+   "file": "mula_vi_04_sheet009",
+   "from": 1,
+   "to": 335,
+   "pg": "1-335"
+  }
+ ],
+ "mula_bi_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_01"
+  },
+  {
+   "label": "ထနောင်းဝန်းမူ",
+   "file": "mula_bi_01_sheet062",
+   "from": 1,
+   "to": 298,
+   "pg": "1-298"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_bi_01_bhasatika",
+   "from": 1,
+   "to": 277,
+   "pg": "1-277"
+  }
+ ],
+ "mula_bi_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_03"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_bi_03_bhasatika",
+   "from": 1,
+   "to": 100,
+   "pg": "1-100"
+  },
+  {
+   "label": "ဘုံကျော်မူ",
+   "file": "mula_bi_03_sheet066",
+   "from": 1,
+   "to": 100,
+   "pg": "1-100"
+  }
+ ],
+ "mula_bi_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_04"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_bi_04_bhasatika",
+   "from": 101,
+   "to": 185,
+   "pg": "101-185"
+  },
+  {
+   "label": "ဘုံကျော်မူ",
+   "file": "mula_bi_04_sheet066",
+   "from": 101,
+   "to": 185,
+   "pg": "101-185"
+  }
+ ],
+ "mula_vi_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_vi_05"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_vi_05_bhasatika",
+   "from": 1,
+   "to": 390,
+   "pg": "1-390"
+  },
+  {
+   "label": "သစ်ဆိမ့်မူ",
+   "file": "mula_vi_05_sheet012",
+   "from": 1,
+   "to": 390,
+   "pg": "1-390"
+  }
+ ],
+ "mula_bi_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_02"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_bi_02_bhasatika",
+   "from": 1,
+   "to": 453,
+   "pg": "1-453"
+  },
+  {
+   "label": "ရာဇဂုရုမူ",
+   "file": "mula_bi_02_sheet064",
+   "from": 1,
+   "to": 453,
+   "pg": "1-453"
+  }
+ ],
+ "mula_bi_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_05"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "mula_bi_05_bhasatika",
+   "from": 1,
+   "to": 454,
+   "pg": "1-454"
+  },
+  {
+   "label": "ရာဇဂုရုမူ",
+   "file": "mula_bi_05_sheet068",
+   "from": 1,
+   "to": 454,
+   "pg": "1-454"
+  }
+ ],
+ "attha_vi_01_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_vi_01_01"
+  },
+  {
+   "label": "မအူမူ (ဒု)",
+   "file": "attha_vi_01_01_sheet077",
+   "from": 79,
+   "to": 168,
+   "pg": "79-168"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_vi_01_01_sheet079",
+   "from": 126,
+   "to": 288,
+   "pg": "126-288"
+  },
+  {
+   "label": "မအူမူ (တ)",
+   "file": "attha_vi_01_01_sheet080",
+   "from": 169,
+   "to": 346,
+   "pg": "169-346"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "attha_vi_01_01_sheet082",
+   "from": 289,
+   "to": 346,
+   "pg": "289-346"
+  },
+  {
+   "label": "မအူမူ (ပ)",
+   "file": "attha_vi_01_01_sheet076",
+   "from": 1,
+   "to": 78,
+   "pg": "1-78"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_vi_01_01_sheet078",
+   "from": 1,
+   "to": 125,
+   "pg": "1-125"
+  }
+ ],
+ "attha_vi_01_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_vi_01_02"
+  },
+  {
+   "label": "မအူမူ (စ)",
+   "file": "attha_vi_01_02_sheet081",
+   "from": 1,
+   "to": 312,
+   "pg": "1-312"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "attha_vi_01_02_sheet082",
+   "from": 1,
+   "to": 147,
+   "pg": "1-147"
+  },
+  {
+   "label": "ဘာဋီမူ (စ)",
+   "file": "attha_vi_01_02_sheet083",
+   "from": 148,
+   "to": 312,
+   "pg": "148-312"
+  }
+ ],
+ "attha_vi_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_vi_02"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_vi_02_sheet084",
+   "from": 1,
+   "to": 120,
+   "pg": "1-120"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_vi_02_sheet085",
+   "from": 121,
+   "to": 231,
+   "pg": "121-231"
+  }
+ ],
+ "attha_vi_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_vi_03"
+  },
+  {
+   "label": "မအူ",
+   "file": "attha_vi_03_sheet086",
+   "from": 233,
+   "to": 437,
+   "pg": "233-437"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "attha_vi_03_sheet087",
+   "from": 233,
+   "to": 348,
+   "pg": "233-348"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "attha_vi_03_sheet088",
+   "from": 349,
+   "to": 437,
+   "pg": "349-437"
+  }
+ ],
+ "attha_vi_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_vi_04"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_vi_04_sheet089",
+   "from": 1,
+   "to": 136,
+   "pg": "1-136"
+  }
+ ],
+ "attha_vi_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_vi_05"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_vi_05_sheet090",
+   "from": 137,
+   "to": 265,
+   "pg": "137-265"
+  }
+ ],
+ "annya_vi_01_03": [
+  {
+   "label": "အရှင်ပညာဓိက-ကင်္ခါဋီဟော",
+   "file": "annya_vi_01_03_sheet437",
+   "from": 1,
+   "to": 117,
+   "pg": "1-117"
+  }
+ ],
+ "attha_ku_02_01": [
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_ku_02_01",
+   "from": 1,
+   "to": 447
+  },
+  {
+   "label": "ပြာသာဒ်မူ (ပ)",
+   "file": "attha_ku_02_01_sheet133",
+   "from": 1,
+   "to": 181,
+   "pg": "1-181"
+  },
+  {
+   "label": "ပြာသာဒ်မူ (ဒု)",
+   "file": "attha_ku_02_01_sheet134",
+   "from": 182,
+   "to": 447,
+   "pg": "182-447"
+  }
+ ],
+ "attha_ku_02_02": [
+  {
+   "label": "ဘာဋီ",
+   "file": "attha_ku_02_02",
+   "from": 1,
+   "to": 456
+  },
+  {
+   "label": "ပြာသာဒ်မူ (စ)",
+   "file": "attha_ku_02_02_sheet136",
+   "from": 241,
+   "to": 456,
+   "pg": "241-456"
+  },
+  {
+   "label": "ပြာသာဒ်မူ (တ)",
+   "file": "attha_ku_02_02_sheet135",
+   "from": 1,
+   "to": 240,
+   "pg": "1-240"
+  }
+ ],
+ "annya_bi_03": [
+  {
+   "label": "မဟာစည်",
+   "file": "annya_bi_03",
+   "from": 1,
+   "to": 461
+  }
+ ],
+ "annya_bi_04": [
+  {
+   "label": "မဟာစည်",
+   "file": "annya_bi_04",
+   "from": 1,
+   "to": 535
+  }
+ ],
+ "annya_bi_05": [
+  {
+   "label": "ဗားကရာ",
+   "file": "annya_bi_05_sheet352",
+   "from": 1,
+   "to": 167,
+   "pg": "1-167"
+  },
+  {
+   "label": "အခြေပြု",
+   "file": "annya_bi_05_sheet353",
+   "from": 1,
+   "to": 167,
+   "pg": "1-167"
+  },
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "annya_bi_05_bhasatika",
+   "from": 1,
+   "to": 167,
+   "pg": "1-167"
+  }
+ ],
+ "mula_ku_18": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_18"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_ku_18_sheet057",
+   "from": 1,
+   "to": 419,
+   "pg": "1-419"
+  }
+ ],
+ "tika_bi_03": [
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "tika_bi_03_sheet213",
+   "from": 88,
+   "to": 116,
+   "pg": "88-116"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "tika_bi_03_sheet214",
+   "from": 117,
+   "to": 164,
+   "pg": "117-164"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "tika_bi_03_sheet212",
+   "from": 47,
+   "to": 87,
+   "pg": "47-87"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "tika_bi_03_sheet215",
+   "from": 165,
+   "to": 248,
+   "pg": "165-248"
+  },
+  {
+   "label": "ဘာဋီ",
+   "file": "tika_bi_03_sheet211",
+   "from": 1,
+   "to": 45,
+   "pg": "1-45"
+  },
+  {
+   "label": "ဂူကြီး",
+   "file": "tika_bi_03_sheet332",
+   "from": 1,
+   "to": 116
+  },
+  {
+   "label": "ဂူကြီး",
+   "file": "tika_bi_03_sheet333",
+   "from": 117,
+   "to": 248
+  },
+  {
+   "label": "ကြာခံ",
+   "file": "tika_bi_03_sheet536",
+   "from": 1,
+   "to": 26,
+   "pg": "1-26"
+  }
+ ],
+ "annya_sadda_01": [
+  {
+   "label": "ဘာသာဋီကာမူ (ပ)",
+   "file": "annya_sadda_01_sheet355",
+   "from": 38,
+   "to": 177,
+   "pg": "38-177"
+  },
+  {
+   "label": "ဘာသာဋီကာမူ (ဒု)",
+   "file": "annya_sadda_01_sheet356",
+   "from": 177,
+   "to": 315,
+   "pg": "177-315"
+  },
+  {
+   "label": "အခြေပြု",
+   "file": "annya_sadda_01_sheet540",
+   "from": 1,
+   "to": 315,
+   "pg": "1-315"
+  }
+ ],
+ "annya_sadda_02": [
+  {
+   "label": "စည်ရှင်",
+   "file": "annya_sadda_02_sheet506",
+   "from": 1,
+   "to": 421,
+   "pg": "1-421"
+  },
+  {
+   "label": "ဘာသာဋီကာမူ (ပ)",
+   "file": "annya_sadda_02_sheet362",
+   "from": 1,
+   "to": 196,
+   "pg": "1-196"
+  },
+  {
+   "label": "ဘာသာဋီကာမူ (ဒု)",
+   "file": "annya_sadda_02_sheet363",
+   "from": 197,
+   "to": 421,
+   "pg": "197-421"
+  }
+ ],
+ "tika_bi_02_01": [
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "tika_bi_02_01_sheet209",
+   "from": 78,
+   "to": 175,
+   "pg": "78-175"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "tika_bi_02_01_sheet208",
+   "from": 1,
+   "to": 77,
+   "pg": "1-77"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "tika_bi_02_01_sheet210",
+   "from": 176,
+   "to": 235,
+   "pg": "176-235"
+  },
+  {
+   "label": "ဂူကြီး (စ)",
+   "file": "tika_bi_02_01_sheet331",
+   "from": 114,
+   "to": 235
+  },
+  {
+   "label": "ဂူကြီး (တ)",
+   "file": "tika_bi_02_01_sheet330",
+   "from": 1,
+   "to": 113
+  }
+ ],
+ "tika_bi_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "tika_bi_01"
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "tika_bi_01_sheet205",
+   "from": 59,
+   "to": 104,
+   "pg": "59-104"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "tika_bi_01_sheet204",
+   "from": 1,
+   "to": 58,
+   "pg": "1-58"
+  },
+  {
+   "label": "ဘာဋီမူ (တ)",
+   "file": "tika_bi_01_sheet206",
+   "from": 105,
+   "to": 150,
+   "pg": "105-150"
+  },
+  {
+   "label": "ဘာဋီမူ (စ)",
+   "file": "tika_bi_01_sheet207",
+   "from": 151,
+   "to": 203,
+   "pg": "151-203"
+  },
+  {
+   "label": "ဂူကြီး",
+   "file": "tika_bi_01_sheet328",
+   "from": 1,
+   "to": 84
+  },
+  {
+   "label": "ဂူကြီး",
+   "file": "tika_bi_01_sheet329",
+   "from": 85,
+   "to": 203
+  },
+  {
+   "label": "ဘာဋီမူ (ဒု)",
+   "file": "tika_bi_01_sheet525",
+   "from": 59,
+   "to": 104,
+   "pg": "59-104"
+  },
+  {
+   "label": "ဘာဋီမူ (ပ)",
+   "file": "tika_bi_01_sheet524",
+   "from": 1,
+   "to": 58,
+   "pg": "1-58"
+  },
+  {
+   "label": "ကြာခံ",
+   "file": "tika_bi_01_sheet535",
+   "from": 1,
+   "to": 84,
+   "pg": "1-84"
+  }
+ ],
+ "mula_ku_17": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_17"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_17_sheet056",
+   "from": 1,
+   "to": 307,
+   "pg": "1-307"
+  }
+ ],
+ "mula_bi_06_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_06_01"
+  },
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (ပ)",
+   "file": "mula_bi_06_01_sheet070",
+   "from": 1,
+   "to": 265,
+   "pg": "1-265"
+  }
+ ],
+ "annya_sadda_03": [
+  {
+   "label": "အဘယာရာမမူ (ပ)",
+   "file": "annya_sadda_03_sheet507",
+   "from": 1,
+   "to": 145,
+   "pg": "1-21,54-129,131-145"
+  }
+ ],
+ "mula_bi_06_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_06_02"
+  },
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (ဒု)",
+   "file": "mula_bi_06_02_sheet071",
+   "from": 1,
+   "to": 316,
+   "pg": "1-316"
+  }
+ ],
+ "mula_bi_06_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_bi_06_03"
+  },
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (ဒု)",
+   "file": "mula_bi_06_03_sheet071",
+   "from": 1,
+   "to": 330,
+   "pg": "1-330"
+  }
+ ],
+ "mula_bi_07_01": [
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (ပ)",
+   "file": "mula_bi_07_01_sheet072",
+   "from": 1,
+   "to": 38,
+   "pg": "1-38"
+  },
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (ဒု)",
+   "file": "mula_bi_07_01_sheet073",
+   "from": 39,
+   "to": 293,
+   "pg": "39-293"
+  },
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (တ)",
+   "file": "mula_bi_07_01_sheet074",
+   "from": 294,
+   "to": 464,
+   "pg": "294-464"
+  }
+ ],
+ "mula_bi_07_02": [
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (တ)",
+   "file": "mula_bi_07_02_sheet074",
+   "from": 1,
+   "to": 493,
+   "pg": "1-493"
+  }
+ ],
+ "mula_bi_07_03": [
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (စတု)",
+   "file": "mula_bi_07_03_sheet075",
+   "from": 1,
+   "to": 605,
+   "pg": "1-605"
+  }
+ ],
+ "mula_bi_07_04": [
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (စတု)",
+   "file": "mula_bi_07_04_sheet075",
+   "from": 1,
+   "to": 636,
+   "pg": "1-636"
+  }
+ ],
+ "mula_bi_07_05": [
+  {
+   "label": "အရှင်နန္ဒမေဓာမူ (စတု)",
+   "file": "mula_bi_07_05_sheet075",
+   "from": 1,
+   "to": 442,
+   "pg": "1-442"
+  }
+ ],
+ "attha_sa_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_sa_01"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_sa_01_sheet119",
+   "from": 1,
+   "to": 173,
+   "pg": "1-173"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_sa_01_sheet120",
+   "from": 174,
+   "to": 325,
+   "pg": "174-325"
+  }
+ ],
+ "attha_sa_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_sa_02"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_sa_02_sheet121",
+   "from": 1,
+   "to": 118,
+   "pg": "1-118"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_sa_02_sheet122",
+   "from": 119,
+   "to": 227,
+   "pg": "119-227"
+  }
+ ],
+ "attha_sa_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_sa_03"
+  },
+  {
+   "label": "မိုးထိ",
+   "file": "attha_sa_03_sheet123",
+   "from": 229,
+   "to": 324,
+   "pg": "229-324"
+  }
+ ],
+ "attha_sa_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_sa_05"
+  },
+  {
+   "label": "မိုးထိ",
+   "file": "attha_sa_05_sheet125",
+   "from": 153,
+   "to": 339,
+   "pg": "153-339"
+  }
+ ],
+ "attha_an_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_an_02"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_an_02_sheet127",
+   "from": 1,
+   "to": 67,
+   "pg": "1-67"
+  },
+  {
+   "label": "မိုးထိမူ (စ)",
+   "file": "attha_an_02_sheet129",
+   "from": 201,
+   "to": 397,
+   "pg": "201-397"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု-ဒု)",
+   "file": "attha_an_02_sheet128",
+   "from": 69,
+   "to": 200,
+   "pg": "69-200"
+  }
+ ],
+ "attha_sa_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_sa_04"
+  },
+  {
+   "label": "မိုးထိ",
+   "file": "attha_sa_04_sheet124",
+   "from": 1,
+   "to": 152,
+   "pg": "1-152"
+  }
+ ],
+ "attha_an_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_an_01"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "attha_an_01_sheet127",
+   "from": 261,
+   "to": 416,
+   "pg": "261-416"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "attha_an_01_sheet126",
+   "from": 1,
+   "to": 260,
+   "pg": "1-260"
+  }
+ ],
+ "annya_vi_02": [
+  {
+   "label": "မလှိုင်ဆရာတော်မူ (ဒု)",
+   "file": "annya_vi_02_sheet096",
+   "from": 200,
+   "to": 468,
+   "pg": "200-468"
+  },
+  {
+   "label": "မလှိုင်ဆရာတော်မူ (ပ)",
+   "file": "annya_vi_02_sheet095",
+   "from": 1,
+   "to": 199,
+   "pg": "1-199"
+  }
+ ],
+ "attha_an_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_an_04"
+  },
+  {
+   "label": "မိုးထိမူ (ဆ)",
+   "file": "attha_an_04_sheet131",
+   "from": 193,
+   "to": 357,
+   "pg": "193-357"
+  }
+ ],
+ "attha_an_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_an_03"
+  },
+  {
+   "label": "မိုးထိမူ (မ)",
+   "file": "attha_an_03_sheet130",
+   "from": 1,
+   "to": 191,
+   "pg": "1-191"
+  }
+ ],
+ "attha_ku_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_01"
+  },
+  {
+   "label": "မိုးထိ",
+   "file": "attha_ku_01_sheet132",
+   "from": 1,
+   "to": 216,
+   "pg": "1-216"
+  }
+ ],
+ "annya_vi_05_01": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "annya_vi_05_01_bhasatika",
+   "from": 131,
+   "to": 212,
+   "pg": "131-212"
+  }
+ ],
+ "annya_vi_01_01": [
+  {
+   "label": "ဘာသာဋီကာ",
+   "file": "annya_vi_01_01_bhasatika",
+   "from": 1,
+   "to": 129,
+   "pg": "1-129"
+  }
+ ],
+ "tika_vi_06": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "tika_vi_06"
+  },
+  {
+   "label": "အရှင်ဣန္ဒာသဘမူ (ဒု)",
+   "file": "tika_vi_06_sheet189",
+   "from": 1,
+   "to": 322,
+   "pg": "1-322"
+  }
+ ],
+ "tika_vi_04": [
+  {
+   "label": "ဆင်တဲမူ (ဒု)",
+   "file": "tika_vi_04_sheet191",
+   "from": 286,
+   "to": 585,
+   "pg": "286-585"
+  },
+  {
+   "label": "ဆင်တဲမူ (ပ)",
+   "file": "tika_vi_04_sheet190",
+   "from": 1,
+   "to": 285,
+   "pg": "1-285"
+  }
+ ],
+ "annya_vi_01_04": [
+  {
+   "label": "ပခုက္ကူမူ (ပ)",
+   "file": "annya_vi_01_04_sheet192",
+   "from": 119,
+   "to": 292,
+   "pg": "119-292"
+  },
+  {
+   "label": "ပခုက္ကူမူ (ဒု)",
+   "file": "annya_vi_01_04_sheet193",
+   "from": 293,
+   "to": 489,
+   "pg": "293-489"
+  }
+ ],
+ "tika_di_01_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "tika_di_01_02"
+  },
+  {
+   "label": "ညောင်ရမ်းမူ (ဒု)",
+   "file": "tika_di_01_02_sheet195",
+   "from": 230,
+   "to": 500,
+   "pg": "230-500"
+  },
+  {
+   "label": "ညောင်ရမ်းမူ (ပ)",
+   "file": "tika_di_01_02_sheet194",
+   "from": 1,
+   "to": 230,
+   "pg": "1-230"
+  }
+ ],
+ "tika_di_01_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "tika_di_01_03"
+  },
+  {
+   "label": "ညောင်ရမ်းမူ (တ)",
+   "file": "tika_di_01_03_sheet196",
+   "from": 1,
+   "to": 247,
+   "pg": "1-247"
+  },
+  {
+   "label": "ညောင်ရမ်းမူ (စ)",
+   "file": "tika_di_01_03_sheet197",
+   "from": 249,
+   "to": 437,
+   "pg": "249-437"
+  }
+ ],
+ "tika_vi_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "tika_vi_05"
+  },
+  {
+   "label": "အရှင်ဣန္ဒာသဘမူ (ပ)",
+   "file": "tika_vi_05_sheet188",
+   "from": 1,
+   "to": 362,
+   "pg": "1-362"
+  }
+ ],
+ "tika_di_02": [
+  {
+   "label": "ဦးပညိဿရမူ (ပ)",
+   "file": "tika_di_02_sheet198",
+   "from": 1,
+   "to": 192,
+   "pg": "1-192"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ဒု)",
+   "file": "tika_di_02_sheet199",
+   "from": 193,
+   "to": 358,
+   "pg": "193-358"
+  }
+ ],
+ "attha_ku_09": [
+  {
+   "label": "သကျဓီတာ",
+   "file": "attha_ku_09_sheet334",
+   "from": 1,
+   "to": 305
+  }
+ ],
+ "attha_ku_12": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_12"
+  },
+  {
+   "label": "မဟာဇေယျမင်းကျောင်း",
+   "file": "attha_ku_12_sheet336",
+   "from": 192,
+   "to": 354
+  },
+  {
+   "label": "ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ (ပထမတွဲ)",
+   "file": "attha_ku_12_sheet335",
+   "from": 1,
+   "to": 191
+  }
+ ],
+ "attha_ku_zat_01": [
+  {
+   "label": "ဇယဝတီမူ (ပ)",
+   "file": "attha_ku_zat_01_sheet337",
+   "from": 1,
+   "to": 278
+  }
+ ],
+ "mula_sa_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_sa_04"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_sa_04_sheet029",
+   "from": 236,
+   "to": 567,
+   "pg": "236-567"
+  }
+ ],
+ "mula_an_07": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_07"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (စ)",
+   "file": "mula_an_07_sheet034",
+   "from": 395,
+   "to": 513,
+   "pg": "395-513"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_07_sheet517",
+   "from": 394,
+   "to": 512,
+   "pg": "394-512"
+  }
+ ],
+ "mula_an_08": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_08"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (စ)",
+   "file": "mula_an_08_sheet034",
+   "from": 1,
+   "to": 162,
+   "pg": "1-162"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_08_sheet518",
+   "from": 1,
+   "to": 162,
+   "pg": "1-162"
+  }
+ ],
+ "mula_an_09": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_09"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ပဉ္စ)",
+   "file": "mula_an_09_sheet035",
+   "from": 163,
+   "to": 256,
+   "pg": "163-256"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_09_sheet518",
+   "from": 163,
+   "to": 256,
+   "pg": "163-256"
+  }
+ ],
+ "mula_an_10": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_10"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ပဉ္စ)",
+   "file": "mula_an_10_sheet035",
+   "from": 257,
+   "to": 513,
+   "pg": "257-513"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_10_sheet518",
+   "from": 257,
+   "to": 513,
+   "pg": "257-513"
+  }
+ ],
+ "mula_an_11": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_11"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ပဉ္စ)",
+   "file": "mula_an_11_sheet035",
+   "from": 515,
+   "to": 558,
+   "pg": "515-558"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_11_sheet518",
+   "from": 515,
+   "to": 558,
+   "pg": "515-558"
+  }
+ ],
+ "mula_ku_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_01"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_01_sheet036",
+   "from": 1,
+   "to": 11,
+   "pg": "1-11"
+  }
+ ],
+ "mula_ku_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_03"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_03_sheet038",
+   "from": 77,
+   "to": 193,
+   "pg": "77-193"
+  },
+  {
+   "label": "သဇ္ဇနောဒယ",
+   "file": "mula_ku_03_sheet519",
+   "from": 77,
+   "to": 193,
+   "pg": "77-193"
+  }
+ ],
+ "mula_an_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_01"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ပ)",
+   "file": "mula_an_01_sheet031",
+   "from": 1,
+   "to": 48,
+   "pg": "1-48"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_01_sheet516",
+   "from": 1,
+   "to": 48,
+   "pg": "1-48"
+  }
+ ],
+ "mula_an_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_02"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ပ)",
+   "file": "mula_an_02_sheet031",
+   "from": 49,
+   "to": 98,
+   "pg": "49-98"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_02_sheet516",
+   "from": 49,
+   "to": 98,
+   "pg": "49-98"
+  }
+ ],
+ "mula_an_03": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_03"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ပ)",
+   "file": "mula_an_03_sheet031",
+   "from": 99,
+   "to": 305,
+   "pg": "99-305"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_03_sheet516",
+   "from": 99,
+   "to": 305,
+   "pg": "99-305"
+  }
+ ],
+ "mula_an_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_05"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (တ)",
+   "file": "mula_an_05_sheet033",
+   "from": 1,
+   "to": 246,
+   "pg": "1-246"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_05_sheet517",
+   "from": 1,
+   "to": 246,
+   "pg": "1-246"
+  }
+ ],
+ "mula_an_06": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_06"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (တ)",
+   "file": "mula_an_06_sheet033",
+   "from": 247,
+   "to": 393,
+   "pg": "247-393"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_06_sheet517",
+   "from": 247,
+   "to": 393,
+   "pg": "247-393"
+  }
+ ],
+ "mula_sa_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_sa_05"
+  },
+  {
+   "label": "သာသနာရေးမူ",
+   "file": "mula_sa_05_sheet030",
+   "from": 1,
+   "to": 415,
+   "pg": "1-415"
+  }
+ ],
+ "mula_ku_05": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_05"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_05_sheet040",
+   "from": 279,
+   "to": 455,
+   "pg": "279-455"
+  },
+  {
+   "label": "သဇ္ဇနောဒယ",
+   "file": "mula_ku_05_sheet521",
+   "from": 279,
+   "to": 455,
+   "pg": "279-455"
+  }
+ ],
+ "mula_ku_02": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_02"
+  },
+  {
+   "label": "သင်္ဂဇာမူ",
+   "file": "mula_ku_02_sheet037",
+   "from": 13,
+   "to": 76,
+   "pg": "13-76"
+  },
+  {
+   "label": "ပန်းကုံး",
+   "file": "mula_ku_02_sheet523",
+   "from": 13,
+   "to": 76,
+   "pg": "13-76"
+  }
+ ],
+ "mula_ku_09": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_09"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_09_sheet044",
+   "from": 377,
+   "to": 435,
+   "pg": "377-435"
+  }
+ ],
+ "mula_ku_07": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_07"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_07_sheet042",
+   "from": 127,
+   "to": 218,
+   "pg": "127-218"
+  }
+ ],
+ "mula_an_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_an_04"
+  },
+  {
+   "label": "ဦးပညိဿရမူ (ဒု)",
+   "file": "mula_an_04_sheet032",
+   "from": 307,
+   "to": 580,
+   "pg": "307-580"
+  },
+  {
+   "label": "ဗားကရာမူ",
+   "file": "mula_an_04_sheet516",
+   "from": 306,
+   "to": 580,
+   "pg": "306-580"
+  }
+ ],
+ "mula_ku_08": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_08"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_08_sheet043",
+   "from": 219,
+   "to": 375,
+   "pg": "219-375"
+  }
+ ],
+ "mula_ku_04": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_04"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_04_sheet039",
+   "from": 195,
+   "to": 277,
+   "pg": "195-277"
+  },
+  {
+   "label": "သဇ္ဇနောဒယ",
+   "file": "mula_ku_04_sheet520",
+   "from": 195,
+   "to": 277,
+   "pg": "195-277"
+  }
+ ],
+ "mula_ku_06": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_06"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_06_sheet041",
+   "from": 1,
+   "to": 125,
+   "pg": "1-125"
+  }
+ ],
+ "mula_ku_10": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_10"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "mula_ku_10_sheet046",
+   "from": 305,
+   "to": 445,
+   "pg": "305-445"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "mula_ku_10_sheet045",
+   "from": 1,
+   "to": 304,
+   "pg": "1-304"
+  }
+ ],
+ "mula_ku_11": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_11"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "mula_ku_11_sheet046",
+   "from": 1,
+   "to": 185,
+   "pg": "1-185"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_11_sheet047",
+   "from": 187,
+   "to": 298,
+   "pg": "187-298"
+  }
+ ],
+ "mula_ku_12": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_12"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_12_sheet048",
+   "from": 299,
+   "to": 384,
+   "pg": "299-384"
+  }
+ ],
+ "mula_ku_14": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_14"
+  },
+  {
+   "label": "ညောင်ကန်မူ (ပ)",
+   "file": "mula_ku_14_sheet050",
+   "from": 1,
+   "to": 92,
+   "pg": "1-92"
+  },
+  {
+   "label": "ညောင်ကန်မူ (ဒု)",
+   "file": "mula_ku_14_sheet051",
+   "from": 93,
+   "to": 186,
+   "pg": "93-186"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_14_sheet052",
+   "from": 1,
+   "to": 400,
+   "pg": "1-400"
+  }
+ ],
+ "mula_ku_15": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_15"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_15_sheet053",
+   "from": 1,
+   "to": 148,
+   "pg": "1-148"
+  }
+ ],
+ "mula_ku_16": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_16"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "mula_ku_16_sheet054",
+   "from": 1,
+   "to": 220,
+   "pg": "1-220"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "mula_ku_16_sheet055",
+   "from": 221,
+   "to": 410,
+   "pg": "221-410"
+  }
+ ],
+ "mula_ku_13": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_13"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_13_sheet049",
+   "from": 385,
+   "to": 420,
+   "pg": "385-420"
+  }
+ ],
+ "mula_ku_19": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_19"
+  },
+  {
+   "label": "မိုးထိမူ (ပ)",
+   "file": "mula_ku_19_sheet058",
+   "from": 1,
+   "to": 207,
+   "pg": "1-207"
+  },
+  {
+   "label": "မိုးထိမူ (ဒု)",
+   "file": "mula_ku_19_sheet059",
+   "from": 208,
+   "to": 408,
+   "pg": "208-408"
+  },
+  {
+   "label": "အာဒိစ္စဝံသမူ",
+   "file": "mula_ku_19_sheet522",
+   "from": 1,
+   "to": 408,
+   "pg": "1-408"
+  }
+ ],
+ "mula_ku_20": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_20"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_20_sheet060",
+   "from": 1,
+   "to": 166,
+   "pg": "1-166"
+  }
+ ],
+ "attha_ku_zat_04": [
+  {
+   "label": "မဟာဇေယျမင်းကျောင်း",
+   "file": "attha_ku_zat_04_sheet512",
+   "from": 276,
+   "to": 504,
+   "pg": "276-504"
+  },
+  {
+   "label": "မဟာဇေယျမင်းကျောင်း",
+   "file": "attha_ku_zat_04_sheet511",
+   "from": 1,
+   "to": 275,
+   "pg": "1-275"
+  }
+ ],
+ "attha_ku_zat_05": [
+  {
+   "label": "နပသ",
+   "file": "attha_ku_zat_05_sheet513",
+   "from": 355,
+   "to": 553,
+   "pg": "355-553"
+  }
+ ],
+ "mula_ku_21": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "mula_ku_21"
+  },
+  {
+   "label": "မိုးထိမူ",
+   "file": "mula_ku_21_sheet061",
+   "from": 167,
+   "to": 341,
+   "pg": "167-341"
+  }
+ ],
+ "attha_ku_11": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "attha_ku_11"
+  },
+  {
+   "label": "နပသ(ရန်ကုန်)မူ (ဒု)",
+   "file": "attha_ku_11_sheet515",
+   "from": 162,
+   "to": 303,
+   "pg": "162-303"
+  },
+  {
+   "label": "နပသ(ရန်ကုန်)မူ (ပ)",
+   "file": "attha_ku_11_sheet514",
+   "from": 1,
+   "to": 161,
+   "pg": "1-161"
+  }
+ ],
+ "attha_ku_zat_02": [
+  {
+   "label": "မဟာဇေယျမင်းကျောင်း",
+   "file": "attha_ku_zat_02_sheet510",
+   "from": 248,
+   "to": 408,
+   "pg": "248-408"
+  }
+ ],
+ "tika_vi_01": [
+  {
+   "label": "မူလနိဿယ",
+   "file": "tika_vi_01"
+  },
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_01_sheet528",
+   "from": 355,
+   "to": 460,
+   "pg": "355-460"
+  },
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_01_sheet527",
+   "from": 195,
+   "to": 354,
+   "pg": "195-354"
+  },
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_01_sheet534",
+   "from": 1,
+   "to": 194,
+   "pg": "1-194"
+  }
+ ],
+ "tika_vi_02": [
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_02_sheet529",
+   "from": 1,
+   "to": 169,
+   "pg": "1-169"
+  },
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_02_sheet530",
+   "from": 170,
+   "to": 299,
+   "pg": "170-299"
+  },
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_02_sheet531",
+   "from": 300,
+   "to": 448,
+   "pg": "300-448"
+  }
+ ],
+ "tika_di_03": [
+  {
+   "label": "မဟာဇေယျမင်းကျောင်း",
+   "file": "tika_di_03_sheet526",
+   "from": 1,
+   "to": 292,
+   "pg": "1-292"
+  }
+ ],
+ "tika_vi_03": [
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_03_sheet533",
+   "from": 269,
+   "to": 496,
+   "pg": "269-496"
+  },
+  {
+   "label": "ရှေးမူ",
+   "file": "tika_vi_03_sheet532",
+   "from": 1,
+   "to": 268,
+   "pg": "1-268"
+  }
+ ],
+ "annya_bi_06": [
+  {
+   "label": "မေဒိနီ",
+   "file": "annya_bi_06_sheet539",
+   "from": 161,
+   "to": 279,
+   "pg": "161-279"
+  },
+  {
+   "label": "မေဒိနီ",
+   "file": "annya_bi_06_sheet538",
+   "from": 69,
+   "to": 160,
+   "pg": "69-160"
+  }
+ ]
+}

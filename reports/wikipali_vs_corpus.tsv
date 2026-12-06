@@ -1,0 +1,771 @@
+channel	channel名	book	para	书名	样本章节数	样本shingle数	名次	来源	文件	包含度
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	9	2	Abhidhānappadīpikāṭīkā	17	2616	1	bio	bio/NsyUni/037.txt	0.289
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	9	2	Abhidhānappadīpikāṭīkā	17	2616	2	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.288
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	9	2	Abhidhānappadīpikāṭīkā	17	2616	3	bio	bio/NsyUni/038.txt	0.258
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	9	2	Abhidhānappadīpikāṭīkā	17	2616	4	pmp	palimyanmarpitaka/raw/tika_di_01_03.html	0.256
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	9	2	Abhidhānappadīpikāṭīkā	17	2616	5	bio	bio/NsyUni/158.txt	0.255
+946fd5d9-b486-480f-9a12-2d55c460042c	Janakābhivaṃsa-ဇနကာဘိဝံသ	14	2	Kaccāyanabyākaraṇaṃ	8	1337	1	pmp	palimyanmarpitaka/raw/annya_sadda_01_sheet540.html	0.72
+946fd5d9-b486-480f-9a12-2d55c460042c	Janakābhivaṃsa-ဇနကာဘိဝံသ	14	2	Kaccāyanabyākaraṇaṃ	8	1337	2	pmp	palimyanmarpitaka/raw/annya_sadda_01_sheet356.html	0.517
+946fd5d9-b486-480f-9a12-2d55c460042c	Janakābhivaṃsa-ဇနကာဘိဝံသ	14	2	Kaccāyanabyākaraṇaṃ	8	1337	3	pmp	palimyanmarpitaka/raw/annya_sadda_02_sheet362.html	0.499
+946fd5d9-b486-480f-9a12-2d55c460042c	Janakābhivaṃsa-ဇနကာဘိဝံသ	14	2	Kaccāyanabyākaraṇaṃ	8	1337	4	pmp	palimyanmarpitaka/raw/annya_sadda_01_sheet355.html	0.488
+946fd5d9-b486-480f-9a12-2d55c460042c	Janakābhivaṃsa-ဇနကာဘိဝံသ	14	2	Kaccāyanabyākaraṇaṃ	8	1337	5	pmp	palimyanmarpitaka/raw/annya_sadda_02_sheet363.html	0.482
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	23	2	Paramatthadīpanī	12	1676	1	bio	bio/NsyUni/037.txt	0.43
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	23	2	Paramatthadīpanī	12	1676	2	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.429
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	23	2	Paramatthadīpanī	12	1676	3	bio	bio/NsyUni/147.txt	0.418
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	23	2	Paramatthadīpanī	12	1676	4	bio	bio/NsyUni/159.txt	0.409
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	23	2	Paramatthadīpanī	12	1676	5	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.406
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	64	2	Visuddhimaggo(Paṭhamo bhāgo)	101	13487	1	bio	bio/NsyUni/156.txt	0.731
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	64	2	Visuddhimaggo(Paṭhamo bhāgo)	101	13487	2	pmp	palimyanmarpitaka/raw/annya_bi_01_sheet168.html	0.721
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	64	2	Visuddhimaggo(Paṭhamo bhāgo)	101	13487	3	bio	bio/NsyUni/158.txt	0.459
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	64	2	Visuddhimaggo(Paṭhamo bhāgo)	101	13487	4	pmp	palimyanmarpitaka/raw/annya_bi_01_sheet169.html	0.458
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	64	2	Visuddhimaggo(Paṭhamo bhāgo)	101	13487	5	pmp	palimyanmarpitaka/raw/annya_bi_03.html	0.455
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	65	2	Visuddhimaggo(Dutiyo bhāgo)	104	14306	1	bio	bio/NsyUni/157.txt	0.698
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	65	2	Visuddhimaggo(Dutiyo bhāgo)	104	14306	2	pmp	palimyanmarpitaka/raw/annya_bi_02_sheet172.html	0.582
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	65	2	Visuddhimaggo(Dutiyo bhāgo)	104	14306	3	pmp	palimyanmarpitaka/raw/annya_bi_02_sheet170.html	0.551
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	65	2	Visuddhimaggo(Dutiyo bhāgo)	104	14306	4	bio	bio/NsyUni/159.txt	0.509
+23eb02f5-c11f-4660-a5e6-bc173389ab0c	prañña charāto-ပြည် ဆရာတော်	65	2	Visuddhimaggo(Dutiyo bhāgo)	104	14306	5	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.506
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	66	2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	102	15322	1	bio	bio/NsyUni/158.txt	0.921
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	66	2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	102	15322	2	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(1).md	0.917
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	66	2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	102	15322	3	pmp	palimyanmarpitaka/raw/annya_bi_03.html	0.915
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	66	2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	102	15322	4	bio	bio/NsyUni/159.txt	0.427
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	66	2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	102	15322	5	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(2).md	0.425
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	67	2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	107	15225	1	bio	bio/NsyUni/159.txt	0.977
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	67	2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	107	15225	2	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(2).md	0.969
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	67	2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	107	15225	3	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.964
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	67	2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	107	15225	4	bio	bio/NsyUni/158.txt	0.5
+c91983d5-7ad2-43fb-b595-299884a65d18	Mahasi Sayadaw	67	2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	107	15225	5	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(1).md	0.496
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	73	3	Dhammasaṅgaṇīpāḷi	12	1581	1	pmp	palimyanmarpitaka/raw/mula_bi_01_bhasatika.html	0.906
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	73	3	Dhammasaṅgaṇīpāḷi	12	1581	2	bio	bio/NsyUni/147.txt	0.526
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	73	3	Dhammasaṅgaṇīpāḷi	12	1581	3	pmp	palimyanmarpitaka/raw/attha_bi_01_sheet178.html	0.456
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	73	3	Dhammasaṅgaṇīpāḷi	12	1581	4	pmp	palimyanmarpitaka/raw/mula_bi_01_sheet062.html	0.415
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	73	3	Dhammasaṅgaṇīpāḷi	12	1581	5	bio	bio/NsyUni/149.txt	0.402
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	74	3	Vibhaṅgapāḷi	1	186	1	pmp	palimyanmarpitaka/raw/mula_bi_02_bhasatika.html	0.941
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	74	3	Vibhaṅgapāḷi	1	186	2	pmp	palimyanmarpitaka/raw/mula_bi_03_sheet066.html	0.925
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	74	3	Vibhaṅgapāḷi	1	186	3	pmp	palimyanmarpitaka/raw/mula_ku_18_sheet057.html	0.704
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	74	3	Vibhaṅgapāḷi	1	186	4	pmp	palimyanmarpitaka/raw/annya_bi_02_sheet170.html	0.672
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	74	3	Vibhaṅgapāḷi	1	186	5	bio	bio/NsyUni/159.txt	0.672
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	75	3	Dhātukathāpāḷi	3	307	1	pmp	palimyanmarpitaka/raw/mula_bi_03_bhasatika.html	0.951
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	75	3	Dhātukathāpāḷi	3	307	2	bio	bio/NsyUni/149.txt	0.697
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	75	3	Dhātukathāpāḷi	3	307	3	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet183.html	0.638
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	75	3	Dhātukathāpāḷi	3	307	4	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet211.html	0.593
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	75	3	Dhātukathāpāḷi	3	307	5	bio	bio/NsyUni/154.txt	0.593
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	76	3	Puggalapaññattipāḷi	5	713	1	pmp	palimyanmarpitaka/raw/mula_bi_04_bhasatika.html	0.95
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	76	3	Puggalapaññattipāḷi	5	713	2	bio	bio/NsyUni/149.txt	0.557
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	76	3	Puggalapaññattipāḷi	5	713	3	pmp	palimyanmarpitaka/raw/mula_bi_05_bhasatika.html	0.487
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	76	3	Puggalapaññattipāḷi	5	713	4	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet183.html	0.484
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	76	3	Puggalapaññattipāḷi	5	713	5	bio	bio/NsyUni/159.txt	0.478
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	77	3	Kathāvatthupāḷi	21	2977	1	pmp	palimyanmarpitaka/raw/mula_bi_05_bhasatika.html	0.892
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	77	3	Kathāvatthupāḷi	21	2977	2	bio	bio/NsyUni/149.txt	0.529
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	77	3	Kathāvatthupāḷi	21	2977	3	bio	bio/NsyUni/138.txt	0.477
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	77	3	Kathāvatthupāḷi	21	2977	4	pmp	palimyanmarpitaka/raw/mula_bi_05.html	0.472
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	77	3	Kathāvatthupāḷi	21	2977	5	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet185.html	0.412
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	82	3	Dasakanipātapāḷi	59	8132	1	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.945
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	82	3	Dasakanipātapāḷi	59	8132	2	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.522
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	82	3	Dasakanipātapāḷi	59	8132	3	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.522
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	82	3	Dasakanipātapāḷi	59	8132	4	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.507
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	82	3	Dasakanipātapāḷi	59	8132	5	pmp	palimyanmarpitaka/raw/mula_an_03_sheet031.html	0.475
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	83	3	Ekādasakanipātapāḷi	4	670	1	pmp	palimyanmarpitaka/raw/mula_an_11_sheet035.html	0.94
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	83	3	Ekādasakanipātapāḷi	4	670	2	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.621
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	83	3	Ekādasakanipātapāḷi	4	670	3	pmp	palimyanmarpitaka/raw/mula_an_07_sheet034.html	0.564
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	83	3	Ekādasakanipātapāḷi	4	670	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.545
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	83	3	Ekādasakanipātapāḷi	4	670	5	pmp	palimyanmarpitaka/raw/mula_an_06_sheet033.html	0.539
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	84	3	Ekakanipātapāḷi	11	1646	1	pmp	palimyanmarpitaka/raw/mula_an_01_sheet031.html	0.909
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	84	3	Ekakanipātapāḷi	11	1646	2	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.392
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	84	3	Ekakanipātapāḷi	11	1646	3	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.391
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	84	3	Ekakanipātapāḷi	11	1646	4	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.375
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	84	3	Ekakanipātapāḷi	11	1646	5	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.366
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	85	3	Dukanipātapāḷi	7	1085	1	pmp	palimyanmarpitaka/raw/mula_an_02_sheet031.html	0.891
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	85	3	Dukanipātapāḷi	7	1085	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.521
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	85	3	Dukanipātapāḷi	7	1085	3	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.488
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	85	3	Dukanipātapāḷi	7	1085	4	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.484
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	85	3	Dukanipātapāḷi	7	1085	5	pmp	palimyanmarpitaka/raw/mula_an_06_sheet033.html	0.483
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	86	3	Tikanipātapāḷi	56	7634	1	pmp	palimyanmarpitaka/raw/mula_an_03_sheet031.html	0.9
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	86	3	Tikanipātapāḷi	56	7634	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.506
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	86	3	Tikanipātapāḷi	56	7634	3	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.471
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	86	3	Tikanipātapāḷi	56	7634	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.444
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	86	3	Tikanipātapāḷi	56	7634	5	pmp	palimyanmarpitaka/raw/mula_an_03_sheet516.html	0.439
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	87	3	Catukkanipātapāḷi	45	6125	1	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.97
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	87	3	Catukkanipātapāḷi	45	6125	2	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.505
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	87	3	Catukkanipātapāḷi	45	6125	3	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.46
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	87	3	Catukkanipātapāḷi	45	6125	4	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.437
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	87	3	Catukkanipātapāḷi	45	6125	5	pmp	palimyanmarpitaka/raw/mula_an_03_sheet031.html	0.431
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	88	3	Pañcakanipātapāḷi	83	10229	1	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.953
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	88	3	Pañcakanipātapāḷi	83	10229	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.519
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	88	3	Pañcakanipātapāḷi	83	10229	3	pmp	palimyanmarpitaka/raw/mula_an_03_sheet031.html	0.469
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	88	3	Pañcakanipātapāḷi	83	10229	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.464
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	88	3	Pañcakanipātapāḷi	83	10229	5	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.451
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	89	3	Chakkanipātapāḷi	29	4218	1	pmp	palimyanmarpitaka/raw/mula_an_06_sheet033.html	0.948
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	89	3	Chakkanipātapāḷi	29	4218	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.551
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	89	3	Chakkanipātapāḷi	29	4218	3	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.534
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	89	3	Chakkanipātapāḷi	29	4218	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.518
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	89	3	Chakkanipātapāḷi	29	4218	5	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.495
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	90	3	Sattakanipātapāḷi	34	5043	1	pmp	palimyanmarpitaka/raw/mula_an_07_sheet034.html	0.964
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	90	3	Sattakanipātapāḷi	34	5043	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.576
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	90	3	Sattakanipātapāḷi	34	5043	3	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.562
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	90	3	Sattakanipātapāḷi	34	5043	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.55
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	90	3	Sattakanipātapāḷi	34	5043	5	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.545
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	91	3	Aṭṭhakanipātapāḷi	37	5422	1	pmp	palimyanmarpitaka/raw/mula_an_08_sheet034.html	0.973
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	91	3	Aṭṭhakanipātapāḷi	37	5422	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.529
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	91	3	Aṭṭhakanipātapāḷi	37	5422	3	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.516
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	91	3	Aṭṭhakanipātapāḷi	37	5422	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.481
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	91	3	Aṭṭhakanipātapāḷi	37	5422	5	pmp	palimyanmarpitaka/raw/mula_an_03_sheet031.html	0.476
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	92	3	Navakanipātapāḷi	33	4484	1	pmp	palimyanmarpitaka/raw/mula_an_09_sheet035.html	0.913
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	92	3	Navakanipātapāḷi	33	4484	2	pmp	palimyanmarpitaka/raw/mula_an_04_sheet032.html	0.525
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	92	3	Navakanipātapāḷi	33	4484	3	pmp	palimyanmarpitaka/raw/mula_an_05_sheet033.html	0.515
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	92	3	Navakanipātapāḷi	33	4484	4	pmp	palimyanmarpitaka/raw/mula_an_10_sheet035.html	0.505
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	92	3	Navakanipātapāḷi	33	4484	5	pmp	palimyanmarpitaka/raw/mula_an_07_sheet034.html	0.503
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	93	3	(DN) Sīlakkhandhavaggapāḷi	57	8217	1	pmp	palimyanmarpitaka/raw/mula_di_01_bhasatika.html	0.927
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	93	3	(DN) Sīlakkhandhavaggapāḷi	57	8217	2	pmp	palimyanmarpitaka/raw/mula_di_01_pakhokku.html	0.565
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	93	3	(DN) Sīlakkhandhavaggapāḷi	57	8217	3	pmp	palimyanmarpitaka/raw/attha_di_01.html	0.517
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	93	3	(DN) Sīlakkhandhavaggapāḷi	57	8217	4	bio	bio/NsyUni/031.txt	0.517
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	93	3	(DN) Sīlakkhandhavaggapāḷi	57	8217	5	pmp	palimyanmarpitaka/raw/mula_di_01_sheet014.html	0.457
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	94	3	(DN) Mahāvaggapāḷi	17	2655	1	pmp	palimyanmarpitaka/raw/mula_di_02_bhasatika.html	0.849
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	94	3	(DN) Mahāvaggapāḷi	17	2655	2	pmp	palimyanmarpitaka/raw/mula_di_02_pakhokku.html	0.502
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	94	3	(DN) Mahāvaggapāḷi	17	2655	3	pmp	palimyanmarpitaka/raw/attha_di_02_sheet109.html	0.426
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	94	3	(DN) Mahāvaggapāḷi	17	2655	4	bio	bio/NsyUni/031.txt	0.41
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	94	3	(DN) Mahāvaggapāḷi	17	2655	5	pmp	palimyanmarpitaka/raw/attha_di_01.html	0.409
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	95	3	(DN) Pāthikavaggapāḷi	22	3421	1	pmp	palimyanmarpitaka/raw/mula_di_03_pakhokku.html	0.478
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	95	3	(DN) Pāthikavaggapāḷi	22	3421	2	pmp	palimyanmarpitaka/raw/attha_di_03_sheet111.html	0.457
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	95	3	(DN) Pāthikavaggapāḷi	22	3421	3	bio	bio/NsyUni/031.txt	0.433
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	95	3	(DN) Pāthikavaggapāḷi	22	3421	4	pmp	palimyanmarpitaka/raw/mula_di_03_sheet022.html	0.431
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	95	3	(DN) Pāthikavaggapāḷi	22	3421	5	pmp	palimyanmarpitaka/raw/attha_di_01.html	0.428
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	113	14651	1	bio	bio/NsyUni/147.txt	0.818
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	113	14651	2	pmp	palimyanmarpitaka/raw/attha_bi_01_sheet178.html	0.626
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	113	14651	3	pmp	palimyanmarpitaka/raw/attha_bi_01_sheet177.html	0.544
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	113	14651	4	bio	bio/NsyUni/149.txt	0.415
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	113	14651	5	bio	bio/NsyUni/150.txt	0.411
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	15	2346	1	pmp	palimyanmarpitaka/raw/attha_bi_01_sheet173.html	0.821
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	15	2346	2	bio	bio/NsyUni/147.txt	0.636
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	15	2346	3	pmp	palimyanmarpitaka/raw/attha_bi_01_sheet177.html	0.472
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	15	2346	4	bio	bio/NsyUni/037.txt	0.472
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	96	4	Dhammasaṅgaṇī-aṭṭhakathā	15	2346	5	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.468
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	97	4	Vibhaṅga-aṭṭhakathā	154	17107	1	bio	bio/NsyUni/148.txt	0.705
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	97	4	Vibhaṅga-aṭṭhakathā	154	17107	2	pmp	palimyanmarpitaka/raw/attha_bi_02_sheet182.html	0.573
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	97	4	Vibhaṅga-aṭṭhakathā	154	17107	3	pmp	palimyanmarpitaka/raw/attha_bi_02_sheet181.html	0.554
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	97	4	Vibhaṅga-aṭṭhakathā	154	17107	4	pmp	palimyanmarpitaka/raw/attha_bi_02_sheet180.html	0.487
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	97	4	Vibhaṅga-aṭṭhakathā	154	17107	5	bio	bio/NsyUni/147.txt	0.471
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	4	Dhātukathā-aṭṭhakathā	25	1903	1	bio	bio/NsyUni/149.txt	0.864
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	4	Dhātukathā-aṭṭhakathā	25	1903	2	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet183.html	0.822
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	4	Dhātukathā-aṭṭhakathā	25	1903	3	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet211.html	0.494
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	4	Dhātukathā-aṭṭhakathā	25	1903	4	bio	bio/NsyUni/154.txt	0.483
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	4	Dhātukathā-aṭṭhakathā	25	1903	5	bio	bio/NsyUni/147.txt	0.48
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	173	Puggalapaññatti-aṭṭhakathā	11	1610	1	bio	bio/NsyUni/149.txt	0.974
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	173	Puggalapaññatti-aṭṭhakathā	11	1610	2	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet183.html	0.829
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	173	Puggalapaññatti-aṭṭhakathā	11	1610	3	bio	bio/NsyUni/147.txt	0.453
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	173	Puggalapaññatti-aṭṭhakathā	11	1610	4	bio	bio/NsyUni/031.txt	0.407
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	173	Puggalapaññatti-aṭṭhakathā	11	1610	5	pmp	palimyanmarpitaka/raw/attha_di_01.html	0.404
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	474	Kathāvatthu-aṭṭhakathā	271	29931	1	bio	bio/NsyUni/149.txt	0.891
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	474	Kathāvatthu-aṭṭhakathā	271	29931	2	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet185.html	0.605
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	474	Kathāvatthu-aṭṭhakathā	271	29931	3	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet184.html	0.514
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	474	Kathāvatthu-aṭṭhakathā	271	29931	4	bio	bio/NsyUni/147.txt	0.384
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	474	Kathāvatthu-aṭṭhakathā	271	29931	5	bio	bio/NsyUni/159.txt	0.37
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1623	Yamakappakaraṇa-aṭṭhakathā	42	4467	1	bio	bio/NsyUni/149.txt	0.92
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1623	Yamakappakaraṇa-aṭṭhakathā	42	4467	2	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet186.html	0.868
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1623	Yamakappakaraṇa-aṭṭhakathā	42	4467	3	bio	bio/NsyUni/154.txt	0.423
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1623	Yamakappakaraṇa-aṭṭhakathā	42	4467	4	bio	bio/NsyUni/147.txt	0.396
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1623	Yamakappakaraṇa-aṭṭhakathā	42	4467	5	bio	bio/NsyUni/159.txt	0.384
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1880	Paṭṭhānappakaraṇa-aṭṭhakathā	56	6891	1	bio	bio/NsyUni/149.txt	0.956
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1880	Paṭṭhānappakaraṇa-aṭṭhakathā	56	6891	2	pmp	palimyanmarpitaka/raw/attha_bi_03_sheet187.html	0.852
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1880	Paṭṭhānappakaraṇa-aṭṭhakathā	56	6891	3	bio	bio/NsyUni/154.txt	0.452
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1880	Paṭṭhānappakaraṇa-aṭṭhakathā	56	6891	4	bio	bio/NsyUni/159.txt	0.436
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	98	1880	Paṭṭhānappakaraṇa-aṭṭhakathā	56	6891	5	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(2).md	0.43
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	99	3	Ekakanipāta-aṭṭhakathā	82	9888	1	pmp	palimyanmarpitaka/raw/attha_an_01.html	0.743
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	99	3	Ekakanipāta-aṭṭhakathā	82	9888	2	bio	bio/NsyUni/075.txt	0.737
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	99	3	Ekakanipāta-aṭṭhakathā	82	9888	3	pmp	palimyanmarpitaka/raw/attha_an_01_sheet126.html	0.639
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	99	3	Ekakanipāta-aṭṭhakathā	82	9888	4	pmp	palimyanmarpitaka/raw/attha_an_01_sheet127.html	0.602
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	99	3	Ekakanipāta-aṭṭhakathā	82	9888	5	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.442
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	3	Dukanipāta-aṭṭhakathā	28	4264	1	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.95
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	3	Dukanipāta-aṭṭhakathā	28	4264	2	bio	bio/NsyUni/076.txt	0.941
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	3	Dukanipāta-aṭṭhakathā	28	4264	3	pmp	palimyanmarpitaka/raw/attha_an_02_sheet127.html	0.909
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	3	Dukanipāta-aṭṭhakathā	28	4264	4	bio	bio/NsyUni/107.txt	0.452
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	3	Dukanipāta-aṭṭhakathā	28	4264	5	bio	bio/NsyUni/037.txt	0.447
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	325	Tikanipāta-aṭṭhakathā	147	19443	1	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.885
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	325	Tikanipāta-aṭṭhakathā	147	19443	2	bio	bio/NsyUni/076.txt	0.876
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	325	Tikanipāta-aṭṭhakathā	147	19443	3	pmp	palimyanmarpitaka/raw/attha_an_02_sheet128.html	0.569
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	325	Tikanipāta-aṭṭhakathā	147	19443	4	pmp	palimyanmarpitaka/raw/attha_an_02_sheet129.html	0.547
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	325	Tikanipāta-aṭṭhakathā	147	19443	5	bio	bio/NsyUni/038.txt	0.383
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	997	Catukkanipāta-aṭṭhakathā	211	26715	1	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.852
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	997	Catukkanipāta-aṭṭhakathā	211	26715	2	pmp	palimyanmarpitaka/raw/attha_an_02_sheet129.html	0.774
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	997	Catukkanipāta-aṭṭhakathā	211	26715	3	bio	bio/NsyUni/076.txt	0.763
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	997	Catukkanipāta-aṭṭhakathā	211	26715	4	bio	bio/NsyUni/037.txt	0.389
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	100	997	Catukkanipāta-aṭṭhakathā	211	26715	5	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.386
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	3	Pañcakanipāta-aṭṭhakathā	183	22973	1	bio	bio/NsyUni/077.txt	0.901
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	3	Pañcakanipāta-aṭṭhakathā	183	22973	2	pmp	palimyanmarpitaka/raw/attha_an_03.html	0.9
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	3	Pañcakanipāta-aṭṭhakathā	183	22973	3	pmp	palimyanmarpitaka/raw/attha_an_03_sheet130.html	0.786
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	3	Pañcakanipāta-aṭṭhakathā	183	22973	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.445
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	3	Pañcakanipāta-aṭṭhakathā	183	22973	5	bio	bio/NsyUni/076.txt	0.438
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	503	Chakkanipāta-aṭṭhakathā	90	12084	1	pmp	palimyanmarpitaka/raw/attha_an_03.html	0.911
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	503	Chakkanipāta-aṭṭhakathā	90	12084	2	bio	bio/NsyUni/077.txt	0.897
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	503	Chakkanipāta-aṭṭhakathā	90	12084	3	pmp	palimyanmarpitaka/raw/attha_an_03_sheet130.html	0.79
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	503	Chakkanipāta-aṭṭhakathā	90	12084	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.489
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	503	Chakkanipāta-aṭṭhakathā	90	12084	5	bio	bio/NsyUni/076.txt	0.486
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	792	Sattakanipāta-aṭṭhakathā	56	7992	1	pmp	palimyanmarpitaka/raw/attha_an_03.html	0.909
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	792	Sattakanipāta-aṭṭhakathā	56	7992	2	bio	bio/NsyUni/077.txt	0.894
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	792	Sattakanipāta-aṭṭhakathā	56	7992	3	pmp	palimyanmarpitaka/raw/attha_an_03_sheet130.html	0.77
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	792	Sattakanipāta-aṭṭhakathā	56	7992	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.48
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	101	792	Sattakanipāta-aṭṭhakathā	56	7992	5	bio	bio/NsyUni/076.txt	0.477
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	3	Aṭṭhakanipāta-aṭṭhakathā	78	10696	1	bio	bio/NsyUni/078.txt	0.924
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	3	Aṭṭhakanipāta-aṭṭhakathā	78	10696	2	pmp	palimyanmarpitaka/raw/attha_an_04.html	0.922
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	3	Aṭṭhakanipāta-aṭṭhakathā	78	10696	3	pmp	palimyanmarpitaka/raw/attha_an_04_sheet131.html	0.786
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	3	Aṭṭhakanipāta-aṭṭhakathā	78	10696	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.489
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	3	Aṭṭhakanipāta-aṭṭhakathā	78	10696	5	bio	bio/NsyUni/076.txt	0.483
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	275	Navakanipāta-aṭṭhakathā	42	5929	1	pmp	palimyanmarpitaka/raw/attha_an_04.html	0.95
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	275	Navakanipāta-aṭṭhakathā	42	5929	2	bio	bio/NsyUni/078.txt	0.941
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	275	Navakanipāta-aṭṭhakathā	42	5929	3	pmp	palimyanmarpitaka/raw/attha_an_04_sheet131.html	0.794
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	275	Navakanipāta-aṭṭhakathā	42	5929	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.529
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	275	Navakanipāta-aṭṭhakathā	42	5929	5	bio	bio/NsyUni/076.txt	0.521
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	409	Dasakanipāta-aṭṭhakathā	89	12042	1	bio	bio/NsyUni/078.txt	0.934
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	409	Dasakanipāta-aṭṭhakathā	89	12042	2	pmp	palimyanmarpitaka/raw/attha_an_04.html	0.926
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	409	Dasakanipāta-aṭṭhakathā	89	12042	3	pmp	palimyanmarpitaka/raw/attha_an_04_sheet131.html	0.8
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	409	Dasakanipāta-aṭṭhakathā	89	12042	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.481
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	409	Dasakanipāta-aṭṭhakathā	89	12042	5	bio	bio/NsyUni/076.txt	0.476
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	706	Ekādasakanipāta-aṭṭhakathā	12	1659	1	pmp	palimyanmarpitaka/raw/attha_an_04.html	0.948
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	706	Ekādasakanipāta-aṭṭhakathā	12	1659	2	bio	bio/NsyUni/078.txt	0.911
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	706	Ekādasakanipāta-aṭṭhakathā	12	1659	3	pmp	palimyanmarpitaka/raw/attha_an_04_sheet131.html	0.712
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	706	Ekādasakanipāta-aṭṭhakathā	12	1659	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.518
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	102	706	Ekādasakanipāta-aṭṭhakathā	12	1659	5	bio	bio/NsyUni/037.txt	0.515
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	103	3	(DN) Sīlakkhandhavaggaṭṭhakathā	121	16986	1	bio	bio/NsyUni/031.txt	0.787
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	103	3	(DN) Sīlakkhandhavaggaṭṭhakathā	121	16986	2	pmp	palimyanmarpitaka/raw/attha_di_01.html	0.782
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	103	3	(DN) Sīlakkhandhavaggaṭṭhakathā	121	16986	3	pmp	palimyanmarpitaka/raw/attha_di_01_sheet104.html	0.505
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	103	3	(DN) Sīlakkhandhavaggaṭṭhakathā	121	16986	4	pmp	palimyanmarpitaka/raw/attha_di_01_sheet103.html	0.498
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	103	3	(DN) Sīlakkhandhavaggaṭṭhakathā	121	16986	5	pmp	palimyanmarpitaka/raw/attha_di_01_sheet098.html	0.496
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	104	3	(DN) Mahāvaggaṭṭhakathā	152	22127	1	bio	bio/NsyUni/032.txt	0.774
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	104	3	(DN) Mahāvaggaṭṭhakathā	152	22127	2	pmp	palimyanmarpitaka/raw/attha_di_02.html	0.597
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	104	3	(DN) Mahāvaggaṭṭhakathā	152	22127	3	pmp	palimyanmarpitaka/raw/attha_di_02_sheet109.html	0.58
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	104	3	(DN) Mahāvaggaṭṭhakathā	152	22127	4	pmp	palimyanmarpitaka/raw/attha_di_02_sheet105.html	0.429
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	104	3	(DN) Mahāvaggaṭṭhakathā	152	22127	5	pmp	palimyanmarpitaka/raw/attha_di_02_sheet107.html	0.426
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	105	3	(DN) Pāthikavaggaṭṭhakathā	61	8874	1	pmp	palimyanmarpitaka/raw/attha_di_03_sheet111.html	0.786
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	105	3	(DN) Pāthikavaggaṭṭhakathā	61	8874	2	pmp	palimyanmarpitaka/raw/attha_di_03.html	0.473
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	105	3	(DN) Pāthikavaggaṭṭhakathā	61	8874	3	bio	bio/NsyUni/033.txt	0.47
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	105	3	(DN) Pāthikavaggaṭṭhakathā	61	8874	4	pmp	palimyanmarpitaka/raw/attha_di_03_sheet110.html	0.466
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	105	3	(DN) Pāthikavaggaṭṭhakathā	61	8874	5	bio	bio/NsyUni/031.txt	0.382
+288d7230-cb51-4df9-a721-9dd300fc3bbf	kusalavatī-ကုသလဝတီ	106	3	Therīgāthā-aṭṭhakathā	62	3855	1	pmp	palimyanmarpitaka/raw/attha_ku_09_sheet334.html	0.907
+288d7230-cb51-4df9-a721-9dd300fc3bbf	kusalavatī-ကုသလဝတီ	106	3	Therīgāthā-aṭṭhakathā	62	3855	2	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.273
+288d7230-cb51-4df9-a721-9dd300fc3bbf	kusalavatī-ကုသလဝတီ	106	3	Therīgāthā-aṭṭhakathā	62	3855	3	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.262
+288d7230-cb51-4df9-a721-9dd300fc3bbf	kusalavatī-ကုသလဝတီ	106	3	Therīgāthā-aṭṭhakathā	62	3855	4	bio	bio/NsyUni/037.txt	0.261
+288d7230-cb51-4df9-a721-9dd300fc3bbf	kusalavatī-ကုသလဝတီ	106	3	Therīgāthā-aṭṭhakathā	62	3855	5	pmp	palimyanmarpitaka/raw/attha_ku_08_01_sheet146.html	0.251
+676d5f91-adcc-4518-9bc1-c8f27001dbe3	Pāmokkha-ပါမောက္ခ	107	3	Apadāna-aṭṭhakathā	260	10481	1	pmp	palimyanmarpitaka/raw/attha_ku_11_sheet515.html	0.611
+676d5f91-adcc-4518-9bc1-c8f27001dbe3	Pāmokkha-ပါမောက္ခ	107	3	Apadāna-aṭṭhakathā	260	10481	2	pmp	palimyanmarpitaka/raw/attha_ku_11_sheet514.html	0.604
+676d5f91-adcc-4518-9bc1-c8f27001dbe3	Pāmokkha-ပါမောက္ခ	107	3	Apadāna-aṭṭhakathā	260	10481	3	pmp	palimyanmarpitaka/raw/attha_ku_11.html	0.346
+676d5f91-adcc-4518-9bc1-c8f27001dbe3	Pāmokkha-ပါမောက္ခ	107	3	Apadāna-aṭṭhakathā	260	10481	4	pmp	palimyanmarpitaka/raw/mula_ku_10.html	0.251
+676d5f91-adcc-4518-9bc1-c8f27001dbe3	Pāmokkha-ပါမောက္ခ	107	3	Apadāna-aṭṭhakathā	260	10481	5	pmp	palimyanmarpitaka/raw/mula_ku_10_sheet045.html	0.243
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	108	3	Buddhavaṃsa-aṭṭhakathā	38	4896	1	pmp	palimyanmarpitaka/raw/attha_ku_12_sheet336.html	0.829
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	108	3	Buddhavaṃsa-aṭṭhakathā	38	4896	2	pmp	palimyanmarpitaka/raw/attha_ku_12_sheet335.html	0.583
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	108	3	Buddhavaṃsa-aṭṭhakathā	38	4896	3	pmp	palimyanmarpitaka/raw/attha_ku_12.html	0.578
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	108	3	Buddhavaṃsa-aṭṭhakathā	38	4896	4	bio	bio/NsyUni/118.txt	0.483
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	108	3	Buddhavaṃsa-aṭṭhakathā	38	4896	5	bio	bio/NsyUni/147.txt	0.453
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	110	4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	171	12744	1	pmp	palimyanmarpitaka/raw/attha_ku_zat_01_sheet337.html	0.525
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	110	4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	171	12744	2	bio	bio/NsyUni/120.txt	0.287
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	110	4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	171	12744	3	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.241
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	110	4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	171	12744	4	pmp	palimyanmarpitaka/raw/mula_ku_14_sheet050.html	0.222
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	110	4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	171	12744	5	bio	bio/NsyUni/106.txt	0.189
+0847d073-9934-4888-8e62-dd0414751169	ပါမောက္ခ(待修改)	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	111	7709	1	bio	bio/NsyUni/121.txt	0.388
+0847d073-9934-4888-8e62-dd0414751169	ပါမောက္ခ(待修改)	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	111	7709	2	pmp	palimyanmarpitaka/raw/mula_ku_14_sheet050.html	0.329
+0847d073-9934-4888-8e62-dd0414751169	ပါမောက္ခ(待修改)	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	111	7709	3	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet511.html	0.236
+0847d073-9934-4888-8e62-dd0414751169	ပါမောက္ခ(待修改)	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	111	7709	4	pmp	palimyanmarpitaka/raw/attha_ku_zat_02_sheet510.html	0.235
+0847d073-9934-4888-8e62-dd0414751169	ပါမောက္ခ(待修改)	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	111	7709	5	bio	bio/NsyUni/120.txt	0.235
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	56	4913	1	pmp	palimyanmarpitaka/raw/attha_ku_zat_02_sheet510.html	0.903
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	56	4913	2	bio	bio/NsyUni/121.txt	0.411
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	56	4913	3	pmp	palimyanmarpitaka/raw/mula_ku_14_sheet050.html	0.316
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	56	4913	4	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet511.html	0.3
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	111	3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	56	4913	5	bio	bio/NsyUni/120.txt	0.28
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	113	4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	60	4997	1	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet511.html	0.791
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	113	4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	60	4997	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet512.html	0.44
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	113	4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	60	4997	3	bio	bio/NsyUni/120.txt	0.324
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	113	4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	60	4997	4	pmp	palimyanmarpitaka/raw/attha_ku_zat_02_sheet510.html	0.318
+9e4355fa-243b-4288-b194-d67f8d6db75e	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ	113	4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	60	4997	5	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.31
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	113	5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	11	1333	1	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet512.html	0.41
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	113	5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	11	1333	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet511.html	0.41
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	113	5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	11	1333	3	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.384
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	113	5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	11	1333	4	bio	bio/NsyUni/120.txt	0.383
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	113	5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	11	1333	5	bio	bio/NsyUni/105.txt	0.379
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	952	1	pmp	palimyanmarpitaka/raw/attha_ku_zat_05_sheet513.html	0.413
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	952	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_02_sheet510.html	0.391
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	952	3	pmp	palimyanmarpitaka/raw/attha_ku_zat_01_sheet337.html	0.39
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	952	4	bio	bio/NsyUni/105.txt	0.386
+657db2c1-d837-4de1-9247-bf3157db5192	Kesara-ကေသရ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	952	5	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet511.html	0.381
+df765edf-cb60-4015-a3ca-974ceb83ae79	paññananda-ပညနန္ဒ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	1006	1	pmp	palimyanmarpitaka/raw/attha_ku_zat_05_sheet513.html	0.61
+df765edf-cb60-4015-a3ca-974ceb83ae79	paññananda-ပညနန္ဒ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	1006	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_04_sheet512.html	0.393
+df765edf-cb60-4015-a3ca-974ceb83ae79	paññananda-ပညနန္ဒ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	1006	3	bio	bio/NsyUni/105.txt	0.369
+df765edf-cb60-4015-a3ca-974ceb83ae79	paññananda-ပညနန္ဒ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	1006	4	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.363
+df765edf-cb60-4015-a3ca-974ceb83ae79	paññananda-ပညနန္ဒ	114	1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	11	1006	5	pmp	palimyanmarpitaka/raw/attha_ku_02_01_sheet134.html	0.355
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	2	363	1	bio	bio/NsyUni/125.txt	0.496
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	2	363	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_06_sheet151.html	0.493
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	2	363	3	pmp	palimyanmarpitaka/raw/attha_ku_zat_06_sheet153.html	0.427
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	2	363	4	bio	bio/NsyUni/121.txt	0.391
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	2	363	5	bio	bio/NsyUni/120.txt	0.347
+df088075-0e67-42e6-b71f-ec052fed394c	danatiuna-ဒန့်တိုင်	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	1	176	1	bio	bio/NsyUni/125.txt	0.875
+df088075-0e67-42e6-b71f-ec052fed394c	danatiuna-ဒန့်တိုင်	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	1	176	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_06_sheet154.html	0.619
+df088075-0e67-42e6-b71f-ec052fed394c	danatiuna-ဒန့်တိုင်	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	1	176	3	bio	bio/NsyUni/126.txt	0.443
+df088075-0e67-42e6-b71f-ec052fed394c	danatiuna-ဒန့်တိုင်	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	1	176	4	pmp	palimyanmarpitaka/raw/attha_ku_zat_06_sheet155.html	0.426
+df088075-0e67-42e6-b71f-ec052fed394c	danatiuna-ဒန့်တိုင်	115	3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	1	176	5	bio	bio/NsyUni/147.txt	0.426
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	116	3	Khuddakapāṭha-aṭṭhakathā	108	13225	1	bio	bio/NsyUni/104.txt	0.957
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	116	3	Khuddakapāṭha-aṭṭhakathā	108	13225	2	pmp	palimyanmarpitaka/raw/attha_ku_01.html	0.947
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	116	3	Khuddakapāṭha-aṭṭhakathā	108	13225	3	pmp	palimyanmarpitaka/raw/attha_ku_01_sheet132.html	0.832
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	116	3	Khuddakapāṭha-aṭṭhakathā	108	13225	4	pmp	palimyanmarpitaka/raw/attha_ku_05_02.html	0.475
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	116	3	Khuddakapāṭha-aṭṭhakathā	108	13225	5	bio	bio/NsyUni/037.txt	0.448
+af412adb-1731-4fa1-af49-54f8efb2361c	similar nissaya-谢卿	116	3	Khuddakapāṭha-aṭṭhakathā	1	179	1	pmp	palimyanmarpitaka/raw/attha_ku_05_01.html	0.961
+af412adb-1731-4fa1-af49-54f8efb2361c	similar nissaya-谢卿	116	3	Khuddakapāṭha-aṭṭhakathā	1	179	2	bio	bio/NsyUni/109.txt	0.961
+af412adb-1731-4fa1-af49-54f8efb2361c	similar nissaya-谢卿	116	3	Khuddakapāṭha-aṭṭhakathā	1	179	3	pmp	palimyanmarpitaka/raw/attha_ku_05_01_sheet140.html	0.883
+af412adb-1731-4fa1-af49-54f8efb2361c	similar nissaya-谢卿	116	3	Khuddakapāṭha-aṭṭhakathā	1	179	4	pmp	palimyanmarpitaka/raw/attha_ku_01_sheet132.html	0.86
+af412adb-1731-4fa1-af49-54f8efb2361c	similar nissaya-谢卿	116	3	Khuddakapāṭha-aṭṭhakathā	1	179	5	bio	bio/NsyUni/104.txt	0.81
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	117	3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	13	2089	1	bio	bio/NsyUni/126.txt	0.823
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	117	3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	13	2089	2	pmp	palimyanmarpitaka/raw/attha_ku_zat_07_sheet158.html	0.491
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	117	3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	13	2089	3	bio	bio/NsyUni/119.txt	0.421
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	117	3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	13	2089	4	bio	bio/NsyUni/105.txt	0.39
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	117	3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	13	2089	5	pmp	palimyanmarpitaka/raw/attha_ku_zat_07_sheet162.html	0.383
+90d27c2b-f4b6-420d-a511-87db7a1e93ff	nissaya	118	3	Mahāniddesa-aṭṭhakathā	1	166	1	pmp	palimyanmarpitaka/raw/mula_ku_16_sheet054.html	0.699
+90d27c2b-f4b6-420d-a511-87db7a1e93ff	nissaya	118	3	Mahāniddesa-aṭṭhakathā	1	166	2	pmp	palimyanmarpitaka/raw/attha_ku_05_02_sheet142.html	0.633
+90d27c2b-f4b6-420d-a511-87db7a1e93ff	nissaya	118	3	Mahāniddesa-aṭṭhakathā	1	166	3	pmp	palimyanmarpitaka/raw/mula_ku_16.html	0.584
+90d27c2b-f4b6-420d-a511-87db7a1e93ff	nissaya	118	3	Mahāniddesa-aṭṭhakathā	1	166	4	bio	bio/NsyUni/098.txt	0.554
+90d27c2b-f4b6-420d-a511-87db7a1e93ff	nissaya	118	3	Mahāniddesa-aṭṭhakathā	1	166	5	bio	bio/NsyUni/013.txt	0.422
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	120	3	Paṭisambhidāmagga-aṭṭhakathā	176	20318	1	bio	bio/NsyUni/130.txt	0.778
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	120	3	Paṭisambhidāmagga-aṭṭhakathā	176	20318	2	pmp	palimyanmarpitaka/raw/attha_ku_18_02.html	0.769
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	120	3	Paṭisambhidāmagga-aṭṭhakathā	176	20318	3	pmp	palimyanmarpitaka/raw/attha_ku_18_02_sheet165.html	0.747
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	120	3	Paṭisambhidāmagga-aṭṭhakathā	176	20318	4	bio	bio/NsyUni/129.txt	0.658
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	120	3	Paṭisambhidāmagga-aṭṭhakathā	176	20318	5	pmp	palimyanmarpitaka/raw/attha_ku_18_01.html	0.655
+91982216-b908-478a-90b7-b0dbf2427cac	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္	121	3	Nettippakaraṇa-aṭṭhakathā	33	4639	1	bio	bio/NsyUni/131.txt	0.936
+91982216-b908-478a-90b7-b0dbf2427cac	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္	121	3	Nettippakaraṇa-aṭṭhakathā	33	4639	2	pmp	palimyanmarpitaka/raw/attha_ku_20.html	0.842
+91982216-b908-478a-90b7-b0dbf2427cac	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္	121	3	Nettippakaraṇa-aṭṭhakathā	33	4639	3	pmp	palimyanmarpitaka/raw/attha_ku_20_sheet166.html	0.768
+91982216-b908-478a-90b7-b0dbf2427cac	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္	121	3	Nettippakaraṇa-aṭṭhakathā	33	4639	4	pmp	palimyanmarpitaka/raw/attha_ku_20_sheet167.html	0.615
+91982216-b908-478a-90b7-b0dbf2427cac	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္	121	3	Nettippakaraṇa-aṭṭhakathā	33	4639	5	bio	bio/NsyUni/037.txt	0.393
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	122	3	Dhammapada-aṭṭhakathā	127	13723	1	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.842
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	122	3	Dhammapada-aṭṭhakathā	127	13723	2	pmp	palimyanmarpitaka/raw/attha_ku_02_02.html	0.444
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	122	3	Dhammapada-aṭṭhakathā	127	13723	3	bio	bio/NsyUni/105.txt	0.444
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	122	3	Dhammapada-aṭṭhakathā	127	13723	4	pmp	palimyanmarpitaka/raw/attha_ku_02_01_sheet134.html	0.361
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	122	3	Dhammapada-aṭṭhakathā	127	13723	5	bio	bio/NsyUni/106.txt	0.293
+a5c8e52c-9028-43d5-b0e1-6596681af41a	သာရဒဿီ-sāradassī	122	3	Dhammapada-aṭṭhakathā	268	22535	1	bio	bio/NsyUni/106.txt	0.723
+a5c8e52c-9028-43d5-b0e1-6596681af41a	သာရဒဿီ-sāradassī	122	3	Dhammapada-aṭṭhakathā	268	22535	2	pmp	palimyanmarpitaka/raw/attha_ku_02_02_sheet136.html	0.507
+a5c8e52c-9028-43d5-b0e1-6596681af41a	သာရဒဿီ-sāradassī	122	3	Dhammapada-aṭṭhakathā	268	22535	3	pmp	palimyanmarpitaka/raw/attha_ku_02_02_sheet135.html	0.456
+a5c8e52c-9028-43d5-b0e1-6596681af41a	သာရဒဿီ-sāradassī	122	3	Dhammapada-aṭṭhakathā	268	22535	4	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.409
+a5c8e52c-9028-43d5-b0e1-6596681af41a	သာရဒဿီ-sāradassī	122	3	Dhammapada-aṭṭhakathā	268	22535	5	bio	bio/NsyUni/105.txt	0.377
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	123	3	Udāna-aṭṭhakathā	89	12521	1	bio	bio/NsyUni/107.txt	0.914
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	123	3	Udāna-aṭṭhakathā	89	12521	2	pmp	palimyanmarpitaka/raw/attha_ku_03.html	0.636
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	123	3	Udāna-aṭṭhakathā	89	12521	3	pmp	palimyanmarpitaka/raw/attha_ku_03_sheet138.html	0.601
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	123	3	Udāna-aṭṭhakathā	89	12521	4	pmp	palimyanmarpitaka/raw/attha_ku_03_sheet137.html	0.506
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	123	3	Udāna-aṭṭhakathā	89	12521	5	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.39
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	124	3	Itivuttaka-aṭṭhakathā	52	7143	1	pmp	palimyanmarpitaka/raw/attha_ku_04_sheet139.html	0.763
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	124	3	Itivuttaka-aṭṭhakathā	52	7143	2	bio	bio/NsyUni/107.txt	0.507
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	124	3	Itivuttaka-aṭṭhakathā	52	7143	3	bio	bio/NsyUni/037.txt	0.499
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	124	3	Itivuttaka-aṭṭhakathā	52	7143	4	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.496
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	124	3	Itivuttaka-aṭṭhakathā	52	7143	5	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.488
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	125	3	Suttanipāta-aṭṭhakathā	28	3288	1	pmp	palimyanmarpitaka/raw/attha_ku_05_02.html	0.727
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	125	3	Suttanipāta-aṭṭhakathā	28	3288	2	bio	bio/NsyUni/109.txt	0.654
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	125	3	Suttanipāta-aṭṭhakathā	28	3288	3	bio	bio/NsyUni/110.txt	0.603
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	125	3	Suttanipāta-aṭṭhakathā	28	3288	4	pmp	palimyanmarpitaka/raw/attha_ku_05_01.html	0.595
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	125	3	Suttanipāta-aṭṭhakathā	28	3288	5	pmp	palimyanmarpitaka/raw/attha_ku_05_02_sheet141.html	0.553
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	125	3	Suttanipāta-aṭṭhakathā	28	2774	1	pmp	palimyanmarpitaka/raw/attha_ku_05_02_sheet142.html	0.707
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	125	3	Suttanipāta-aṭṭhakathā	28	2774	2	pmp	palimyanmarpitaka/raw/attha_ku_05_02.html	0.399
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	125	3	Suttanipāta-aṭṭhakathā	28	2774	3	bio	bio/NsyUni/107.txt	0.369
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	125	3	Suttanipāta-aṭṭhakathā	28	2774	4	bio	bio/NsyUni/109.txt	0.365
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	125	3	Suttanipāta-aṭṭhakathā	28	2774	5	bio	bio/NsyUni/037.txt	0.36
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	126	3	Vimānavatthu-aṭṭhakathā	80	4642	1	bio	bio/NsyUni/111.txt	0.921
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	126	3	Vimānavatthu-aṭṭhakathā	80	4642	2	pmp	palimyanmarpitaka/raw/attha_ku_06.html	0.916
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	126	3	Vimānavatthu-aṭṭhakathā	80	4642	3	pmp	palimyanmarpitaka/raw/attha_ku_06_sheet143.html	0.564
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	126	3	Vimānavatthu-aṭṭhakathā	80	4642	4	pmp	palimyanmarpitaka/raw/attha_ku_06_sheet144.html	0.447
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	126	3	Vimānavatthu-aṭṭhakathā	80	4642	5	pmp	palimyanmarpitaka/raw/attha_ku_07_sheet145.html	0.274
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	127	3	Petavatthu-aṭṭhakathā	53	3919	1	pmp	palimyanmarpitaka/raw/attha_ku_07_sheet145.html	0.749
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	127	3	Petavatthu-aṭṭhakathā	53	3919	2	bio	bio/NsyUni/111.txt	0.355
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	127	3	Petavatthu-aṭṭhakathā	53	3919	3	pmp	palimyanmarpitaka/raw/attha_ku_06.html	0.347
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	127	3	Petavatthu-aṭṭhakathā	53	3919	4	bio	bio/NsyUni/107.txt	0.322
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	127	3	Petavatthu-aṭṭhakathā	53	3919	5	bio	bio/NsyUni/105.txt	0.315
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	128	3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	189	11337	1	pmp	palimyanmarpitaka/raw/attha_ku_08_01_sheet147.html	0.504
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	128	3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	189	11337	2	pmp	palimyanmarpitaka/raw/attha_ku_08_01_sheet146.html	0.444
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	128	3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	189	11337	3	pmp	palimyanmarpitaka/raw/attha_ku_08_02_sheet148.html	0.233
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	128	3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	189	11337	4	bio	bio/NsyUni/113.txt	0.217
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	128	3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	189	11337	5	pmp	palimyanmarpitaka/raw/attha_ku_08_02_sheet149.html	0.203
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	129	3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	95	5217	1	pmp	palimyanmarpitaka/raw/attha_ku_08_02_sheet148.html	0.58
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	129	3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	95	5217	2	pmp	palimyanmarpitaka/raw/attha_ku_08_02_sheet149.html	0.343
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	129	3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	95	5217	3	pmp	palimyanmarpitaka/raw/attha_ku_08_01_sheet146.html	0.26
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	129	3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	95	5217	4	pmp	palimyanmarpitaka/raw/attha_ku_08_01_sheet147.html	0.248
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	129	3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	95	5217	5	pmp	palimyanmarpitaka/raw/attha_an_01_sheet126.html	0.228
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	130	3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	142	18374	1	pmp	palimyanmarpitaka/raw/attha_ma_01_01.html	0.588
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	130	3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	142	18374	2	bio	bio/NsyUni/042.txt	0.587
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	130	3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	142	18374	3	pmp	palimyanmarpitaka/raw/attha_ma_01_01_sheet112.html	0.53
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	130	3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	142	18374	4	pmp	palimyanmarpitaka/raw/attha_ma_01_02.html	0.458
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	130	3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	142	18374	5	bio	bio/NsyUni/043.txt	0.446
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	131	3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	55	6756	1	pmp	palimyanmarpitaka/raw/attha_ma_02.html	0.92
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	131	3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	55	6756	2	bio	bio/NsyUni/044.txt	0.581
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	131	3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	55	6756	3	pmp	palimyanmarpitaka/raw/attha_ma_02_sheet115.html	0.548
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	131	3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	55	6756	4	pmp	palimyanmarpitaka/raw/attha_ma_02_sheet116.html	0.541
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	131	3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	55	6756	5	bio	bio/NsyUni/031.txt	0.322
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	132	3	(MN) Uparipaṇṇāsa-aṭṭhakathā	61	7444	1	bio	bio/NsyUni/045.txt	0.889
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	132	3	(MN) Uparipaṇṇāsa-aṭṭhakathā	61	7444	2	pmp	palimyanmarpitaka/raw/attha_ma_03.html	0.88
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	132	3	(MN) Uparipaṇṇāsa-aṭṭhakathā	61	7444	3	pmp	palimyanmarpitaka/raw/attha_ma_03_sheet118.html	0.554
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	132	3	(MN) Uparipaṇṇāsa-aṭṭhakathā	61	7444	4	pmp	palimyanmarpitaka/raw/attha_ma_03_sheet117.html	0.476
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	132	3	(MN) Uparipaṇṇāsa-aṭṭhakathā	61	7444	5	pmp	palimyanmarpitaka/raw/attha_ma_02.html	0.375
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	133	3	(SN) Sagāthāvagga-aṭṭhakathā	290	37181	1	bio	bio/NsyUni/054.txt	0.861
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	133	3	(SN) Sagāthāvagga-aṭṭhakathā	290	37181	2	pmp	palimyanmarpitaka/raw/attha_sa_01.html	0.616
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	133	3	(SN) Sagāthāvagga-aṭṭhakathā	290	37181	3	pmp	palimyanmarpitaka/raw/attha_sa_01_sheet119.html	0.55
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	133	3	(SN) Sagāthāvagga-aṭṭhakathā	290	37181	4	pmp	palimyanmarpitaka/raw/attha_sa_01_sheet120.html	0.452
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	133	3	(SN) Sagāthāvagga-aṭṭhakathā	290	37181	5	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.348
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	134	3	(SN) Nidānavagga-aṭṭhakathā	205	25943	1	pmp	palimyanmarpitaka/raw/attha_sa_02.html	0.919
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	134	3	(SN) Nidānavagga-aṭṭhakathā	205	25943	2	bio	bio/NsyUni/055.txt	0.9
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	134	3	(SN) Nidānavagga-aṭṭhakathā	205	25943	3	pmp	palimyanmarpitaka/raw/attha_sa_02_sheet122.html	0.601
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	134	3	(SN) Nidānavagga-aṭṭhakathā	205	25943	4	pmp	palimyanmarpitaka/raw/attha_sa_02_sheet121.html	0.398
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	134	3	(SN) Nidānavagga-aṭṭhakathā	205	25943	5	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.376
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	135	3	(SN) Khandhavagga-aṭṭhakathā	121	15300	1	pmp	palimyanmarpitaka/raw/attha_sa_03.html	0.89
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	135	3	(SN) Khandhavagga-aṭṭhakathā	121	15300	2	bio	bio/NsyUni/056.txt	0.869
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	135	3	(SN) Khandhavagga-aṭṭhakathā	121	15300	3	pmp	palimyanmarpitaka/raw/attha_sa_03_sheet123.html	0.766
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	135	3	(SN) Khandhavagga-aṭṭhakathā	121	15300	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.391
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	135	3	(SN) Khandhavagga-aṭṭhakathā	121	15300	5	bio	bio/NsyUni/076.txt	0.379
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	136	3	(SN) Saḷāyatanavagga-aṭṭhakathā	171	21828	1	pmp	palimyanmarpitaka/raw/attha_sa_04.html	0.88
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	136	3	(SN) Saḷāyatanavagga-aṭṭhakathā	171	21828	2	bio	bio/NsyUni/057.txt	0.842
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	136	3	(SN) Saḷāyatanavagga-aṭṭhakathā	171	21828	3	pmp	palimyanmarpitaka/raw/attha_sa_04_sheet124.html	0.724
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	136	3	(SN) Saḷāyatanavagga-aṭṭhakathā	171	21828	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.386
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	136	3	(SN) Saḷāyatanavagga-aṭṭhakathā	171	21828	5	bio	bio/NsyUni/076.txt	0.378
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	137	3	(SN) Mahāvagga-aṭṭhakathā	255	29841	1	pmp	palimyanmarpitaka/raw/attha_sa_05.html	0.836
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	137	3	(SN) Mahāvagga-aṭṭhakathā	255	29841	2	bio	bio/NsyUni/058.txt	0.813
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	137	3	(SN) Mahāvagga-aṭṭhakathā	255	29841	3	pmp	palimyanmarpitaka/raw/attha_sa_05_sheet125.html	0.722
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	137	3	(SN) Mahāvagga-aṭṭhakathā	255	29841	4	pmp	palimyanmarpitaka/raw/attha_an_02.html	0.385
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	137	3	(SN) Mahāvagga-aṭṭhakathā	255	29841	5	bio	bio/NsyUni/076.txt	0.377
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	138	3	Pārājikakaṇḍa-aṭṭhakathā	138	19488	1	pmp_old	html-nissaya/vinaya/parajika/pārājikaaṭṭhakathānissaya(pa).md	0.599
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	138	3	Pārājikakaṇḍa-aṭṭhakathā	138	19488	2	pmp	palimyanmarpitaka/raw/attha_vi_01_01.html	0.599
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	138	3	Pārājikakaṇḍa-aṭṭhakathā	138	19488	3	pmp_old	html-nissaya/vinaya-atthakatha/ပါရာဇိကအဋ္ဌကထာနိဿယ(1).md	0.597
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	138	3	Pārājikakaṇḍa-aṭṭhakathā	138	19488	4	bio	bio/NsyUni/006.txt	0.594
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	138	3	Pārājikakaṇḍa-aṭṭhakathā	138	19488	5	pmp_old	html-nissaya/vinaya/parajika/pārājikaaṭṭhakathānissaya(du).md	0.562
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	3	(SP) Pācittiya-aṭṭhakathā	87	12225	1	pmp_old	html-nissaya/vinaya-atthakatha/ပါစိတျာဒိအဋ္ဌကထာ နိဿယ.md	0.773
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	3	(SP) Pācittiya-aṭṭhakathā	87	12225	2	pmp	palimyanmarpitaka/raw/attha_vi_02.html	0.773
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	3	(SP) Pācittiya-aṭṭhakathā	87	12225	3	pmp_old	html-nissaya/vinaya/pācittiya/pācittiyaaṭṭhakathānissaya.md	0.773
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	3	(SP) Pācittiya-aṭṭhakathā	87	12225	4	bio	bio/NsyUni/008.txt	0.766
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	3	(SP) Pācittiya-aṭṭhakathā	87	12225	5	pmp	palimyanmarpitaka/raw/attha_vi_02_sheet084.html	0.637
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	925	Bhikkhunīvibhaṅgavaṇṇanā	46	6618	1	pmp	palimyanmarpitaka/raw/attha_vi_02_sheet085.html	0.928
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	925	Bhikkhunīvibhaṅgavaṇṇanā	46	6618	2	pmp_old	html-nissaya/vinaya-atthakatha/ပါစိတျာဒိအဋ္ဌကထာ နိဿယ.md	0.787
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	925	Bhikkhunīvibhaṅgavaṇṇanā	46	6618	3	pmp	palimyanmarpitaka/raw/attha_vi_02.html	0.787
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	925	Bhikkhunīvibhaṅgavaṇṇanā	46	6618	4	pmp_old	html-nissaya/vinaya/pācittiya/pācittiyaaṭṭhakathānissaya.md	0.787
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	139	925	Bhikkhunīvibhaṅgavaṇṇanā	46	6618	5	bio	bio/NsyUni/008.txt	0.782
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	140	3	(SP) Mahāvagga-aṭṭhakathā	130	19572	1	bio	bio/NsyUni/009.txt	0.827
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	140	3	(SP) Mahāvagga-aṭṭhakathā	130	19572	2	pmp_old	html-nissaya/vinaya/mahāvagga/mahāvaggaaṭṭhakathānissaya.md	0.823
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	140	3	(SP) Mahāvagga-aṭṭhakathā	130	19572	3	pmp_old	html-nissaya/vinaya-atthakatha/မဟာဝဂ္ဂအဋ္ဌကထာနိဿယ.md	0.823
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	140	3	(SP) Mahāvagga-aṭṭhakathā	130	19572	4	pmp	palimyanmarpitaka/raw/attha_vi_03.html	0.823
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	140	3	(SP) Mahāvagga-aṭṭhakathā	130	19572	5	pmp	palimyanmarpitaka/raw/attha_vi_03_sheet088.html	0.604
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	141	3	(SP) Cūḷavagga-aṭṭhakathā	76	9936	1	pmp	palimyanmarpitaka/raw/attha_vi_04_sheet089.html	0.87
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	141	3	(SP) Cūḷavagga-aṭṭhakathā	76	9936	2	pmp_old	html-nissaya/vinaya/cūḷavagga/cūḷavaggaaṭṭhakathānissaya.md	0.797
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	141	3	(SP) Cūḷavagga-aṭṭhakathā	76	9936	3	pmp_old	html-nissaya/vinaya-atthakatha/စူဠဝဂ္ဂါဒိအဋ္ဌကထာနိဿယ.md	0.796
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	141	3	(SP) Cūḷavagga-aṭṭhakathā	76	9936	4	pmp	palimyanmarpitaka/raw/attha_vi_04.html	0.796
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	141	3	(SP) Cūḷavagga-aṭṭhakathā	76	9936	5	bio	bio/NsyUni/010.txt	0.795
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	142	3	(SP) Parivāra-aṭṭhakathā	84	10502	1	pmp	palimyanmarpitaka/raw/attha_vi_05_sheet090.html	0.899
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	142	3	(SP) Parivāra-aṭṭhakathā	84	10502	2	bio	bio/NsyUni/011.txt	0.8
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	142	3	(SP) Parivāra-aṭṭhakathā	84	10502	3	pmp_old	html-nissaya/vinaya/parivāra/parivāraaṭṭhakathānissaya.md	0.8
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	142	3	(SP) Parivāra-aṭṭhakathā	84	10502	4	pmp_old	html-nissaya/vinaya-atthakatha/ပရိဝါရအဋ္ဌကထာနိဿယ.md	0.8
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	142	3	(SP) Parivāra-aṭṭhakathā	84	10502	5	pmp	palimyanmarpitaka/raw/attha_vi_05.html	0.8
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	143	3	Therāpadānapāḷi(Paṭhamo bhāgo)	207	21476	1	pmp	palimyanmarpitaka/raw/mula_ku_10.html	0.889
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	143	3	Therāpadānapāḷi(Paṭhamo bhāgo)	207	21476	2	bio	bio/NsyUni/092.txt	0.88
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	143	3	Therāpadānapāḷi(Paṭhamo bhāgo)	207	21476	3	pmp	palimyanmarpitaka/raw/mula_ku_10_sheet045.html	0.624
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	143	3	Therāpadānapāḷi(Paṭhamo bhāgo)	207	21476	4	pmp	palimyanmarpitaka/raw/attha_ku_08_01_sheet147.html	0.428
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	143	3	Therāpadānapāḷi(Paṭhamo bhāgo)	207	21476	5	bio	bio/NsyUni/093.txt	0.401
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	144	6534	Therīapadānapāḷi	44	4467	1	pmp	palimyanmarpitaka/raw/mula_ku_11.html	0.904
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	144	6534	Therīapadānapāḷi	44	4467	2	bio	bio/NsyUni/093.txt	0.899
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	144	6534	Therīapadānapāḷi	44	4467	3	pmp	palimyanmarpitaka/raw/mula_ku_11_sheet047.html	0.741
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	144	6534	Therīapadānapāḷi	44	4467	4	pmp	palimyanmarpitaka/raw/attha_ku_09_sheet334.html	0.568
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	144	6534	Therīapadānapāḷi	44	4467	5	pmp	palimyanmarpitaka/raw/mula_ku_10.html	0.526
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	145	3	Buddhavaṃsapāḷi	29	3167	1	pmp	palimyanmarpitaka/raw/mula_ku_12.html	0.899
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	145	3	Buddhavaṃsapāḷi	29	3167	2	bio	bio/NsyUni/094.txt	0.898
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	145	3	Buddhavaṃsapāḷi	29	3167	3	pmp	palimyanmarpitaka/raw/mula_ku_12_sheet048.html	0.771
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	145	3	Buddhavaṃsapāḷi	29	3167	4	pmp	palimyanmarpitaka/raw/attha_ku_12.html	0.615
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	145	3	Buddhavaṃsapāḷi	29	3167	5	pmp	palimyanmarpitaka/raw/attha_ku_12_sheet336.html	0.557
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	149	3	Mahāniddesapāḷi	1	188	1	pmp	palimyanmarpitaka/raw/mula_ku_16.html	0.894
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	149	3	Mahāniddesapāḷi	1	188	2	bio	bio/NsyUni/098.txt	0.888
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	149	3	Mahāniddesapāḷi	1	188	3	pmp	palimyanmarpitaka/raw/mula_ku_16_sheet054.html	0.787
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	149	3	Mahāniddesapāḷi	1	188	4	pmp	palimyanmarpitaka/raw/mula_ku_05_sheet521.html	0.617
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	149	3	Mahāniddesapāḷi	1	188	5	pmp	palimyanmarpitaka/raw/mula_ku_05.html	0.505
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	149	3	Mahāniddesapāḷi	9	1524	1	bio	bio/NsyUni/098.txt	0.883
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	149	3	Mahāniddesapāḷi	9	1524	2	pmp	palimyanmarpitaka/raw/mula_ku_16.html	0.87
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	149	3	Mahāniddesapāḷi	9	1524	3	pmp	palimyanmarpitaka/raw/mula_ku_16_sheet054.html	0.581
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	149	3	Mahāniddesapāḷi	9	1524	4	pmp	palimyanmarpitaka/raw/mula_ku_05.html	0.461
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	149	3	Mahāniddesapāḷi	9	1524	5	bio	bio/NsyUni/087.txt	0.448
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	150	3	Cūḷaniddesapāḷi	25	3630	1	pmp	palimyanmarpitaka/raw/mula_ku_17.html	0.938
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	150	3	Cūḷaniddesapāḷi	25	3630	2	bio	bio/NsyUni/099.txt	0.929
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	150	3	Cūḷaniddesapāḷi	25	3630	3	pmp	palimyanmarpitaka/raw/mula_ku_17_sheet056.html	0.801
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	150	3	Cūḷaniddesapāḷi	25	3630	4	pmp	palimyanmarpitaka/raw/mula_ku_05.html	0.726
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	150	3	Cūḷaniddesapāḷi	25	3630	5	bio	bio/NsyUni/087.txt	0.712
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	151	3	Paṭisambhidāmaggapāḷi	71	9237	1	pmp	palimyanmarpitaka/raw/mula_ku_18_sheet057.html	0.937
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	151	3	Paṭisambhidāmaggapāḷi	71	9237	2	pmp	palimyanmarpitaka/raw/mula_ku_18.html	0.667
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	151	3	Paṭisambhidāmaggapāḷi	71	9237	3	bio	bio/NsyUni/100.txt	0.667
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	151	3	Paṭisambhidāmaggapāḷi	71	9237	4	pmp	palimyanmarpitaka/raw/attha_ku_18_01_sheet164.html	0.537
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	151	3	Paṭisambhidāmaggapāḷi	71	9237	5	bio	bio/NsyUni/129.txt	0.52
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	152	3	Milindapañhapāḷi	208	18934	1	pmp	palimyanmarpitaka/raw/mula_ku_19_sheet522.html	0.683
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	152	3	Milindapañhapāḷi	208	18934	2	pmp	palimyanmarpitaka/raw/mula_ku_19.html	0.478
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	152	3	Milindapañhapāḷi	208	18934	3	bio	bio/NsyUni/101.txt	0.476
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	152	3	Milindapañhapāḷi	208	18934	4	pmp	palimyanmarpitaka/raw/mula_ku_19_sheet058.html	0.417
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	152	3	Milindapañhapāḷi	208	18934	5	pmp	palimyanmarpitaka/raw/mula_ku_19_sheet059.html	0.415
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	153	3	Nettippakaraṇapāḷi	42	3906	1	bio	bio/NsyUni/102.txt	0.929
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	153	3	Nettippakaraṇapāḷi	42	3906	2	pmp	palimyanmarpitaka/raw/mula_ku_20.html	0.916
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	153	3	Nettippakaraṇapāḷi	42	3906	3	pmp	palimyanmarpitaka/raw/mula_ku_20_sheet060.html	0.805
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	153	3	Nettippakaraṇapāḷi	42	3906	4	pmp	palimyanmarpitaka/raw/attha_ku_20.html	0.61
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	153	3	Nettippakaraṇapāḷi	42	3906	5	pmp	palimyanmarpitaka/raw/mula_ku_21_sheet061.html	0.532
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	154	3	Khuddakapāṭhapāḷi	4	547	1	pmp	palimyanmarpitaka/raw/mula_ku_01.html	0.941
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	154	3	Khuddakapāṭhapāḷi	4	547	2	bio	bio/NsyUni/083.txt	0.94
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	154	3	Khuddakapāṭhapāḷi	4	547	3	pmp	palimyanmarpitaka/raw/mula_ku_01_sheet036.html	0.782
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	154	3	Khuddakapāṭhapāḷi	4	547	4	pmp	palimyanmarpitaka/raw/mula_ma_01.html	0.623
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	154	3	Khuddakapāṭhapāḷi	4	547	5	bio	bio/NsyUni/039.txt	0.622
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	155	3	Peṭakopadesapāḷi	17	2740	1	bio	bio/NsyUni/103.txt	0.921
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	155	3	Peṭakopadesapāḷi	17	2740	2	pmp	palimyanmarpitaka/raw/mula_ku_21.html	0.92
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	155	3	Peṭakopadesapāḷi	17	2740	3	pmp	palimyanmarpitaka/raw/mula_ku_21_sheet061.html	0.885
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	155	3	Peṭakopadesapāḷi	17	2740	4	bio	bio/NsyUni/141.txt	0.551
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	155	3	Peṭakopadesapāḷi	17	2740	5	pmp	palimyanmarpitaka/raw/mula_bi_06_03.html	0.547
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	157	3	Udānapāḷi	73	5644	1	pmp	palimyanmarpitaka/raw/mula_ku_03_sheet519.html	0.912
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	157	3	Udānapāḷi	73	5644	2	pmp	palimyanmarpitaka/raw/mula_ku_03_sheet038.html	0.432
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	157	3	Udānapāḷi	73	5644	3	pmp	palimyanmarpitaka/raw/mula_ku_03.html	0.426
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	157	3	Udānapāḷi	73	5644	4	bio	bio/NsyUni/107.txt	0.407
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	157	3	Udānapāḷi	73	5644	5	bio	bio/NsyUni/085.txt	0.402
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	158	3	Itivuttakapāḷi	18	2532	1	pmp	palimyanmarpitaka/raw/mula_ku_04_sheet520.html	0.886
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	158	3	Itivuttakapāḷi	18	2532	2	bio	bio/NsyUni/031.txt	0.357
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	158	3	Itivuttakapāḷi	18	2532	3	pmp	palimyanmarpitaka/raw/attha_di_01.html	0.357
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	158	3	Itivuttakapāḷi	18	2532	4	pmp	palimyanmarpitaka/raw/mula_ku_05_sheet521.html	0.345
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	158	3	Itivuttakapāḷi	18	2532	5	bio	bio/NsyUni/012.txt	0.344
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	159	3	Suttanipātapāḷi	4	318	1	bio	bio/NsyUni/087.txt	0.956
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	159	3	Suttanipātapāḷi	4	318	2	pmp	palimyanmarpitaka/raw/mula_ku_05.html	0.947
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	159	3	Suttanipātapāḷi	4	318	3	pmp	palimyanmarpitaka/raw/mula_ku_05_sheet040.html	0.802
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	159	3	Suttanipātapāḷi	4	318	4	bio	bio/NsyUni/049.txt	0.739
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	159	3	Suttanipātapāḷi	4	318	5	pmp	palimyanmarpitaka/raw/mula_sa_01.html	0.717
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	160	3	Vimānavatthupāḷi	94	8236	1	bio	bio/NsyUni/111.txt	0.859
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	160	3	Vimānavatthupāḷi	94	8236	2	bio	bio/NsyUni/088.txt	0.844
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	160	3	Vimānavatthupāḷi	94	8236	3	pmp	palimyanmarpitaka/raw/mula_ku_06.html	0.823
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	160	3	Vimānavatthupāḷi	94	8236	4	pmp	palimyanmarpitaka/raw/mula_ku_06_sheet041.html	0.656
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	160	3	Vimānavatthupāḷi	94	8236	5	pmp	palimyanmarpitaka/raw/attha_ku_06_sheet144.html	0.496
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	161	3	Petavatthupāḷi	47	6313	1	bio	bio/NsyUni/089.txt	0.845
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	161	3	Petavatthupāḷi	47	6313	2	pmp	palimyanmarpitaka/raw/mula_ku_07.html	0.83
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	161	3	Petavatthupāḷi	47	6313	3	pmp	palimyanmarpitaka/raw/attha_ku_07_sheet145.html	0.676
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	161	3	Petavatthupāḷi	47	6313	4	pmp	palimyanmarpitaka/raw/mula_ku_07_sheet042.html	0.628
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	161	3	Petavatthupāḷi	47	6313	5	bio	bio/NsyUni/111.txt	0.404
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	162	3	Theragāthāpāḷi	267	34505	1	bio	bio/NsyUni/090.txt	0.833
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	162	3	Theragāthāpāḷi	267	34505	2	pmp	palimyanmarpitaka/raw/mula_ku_08.html	0.825
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	162	3	Theragāthāpāḷi	267	34505	3	pmp	palimyanmarpitaka/raw/mula_ku_08_sheet043.html	0.636
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	162	3	Theragāthāpāḷi	267	34505	4	pmp	palimyanmarpitaka/raw/attha_ku_08_02_sheet148.html	0.382
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	162	3	Theragāthāpāḷi	267	34505	5	pmp	palimyanmarpitaka/raw/attha_ku_08_02_sheet149.html	0.374
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	164	3	(MN)Mūlapaṇṇāsapāḷi	22	3043	1	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.919
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	164	3	(MN)Mūlapaṇṇāsapāḷi	22	3043	2	pmp	palimyanmarpitaka/raw/mula_ma_01.html	0.589
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	164	3	(MN)Mūlapaṇṇāsapāḷi	22	3043	3	bio	bio/NsyUni/039.txt	0.58
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	164	3	(MN)Mūlapaṇṇāsapāḷi	22	3043	4	pmp	palimyanmarpitaka/raw/mula_sa_05_sheet030.html	0.548
+6d8338f0-8cfe-4e04-80b9-52802a2495d0	Sujanābhivaṃsa-သုဇနာဘိဝံသ	164	3	(MN)Mūlapaṇṇāsapāḷi	22	3043	5	pmp	palimyanmarpitaka/raw/mula_ma_03_sheet025.html	0.537
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	164	3	(MN)Mūlapaṇṇāsapāḷi	1	174	1	pmp	palimyanmarpitaka/raw/mula_ma_01.html	1.0
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	164	3	(MN)Mūlapaṇṇāsapāḷi	1	174	2	bio	bio/NsyUni/039.txt	1.0
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	164	3	(MN)Mūlapaṇṇāsapāḷi	1	174	3	pmp	palimyanmarpitaka/raw/mula_an_08.html	0.948
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	164	3	(MN)Mūlapaṇṇāsapāḷi	1	174	4	pmp	palimyanmarpitaka/raw/mula_sa_01.html	0.943
+a63d2257-29a9-4467-9f87-4b7d8995f6b0	miuthi-မိုးထိ	164	3	(MN)Mūlapaṇṇāsapāḷi	1	174	5	pmp	palimyanmarpitaka/raw/mula_ma_02.html	0.943
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	165	3	(MN)Majjhimapaṇṇāsapāḷi	2	343	1	pmp	palimyanmarpitaka/raw/mula_ma_02_sheet024.html	0.942
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	165	3	(MN)Majjhimapaṇṇāsapāḷi	2	343	2	pmp	palimyanmarpitaka/raw/mula_sa_05_sheet030.html	0.65
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	165	3	(MN)Majjhimapaṇṇāsapāḷi	2	343	3	pmp	palimyanmarpitaka/raw/mula_sa_04_sheet029.html	0.647
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	165	3	(MN)Majjhimapaṇṇāsapāḷi	2	343	4	pmp	palimyanmarpitaka/raw/mula_ma_03_sheet025.html	0.601
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	165	3	(MN)Majjhimapaṇṇāsapāḷi	2	343	5	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.598
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	166	3	(MN)Uparipaṇṇāsapāḷi	5	761	1	pmp	palimyanmarpitaka/raw/mula_ma_03_sheet025.html	0.837
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	166	3	(MN)Uparipaṇṇāsapāḷi	5	761	2	pmp	palimyanmarpitaka/raw/mula_ma_02_sheet024.html	0.519
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	166	3	(MN)Uparipaṇṇāsapāḷi	5	761	3	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.51
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	166	3	(MN)Uparipaṇṇāsapāḷi	5	761	4	pmp	palimyanmarpitaka/raw/mula_sa_05_sheet030.html	0.498
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	166	3	(MN)Uparipaṇṇāsapāḷi	5	761	5	pmp	palimyanmarpitaka/raw/mula_sa_01_sheet026.html	0.466
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	167	3	(SN)Sagāthāvaggo	7	1125	1	pmp	palimyanmarpitaka/raw/mula_sa_01_sheet026.html	0.888
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	167	3	(SN)Sagāthāvaggo	7	1125	2	bio	bio/NsyUni/049.txt	0.581
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	167	3	(SN)Sagāthāvaggo	7	1125	3	pmp	palimyanmarpitaka/raw/mula_sa_01.html	0.574
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	167	3	(SN)Sagāthāvaggo	7	1125	4	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.487
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	167	3	(SN)Sagāthāvaggo	7	1125	5	pmp	palimyanmarpitaka/raw/mula_ma_02_sheet024.html	0.473
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	168	3	(SN)Nidānavaggo	102	11676	1	pmp	palimyanmarpitaka/raw/mula_sa_02_sheet027.html	0.772
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	168	3	(SN)Nidānavaggo	102	11676	2	pmp	palimyanmarpitaka/raw/mula_sa_02.html	0.437
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	168	3	(SN)Nidānavaggo	102	11676	3	bio	bio/NsyUni/050.txt	0.435
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	168	3	(SN)Nidānavaggo	102	11676	4	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.383
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	168	3	(SN)Nidānavaggo	102	11676	5	pmp	palimyanmarpitaka/raw/mula_ma_02_sheet024.html	0.357
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	169	3	(SN)Khandhavaggo	26	3124	1	pmp	palimyanmarpitaka/raw/mula_sa_03_sheet028.html	0.841
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	169	3	(SN)Khandhavaggo	26	3124	2	pmp	palimyanmarpitaka/raw/mula_sa_05_sheet030.html	0.567
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	169	3	(SN)Khandhavaggo	26	3124	3	pmp	palimyanmarpitaka/raw/mula_ma_03_sheet025.html	0.521
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	169	3	(SN)Khandhavaggo	26	3124	4	pmp	palimyanmarpitaka/raw/mula_sa_04_sheet029.html	0.519
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	169	3	(SN)Khandhavaggo	26	3124	5	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.503
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	170	3	(SN)Saḷāyatanavaggo	77	9281	1	pmp	palimyanmarpitaka/raw/mula_sa_04_sheet029.html	0.866
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	170	3	(SN)Saḷāyatanavaggo	77	9281	2	pmp	palimyanmarpitaka/raw/mula_sa_04.html	0.55
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	170	3	(SN)Saḷāyatanavaggo	77	9281	3	bio	bio/NsyUni/052.txt	0.546
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	170	3	(SN)Saḷāyatanavaggo	77	9281	4	pmp	palimyanmarpitaka/raw/mula_sa_05_sheet030.html	0.474
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	170	3	(SN)Saḷāyatanavaggo	77	9281	5	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.45
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	171	3	(SN)Mahāvaggo	284	26588	1	pmp	palimyanmarpitaka/raw/mula_sa_05_sheet030.html	0.888
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	171	3	(SN)Mahāvaggo	284	26588	2	pmp	palimyanmarpitaka/raw/mula_sa_05.html	0.474
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	171	3	(SN)Mahāvaggo	284	26588	3	bio	bio/NsyUni/053.txt	0.472
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	171	3	(SN)Mahāvaggo	284	26588	4	pmp	palimyanmarpitaka/raw/mula_ma_01_sheet023.html	0.373
+ece657a7-9dcd-426a-9ec0-1e5585c79614	sāsanāre-သာသနာရေး	171	3	(SN)Mahāvaggo	284	26588	5	pmp	palimyanmarpitaka/raw/mula_ma_02_sheet024.html	0.356
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	172	3	Dhammasaṅgaṇī-mūlaṭīkā	51	7436	1	bio	bio/NsyUni/150.txt	0.888
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	172	3	Dhammasaṅgaṇī-mūlaṭīkā	51	7436	2	pmp	palimyanmarpitaka/raw/tika_bi_01.html	0.75
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	172	3	Dhammasaṅgaṇī-mūlaṭīkā	51	7436	3	pmp	palimyanmarpitaka/raw/tika_bi_01_sheet525.html	0.692
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	172	3	Dhammasaṅgaṇī-mūlaṭīkā	51	7436	4	pmp	palimyanmarpitaka/raw/tika_bi_01_sheet205.html	0.675
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	172	3	Dhammasaṅgaṇī-mūlaṭīkā	51	7436	5	bio	bio/NsyUni/147.txt	0.443
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	173	3	Vibhaṅga-mūlaṭīkā	98	12547	1	pmp	palimyanmarpitaka/raw/tika_bi_02_01_sheet209.html	0.62
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	173	3	Vibhaṅga-mūlaṭīkā	98	12547	2	pmp	palimyanmarpitaka/raw/tika_bi_02_01_sheet208.html	0.56
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	173	3	Vibhaṅga-mūlaṭīkā	98	12547	3	bio	bio/NsyUni/159.txt	0.46
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	173	3	Vibhaṅga-mūlaṭīkā	98	12547	4	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(2).md	0.456
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	173	3	Vibhaṅga-mūlaṭīkā	98	12547	5	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.455
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	4	Dhātukathāpakaraṇa-mūlaṭīkā	24	3001	1	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet211.html	0.881
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	4	Dhātukathāpakaraṇa-mūlaṭīkā	24	3001	2	bio	bio/NsyUni/154.txt	0.765
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	4	Dhātukathāpakaraṇa-mūlaṭīkā	24	3001	3	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet536.html	0.555
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	4	Dhātukathāpakaraṇa-mūlaṭīkā	24	3001	4	bio	bio/NsyUni/149.txt	0.533
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	4	Dhātukathāpakaraṇa-mūlaṭīkā	24	3001	5	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet332.html	0.512
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	100	Puggalapaññattipakaraṇa-mūlaṭīkā	10	1541	1	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet211.html	0.888
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	100	Puggalapaññattipakaraṇa-mūlaṭīkā	10	1541	2	bio	bio/NsyUni/154.txt	0.79
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	100	Puggalapaññattipakaraṇa-mūlaṭīkā	10	1541	3	bio	bio/NsyUni/149.txt	0.485
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	100	Puggalapaññattipakaraṇa-mūlaṭīkā	10	1541	4	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet332.html	0.48
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	100	Puggalapaññattipakaraṇa-mūlaṭīkā	10	1541	5	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.467
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	201	Kathāvatthupakaraṇa-mūlaṭīkā	196	24037	1	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet212.html	0.54
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	201	Kathāvatthupakaraṇa-mūlaṭīkā	196	24037	2	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet213.html	0.513
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	201	Kathāvatthupakaraṇa-mūlaṭīkā	196	24037	3	bio	bio/NsyUni/149.txt	0.504
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	201	Kathāvatthupakaraṇa-mūlaṭīkā	196	24037	4	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet332.html	0.493
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	201	Kathāvatthupakaraṇa-mūlaṭīkā	196	24037	5	bio	bio/NsyUni/159.txt	0.425
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	865	Yamakapakaraṇa-mūlaṭīkā	46	4936	1	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet214.html	0.897
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	865	Yamakapakaraṇa-mūlaṭīkā	46	4936	2	bio	bio/NsyUni/154.txt	0.783
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	865	Yamakapakaraṇa-mūlaṭīkā	46	4936	3	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet333.html	0.55
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	865	Yamakapakaraṇa-mūlaṭīkā	46	4936	4	bio	bio/NsyUni/149.txt	0.524
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	865	Yamakapakaraṇa-mūlaṭīkā	46	4936	5	bio	bio/NsyUni/159.txt	0.44
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	1059	Paṭṭhānapakaraṇa-mūlaṭīkā	52	7037	1	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet215.html	0.885
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	1059	Paṭṭhānapakaraṇa-mūlaṭīkā	52	7037	2	bio	bio/NsyUni/154.txt	0.82
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	1059	Paṭṭhānapakaraṇa-mūlaṭīkā	52	7037	3	bio	bio/NsyUni/149.txt	0.534
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	1059	Paṭṭhānapakaraṇa-mūlaṭīkā	52	7037	4	pmp	palimyanmarpitaka/raw/tika_bi_03_sheet333.html	0.532
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	174	1059	Paṭṭhānapakaraṇa-mūlaṭīkā	52	7037	5	bio	bio/NsyUni/159.txt	0.46
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	178	875	Abhidhammatthavibhāvinīṭīkā	80	11616	1	bio	bio/NsyUni/147.txt	0.483
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	178	875	Abhidhammatthavibhāvinīṭīkā	80	11616	2	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.465
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	178	875	Abhidhammatthavibhāvinīṭīkā	80	11616	3	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(2).md	0.464
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	178	875	Abhidhammatthavibhāvinīṭīkā	80	11616	4	bio	bio/NsyUni/159.txt	0.46
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	178	875	Abhidhammatthavibhāvinīṭīkā	80	11616	5	pmp	palimyanmarpitaka/raw/annya_bi_06_sheet538.html	0.439
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	179	872	Abhidhammāvatāra-abhinavaṭīkā	40	3303	1	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(2).md	0.541
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	179	872	Abhidhammāvatāra-abhinavaṭīkā	40	3303	2	pmp	palimyanmarpitaka/raw/annya_bi_04.html	0.541
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	179	872	Abhidhammāvatāra-abhinavaṭīkā	40	3303	3	bio	bio/NsyUni/159.txt	0.541
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	179	872	Abhidhammāvatāra-abhinavaṭīkā	40	3303	4	bio	bio/NsyUni/158.txt	0.512
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	179	872	Abhidhammāvatāra-abhinavaṭīkā	40	3303	5	pmp_old	html-nissaya/visuddhimagga-mahatika/ဝိသုဒ္ဓိမဂ္ဂမဟာဋီကာနိသျ(1).md	0.501
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	186	3	(DN)Mahāvaggaṭīkā	163	24576	1	pmp	palimyanmarpitaka/raw/tika_di_02_sheet198.html	0.571
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	186	3	(DN)Mahāvaggaṭīkā	163	24576	2	pmp	palimyanmarpitaka/raw/tika_di_02_sheet199.html	0.559
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	186	3	(DN)Mahāvaggaṭīkā	163	24576	3	bio	bio/NsyUni/012.txt	0.389
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	186	3	(DN)Mahāvaggaṭīkā	163	24576	4	bio	bio/NsyUni/037.txt	0.381
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	186	3	(DN)Mahāvaggaṭīkā	163	24576	5	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.378
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	188	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	47	6989	1	bio	bio/NsyUni/037.txt	0.908
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	188	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	47	6989	2	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.897
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	188	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	47	6989	3	pmp	palimyanmarpitaka/raw/tika_di_01_02_sheet195.html	0.842
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	188	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	47	6989	4	pmp	palimyanmarpitaka/raw/tika_di_01_02_sheet194.html	0.515
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	188	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	47	6989	5	bio	bio/NsyUni/038.txt	0.497
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	189	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	107	14160	1	bio	bio/NsyUni/038.txt	0.863
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	189	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	107	14160	2	pmp	palimyanmarpitaka/raw/tika_di_01_03.html	0.845
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	189	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	107	14160	3	pmp	palimyanmarpitaka/raw/tika_di_01_03_sheet197.html	0.743
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	189	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	107	14160	4	pmp	palimyanmarpitaka/raw/tika_di_01_03_sheet196.html	0.553
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	189	3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	107	14160	5	bio	bio/NsyUni/037.txt	0.485
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	203	3	Khuddasikkhā	1	169	1	pmp	palimyanmarpitaka/raw/annya_vi_05_01_bhasatika.html	0.663
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	203	3	Khuddasikkhā	1	169	2	pmp	palimyanmarpitaka/raw/attha_vi_01_02_sheet081.html	0.473
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	203	3	Khuddasikkhā	1	169	3	pmp	palimyanmarpitaka/raw/annya_vi_01_02_sheet429.html	0.462
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	203	3	Khuddasikkhā	1	169	4	pmp	palimyanmarpitaka/raw/tika_vi_05_sheet188.html	0.456
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	203	3	Khuddasikkhā	1	169	5	bio	bio/NsyUni/017.txt	0.444
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	204	3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	23	3893	1	bio	bio/NsyUni/012.txt	0.735
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	204	3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	23	3893	2	pmp	palimyanmarpitaka/raw/tika_vi_01.html	0.603
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	204	3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	23	3893	3	pmp	palimyanmarpitaka/raw/tika_vi_01_sheet528.html	0.575
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	204	3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	23	3893	4	pmp	palimyanmarpitaka/raw/tika_di_01_03.html	0.538
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	204	3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	23	3893	5	bio	bio/NsyUni/038.txt	0.538
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	205	3	(SAD) Pārājika-ṭīkā	55	8147	1	pmp	palimyanmarpitaka/raw/tika_vi_02_sheet529.html	0.969
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	205	3	(SAD) Pārājika-ṭīkā	55	8147	2	bio	bio/NsyUni/013.txt	0.69
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	205	3	(SAD) Pārājika-ṭīkā	55	8147	3	pmp	palimyanmarpitaka/raw/tika_vi_05_sheet188.html	0.47
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	205	3	(SAD) Pārājika-ṭīkā	55	8147	4	bio	bio/NsyUni/018.txt	0.465
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	205	3	(SAD) Pārājika-ṭīkā	55	8147	5	pmp	palimyanmarpitaka/raw/tika_vi_05.html	0.463
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	206	3	(SAD) Pācittiya-ṭīkā	2	374	1	bio	bio/NsyUni/014.txt	0.922
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	206	3	(SAD) Pācittiya-ṭīkā	2	374	2	pmp	palimyanmarpitaka/raw/tika_vi_03_sheet532.html	0.671
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	206	3	(SAD) Pācittiya-ṭīkā	2	374	3	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.508
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	206	3	(SAD) Pācittiya-ṭīkā	2	374	4	pmp_old	html-nissaya/vinaya/tika/vimativinodanīṭīkānissaya(du).md	0.492
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	206	3	(SAD) Pācittiya-ṭīkā	2	374	5	pmp	palimyanmarpitaka/raw/tika_vi_06.html	0.487
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	207	1215	Kaṅkhāvitaraṇī-aṭṭhakathā	298	38835	1	bio	bio/NsyUni/015.txt	0.811
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	207	1215	Kaṅkhāvitaraṇī-aṭṭhakathā	298	38835	2	pmp	palimyanmarpitaka/raw/annya_vi_01_02_sheet430.html	0.792
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	207	1215	Kaṅkhāvitaraṇī-aṭṭhakathā	298	38835	3	pmp	palimyanmarpitaka/raw/annya_vi_01_02_sheet094.html	0.773
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	207	1215	Kaṅkhāvitaraṇī-aṭṭhakathā	298	38835	4	pmp	palimyanmarpitaka/raw/annya_vi_01_02_sheet429.html	0.418
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	207	1215	Kaṅkhāvitaraṇī-aṭṭhakathā	298	38835	5	pmp_old	html-nissaya/vinaya/pācittiya/pācittiyaaṭṭhakathānissaya.md	0.407
+e37545ad-f264-44cc-a5d5-ca9efe69cb94	malhiuငacharātoa	208	3	Vinayasaṅgaha-aṭṭhakathā	35	5306	1	bio	bio/NsyUni/016.txt	0.894
+e37545ad-f264-44cc-a5d5-ca9efe69cb94	malhiuငacharātoa	208	3	Vinayasaṅgaha-aṭṭhakathā	35	5306	2	pmp	palimyanmarpitaka/raw/annya_vi_02_sheet095.html	0.593
+e37545ad-f264-44cc-a5d5-ca9efe69cb94	malhiuငacharātoa	208	3	Vinayasaṅgaha-aṭṭhakathā	35	5306	3	bio	bio/NsyUni/017.txt	0.447
+e37545ad-f264-44cc-a5d5-ca9efe69cb94	malhiuငacharātoa	208	3	Vinayasaṅgaha-aṭṭhakathā	35	5306	4	pmp	palimyanmarpitaka/raw/annya_vi_02_sheet096.html	0.435
+e37545ad-f264-44cc-a5d5-ca9efe69cb94	malhiuငacharātoa	208	3	Vinayasaṅgaha-aṭṭhakathā	35	5306	5	pmp	palimyanmarpitaka/raw/attha_vi_01_02_sheet081.html	0.39
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	3	Vajirabuddhi-ṭīkā	5	872	1	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.944
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	3	Vajirabuddhi-ṭīkā	5	872	2	bio	bio/NsyUni/017.txt	0.881
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	3	Vajirabuddhi-ṭīkā	5	872	3	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet190.html	0.767
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	3	Vajirabuddhi-ṭīkā	5	872	4	pmp	palimyanmarpitaka/raw/tika_vi_01.html	0.568
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	3	Vajirabuddhi-ṭīkā	5	872	5	bio	bio/NsyUni/012.txt	0.545
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	166	Pārājikavaṇṇanā	103	14199	1	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.972
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	166	Pārājikavaṇṇanā	103	14199	2	bio	bio/NsyUni/017.txt	0.95
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	166	Pārājikavaṇṇanā	103	14199	3	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet190.html	0.815
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	166	Pārājikavaṇṇanā	103	14199	4	bio	bio/NsyUni/013.txt	0.41
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	166	Pārājikavaṇṇanā	103	14199	5	pmp	palimyanmarpitaka/raw/tika_vi_05_sheet188.html	0.393
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	992	Pācittiyavaṇṇanā	194	23239	1	bio	bio/NsyUni/017.txt	0.942
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	992	Pācittiyavaṇṇanā	194	23239	2	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet191.html	0.821
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	992	Pācittiyavaṇṇanā	194	23239	3	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.691
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	992	Pācittiyavaṇṇanā	194	23239	4	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet190.html	0.372
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	992	Pācittiyavaṇṇanā	194	23239	5	pmp	palimyanmarpitaka/raw/tika_vi_05_sheet188.html	0.341
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	1708	Mahāvaggavaṇṇanā	106	15086	1	bio	bio/NsyUni/017.txt	0.955
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	1708	Mahāvaggavaṇṇanā	106	15086	2	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet191.html	0.873
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	1708	Mahāvaggavaṇṇanā	106	15086	3	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.418
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	1708	Mahāvaggavaṇṇanā	106	15086	4	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet190.html	0.389
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	1708	Mahāvaggavaṇṇanā	106	15086	5	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.385
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2217	Cūḷavaggavaṇṇanā	46	5749	1	bio	bio/NsyUni/017.txt	0.931
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2217	Cūḷavaggavaṇṇanā	46	5749	2	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet191.html	0.869
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2217	Cūḷavaggavaṇṇanā	46	5749	3	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.416
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2217	Cūḷavaggavaṇṇanā	46	5749	4	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.397
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2217	Cūḷavaggavaṇṇanā	46	5749	5	bio	bio/NsyUni/016.txt	0.392
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2428	Parivāravaṇṇanā	77	9405	1	bio	bio/NsyUni/017.txt	0.945
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2428	Parivāravaṇṇanā	77	9405	2	pmp	palimyanmarpitaka/raw/tika_vi_04_sheet191.html	0.907
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2428	Parivāravaṇṇanā	77	9405	3	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.431
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2428	Parivāravaṇṇanā	77	9405	4	pmp	palimyanmarpitaka/raw/attha_vi_05_sheet090.html	0.417
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	209	2428	Parivāravaṇṇanā	77	9405	5	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.411
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	3	Bhikkhuvibhaṅgavaṇṇanā	239	32308	1	pmp	palimyanmarpitaka/raw/tika_vi_05_sheet188.html	0.599
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	3	Bhikkhuvibhaṅgavaṇṇanā	239	32308	2	pmp	palimyanmarpitaka/raw/tika_vi_05.html	0.582
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	3	Bhikkhuvibhaṅgavaṇṇanā	239	32308	3	bio	bio/NsyUni/018.txt	0.572
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	3	Bhikkhuvibhaṅgavaṇṇanā	239	32308	4	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.539
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	3	Bhikkhuvibhaṅgavaṇṇanā	239	32308	5	pmp	palimyanmarpitaka/raw/tika_vi_06.html	0.526
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1658	Bhikkhunīvibhaṅgavaṇṇanā	28	2951	1	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.91
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1658	Bhikkhunīvibhaṅgavaṇṇanā	28	2951	2	bio	bio/NsyUni/019.txt	0.879
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1658	Bhikkhunīvibhaṅgavaṇṇanā	28	2951	3	pmp	palimyanmarpitaka/raw/tika_vi_06.html	0.876
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1658	Bhikkhunīvibhaṅgavaṇṇanā	28	2951	4	pmp_old	html-nissaya/vinaya/tika/vimativinodanīṭīkānissaya(du).md	0.873
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1658	Bhikkhunīvibhaṅgavaṇṇanā	28	2951	5	pmp	palimyanmarpitaka/raw/tika_vi_03_sheet532.html	0.53
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1779	Mahāvaggavaṇṇanā	103	14788	1	bio	bio/NsyUni/019.txt	0.882
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1779	Mahāvaggavaṇṇanā	103	14788	2	pmp	palimyanmarpitaka/raw/tika_vi_06.html	0.881
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1779	Mahāvaggavaṇṇanā	103	14788	3	pmp_old	html-nissaya/vinaya/tika/vimativinodanīṭīkānissaya(du).md	0.879
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1779	Mahāvaggavaṇṇanā	103	14788	4	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.87
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	1779	Mahāvaggavaṇṇanā	103	14788	5	bio	bio/NsyUni/017.txt	0.397
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2431	Cūḷavaggavaṇṇanā	50	6421	1	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.92
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2431	Cūḷavaggavaṇṇanā	50	6421	2	pmp	palimyanmarpitaka/raw/tika_vi_06.html	0.9
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2431	Cūḷavaggavaṇṇanā	50	6421	3	pmp_old	html-nissaya/vinaya/tika/vimativinodanīṭīkānissaya(du).md	0.898
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2431	Cūḷavaggavaṇṇanā	50	6421	4	bio	bio/NsyUni/019.txt	0.896
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2431	Cūḷavaggavaṇṇanā	50	6421	5	pmp	palimyanmarpitaka/raw/tika_vi_03_sheet533.html	0.463
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2792	Parivāravaṇṇanā	63	7432	1	pmp	palimyanmarpitaka/raw/tika_vi_06_sheet189.html	0.906
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2792	Parivāravaṇṇanā	63	7432	2	bio	bio/NsyUni/019.txt	0.865
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2792	Parivāravaṇṇanā	63	7432	3	pmp	palimyanmarpitaka/raw/tika_vi_06.html	0.86
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2792	Parivāravaṇṇanā	63	7432	4	pmp_old	html-nissaya/vinaya/tika/vimativinodanīṭīkānissaya(du).md	0.858
+195b8d62-403d-4baa-85f7-d419bf99e5a9	arhaငaindāsabha	210	2792	Parivāravaṇṇanā	63	7432	5	bio	bio/NsyUni/017.txt	0.483
+9d79be58-8cbb-4d70-959f-310146d0bcaa	ဘဒ္ဒန္တစန္ဒာဝရbhaddantacandāvara	211	3	Vinayālaṅkāra-ṭīkā	156	21125	1	bio	bio/NsyUni/013.txt	0.347
+9d79be58-8cbb-4d70-959f-310146d0bcaa	ဘဒ္ဒန္တစန္ဒာဝရbhaddantacandāvara	211	3	Vinayālaṅkāra-ṭīkā	156	21125	2	bio	bio/NsyUni/017.txt	0.334
+9d79be58-8cbb-4d70-959f-310146d0bcaa	ဘဒ္ဒန္တစန္ဒာဝရbhaddantacandāvara	211	3	Vinayālaṅkāra-ṭīkā	156	21125	3	bio	bio/NsyUni/037.txt	0.332
+9d79be58-8cbb-4d70-959f-310146d0bcaa	ဘဒ္ဒန္တစန္ဒာဝရbhaddantacandāvara	211	3	Vinayālaṅkāra-ṭīkā	156	21125	4	pmp	palimyanmarpitaka/raw/tika_di_01_02.html	0.33
+9d79be58-8cbb-4d70-959f-310146d0bcaa	ဘဒ္ဒန္တစန္ဒာဝရbhaddantacandāvara	211	3	Vinayālaṅkāra-ṭīkā	156	21125	5	bio	bio/NsyUni/016.txt	0.326
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	211	3	Vinayālaṅkāra-ṭīkā	31	3119	1	bio	bio/NsyUni/016.txt	0.385
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	211	3	Vinayālaṅkāra-ṭīkā	31	3119	2	bio	bio/NsyUni/013.txt	0.371
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	211	3	Vinayālaṅkāra-ṭīkā	31	3119	3	pmp	palimyanmarpitaka/raw/annya_vi_02_sheet095.html	0.369
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	211	3	Vinayālaṅkāra-ṭīkā	31	3119	4	bio	bio/NsyUni/017.txt	0.351
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	211	3	Vinayālaṅkāra-ṭīkā	31	3119	5	bio	bio/NsyUni/037.txt	0.338
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	74	9858	1	pmp	palimyanmarpitaka/raw/annya_vi_01_03_sheet437.html	0.928
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	74	9858	2	bio	bio/NsyUni/017.txt	0.458
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	74	9858	3	bio	bio/NsyUni/013.txt	0.445
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	74	9858	4	pmp_old	html-nissaya/vinaya/tika/vajirabuddhiṭīkānissaya.md	0.408
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	74	9858	5	bio	bio/NsyUni/015.txt	0.407
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	671	Kaṅkhāvitaraṇī-abhinavaṭīkā	301	37748	1	pmp	palimyanmarpitaka/raw/annya_vi_01_04_sheet193.html	0.792
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	671	Kaṅkhāvitaraṇī-abhinavaṭīkā	301	37748	2	pmp	palimyanmarpitaka/raw/annya_vi_01_04_sheet192.html	0.358
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	671	Kaṅkhāvitaraṇī-abhinavaṭīkā	301	37748	3	bio	bio/NsyUni/017.txt	0.339
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	671	Kaṅkhāvitaraṇī-abhinavaṭīkā	301	37748	4	bio	bio/NsyUni/015.txt	0.321
+a73e1d78-9666-4cb2-b909-f235aa3362e5	နိဿယ	212	671	Kaṅkhāvitaraṇī-abhinavaṭīkā	301	37748	5	pmp	palimyanmarpitaka/raw/attha_vi_01_02_sheet081.html	0.317
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	213	3	(VN)Pārājikapāḷi	7	1185	1	pmp	palimyanmarpitaka/raw/mula_vi_01_bhasatika.html	0.896
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	213	3	(VN)Pārājikapāḷi	7	1185	2	pmp	palimyanmarpitaka/raw/mula_vi_01_pakhokku.html	0.37
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	213	3	(VN)Pārājikapāḷi	7	1185	3	pmp	palimyanmarpitaka/raw/mula_vi_01_bhurakyi.html	0.327
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	213	3	(VN)Pārājikapāḷi	7	1185	4	pmp_old	html-nissaya/vinaya/parajika/pārājikapāḷinissaya.md	0.309
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	213	3	(VN)Pārājikapāḷi	7	1185	5	pmp	palimyanmarpitaka/raw/mula_vi_01.html	0.309
+1cf76d80-2d04-11ee-a063-7f0fe268d791	bhurākrī	213	3	(VN)Pārājikapāḷi	28	2887	1	pmp_old	html-nissaya/vinaya/parajika/pārājikapāḷinissaya.md	0.998
+1cf76d80-2d04-11ee-a063-7f0fe268d791	bhurākrī	213	3	(VN)Pārājikapāḷi	28	2887	2	pmp	palimyanmarpitaka/raw/mula_vi_01.html	0.998
+1cf76d80-2d04-11ee-a063-7f0fe268d791	bhurākrī	213	3	(VN)Pārājikapāḷi	28	2887	3	bio	bio/NsyUni/001.txt	0.989
+1cf76d80-2d04-11ee-a063-7f0fe268d791	bhurākrī	213	3	(VN)Pārājikapāḷi	28	2887	4	pmp	palimyanmarpitaka/raw/mula_vi_01_bhurakyi.html	0.68
+1cf76d80-2d04-11ee-a063-7f0fe268d791	bhurākrī	213	3	(VN)Pārājikapāḷi	28	2887	5	pmp	palimyanmarpitaka/raw/mula_vi_01_pakhokku.html	0.644
+1bff124a-1d29-419a-a3f3-08c8d06609d4	နိဿယ-2	215	3	(VN)Mahāvaggapāḷi	6	943	1	pmp	palimyanmarpitaka/raw/mula_vi_03_bhasatika.html	0.944
+1bff124a-1d29-419a-a3f3-08c8d06609d4	နိဿယ-2	215	3	(VN)Mahāvaggapāḷi	6	943	2	bio	bio/NsyUni/003.txt	0.528
+1bff124a-1d29-419a-a3f3-08c8d06609d4	နိဿယ-2	215	3	(VN)Mahāvaggapāḷi	6	943	3	pmp	palimyanmarpitaka/raw/mula_vi_03.html	0.521
+1bff124a-1d29-419a-a3f3-08c8d06609d4	နိဿယ-2	215	3	(VN)Mahāvaggapāḷi	6	943	4	pmp	palimyanmarpitaka/raw/attha_ku_02_01.html	0.517
+1bff124a-1d29-419a-a3f3-08c8d06609d4	နိဿယ-2	215	3	(VN)Mahāvaggapāḷi	6	943	5	pmp	palimyanmarpitaka/raw/mula_vi_03_sheet006.html	0.513
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	216	3	(VN)Cūḷavaggapāḷi	6	823	1	pmp	palimyanmarpitaka/raw/mula_vi_04_bhasatika.html	0.869
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	216	3	(VN)Cūḷavaggapāḷi	6	823	2	pmp	palimyanmarpitaka/raw/attha_vi_04_sheet089.html	0.445
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	216	3	(VN)Cūḷavaggapāḷi	6	823	3	pmp	palimyanmarpitaka/raw/mula_vi_03_bhasatika.html	0.44
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	216	3	(VN)Cūḷavaggapāḷi	6	823	4	pmp	palimyanmarpitaka/raw/attha_vi_05_sheet090.html	0.396
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	216	3	(VN)Cūḷavaggapāḷi	6	823	5	pmp_old	html-nissaya/vinaya/cūḷavagga/cūḷavaggaaṭṭhakathānissaya.md	0.392
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	217	3	(VN)Parivārapāḷi	5	636	1	pmp	palimyanmarpitaka/raw/mula_vi_05_bhasatika.html	0.934
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	217	3	(VN)Parivārapāḷi	5	636	2	pmp	palimyanmarpitaka/raw/mula_vi_05_sheet012.html	0.369
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	217	3	(VN)Parivārapāḷi	5	636	3	bio	bio/NsyUni/147.txt	0.362
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	217	3	(VN)Parivārapāḷi	5	636	4	bio	bio/NsyUni/005.txt	0.362
+136fcd1a-3ef1-432c-8cfa-51eec1b68211	Bhāsāṭīkā-ဘာသာဋီကာ	217	3	(VN)Parivārapāḷi	5	636	5	pmp	palimyanmarpitaka/raw/mula_vi_05.html	0.36

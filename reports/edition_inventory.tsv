@@ -1,0 +1,590 @@
+book:para	书名	版本组	WikiPali已收录	样本最高包含度	文件	版本名	版本依据	WikiPali现有channel（完成度）→版本
+14:2	Kaccāyanabyākaraṇaṃ	ဘာသာဋီကာ	否	0.517	annya_sadda_01_sheet355.html	ဘာသာဋီကာမူ (ပ)	palimyanmarpitaka 标签	Janakābhivaṃsa-ဇနကာဘိဝံသ（0.99）→ အခြေပြု
+14:2	Kaccāyanabyākaraṇaṃ	ဘာသာဋီကာ	否	0.517	annya_sadda_01_sheet356.html	ဘာသာဋီကာမူ (ဒု)	palimyanmarpitaka 标签	Janakābhivaṃsa-ဇနကာဘိဝံသ（0.99）→ အခြေပြု
+14:2	Kaccāyanabyākaraṇaṃ	အခြေပြု	是	0.72	annya_sadda_01_sheet540.html	အခြေပြု	palimyanmarpitaka 标签	Janakābhivaṃsa-ဇနကာဘိဝံသ（0.99）→ အခြေပြု
+64:2	Visuddhimaggo(Paṭhamo bhāgo)	ပြည်	是	0.731	annya_bi_01_sheet168.html	ပြည်မူ (ပ)	palimyanmarpitaka 标签	prañña charāto-ပြည် ဆရာတော်（0.96）→ ပြည်မူ (ဒု)
+64:2	Visuddhimaggo(Paṭhamo bhāgo)	ပြည်	是	0.731	annya_bi_01_sheet169.html	ပြည်မူ (ဒု)	palimyanmarpitaka 标签	prañña charāto-ပြည် ဆရာတော်（0.96）→ ပြည်မူ (ဒု)
+64:2	Visuddhimaggo(Paṭhamo bhāgo)	ပြည်	是	0.731	156.txt	ပြည်မူ (ဒု)	20字片段 0.456	prañña charāto-ပြည် ဆရာတော်（0.96）→ ပြည်မူ (ဒု)
+65:2	Visuddhimaggo(Dutiyo bhāgo)	ပြည်	是	0.698	annya_bi_02_sheet170.html	ပြည်မူ (တ)	palimyanmarpitaka 标签	prañña charāto-ပြည် ဆရာတော်（0.97）→ ပြည်မူ (တ)
+65:2	Visuddhimaggo(Dutiyo bhāgo)	ပြည်	是	0.698	annya_bi_02_sheet171.html	ပြည်မူ (စ)	palimyanmarpitaka 标签	prañña charāto-ပြည် ဆရာတော်（0.97）→ ပြည်မူ (တ)
+65:2	Visuddhimaggo(Dutiyo bhāgo)	ပြည်	是	0.698	annya_bi_02_sheet172.html	ပြည်မူ (မ)	palimyanmarpitaka 标签	prañña charāto-ပြည် ဆရာတော်（0.97）→ ပြည်မူ (တ)
+65:2	Visuddhimaggo(Dutiyo bhāgo)	ပြည်	是	0.698	157.txt	ပြည်မူ (တ)	20字片段 0.466	prañña charāto-ပြည် ဆရာတော်（0.97）→ ပြည်မူ (တ)
+66:2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	မဟာစည်	是	0.921	annya_bi_03.html	မဟာစည်	全文比对	Mahasi Sayadaw（0.99）→ မဟာစည်
+66:2	Visuddhimagga-mahāṭīkā(Paṭhamo bhāgo)	မဟာစည်	是	0.921	158.txt	မဟာစည်	20字片段 0.825	Mahasi Sayadaw（0.99）→ မဟာစည်
+67:2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	မဟာစည်	是	0.977	annya_bi_04.html	မဟာစည်	全文比对	Mahasi Sayadaw（1.00）→ မဟာစည်
+67:2	Visuddhimagga-mahāṭīkā(Dutiyo bhāgo)	မဟာစည်	是	0.977	159.txt	မဟာစည်	20字片段 0.849	Mahasi Sayadaw（1.00）→ မဟာစည်
+73:3	Dhammasaṅgaṇīpāḷi	ထနောင်းဝန်း	否	0.415	mula_bi_01.html	ထနောင်းဝန်းမူ	释文对照 0.816	Bhāsāṭīkā-ဘာသာဋီကာ（0.15）→ ဘာသာဋီကာ
+73:3	Dhammasaṅgaṇīpāḷi	ထနောင်းဝန်း	否	0.415	mula_bi_01_sheet062.html	ထနောင်းဝန်းမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.15）→ ဘာသာဋီကာ
+73:3	Dhammasaṅgaṇīpāḷi	ထနောင်းဝန်း	否	0.415	134.txt	ထနောင်းဝန်းမူ	同基础本 mula_bi_01：释文对照 0.816	Bhāsāṭīkā-ဘာသာဋီကာ（0.15）→ ဘာသာဋီကာ
+73:3	Dhammasaṅgaṇīpāḷi	ဘာသာဋီကာ	是	0.906	mula_bi_01_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.15）→ ဘာသာဋီကာ
+74:3	Vibhaṅgapāḷi	ဘာသာဋီကာ	是	0.941	mula_bi_02_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.05）→ ဘာသာဋီကာ
+74:3	Vibhaṅgapāḷi	ရာဇဂုရု	否	0.608	mula_bi_02.html	ရာဇဂုရုမူ	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.05）→ ဘာသာဋီကာ
+74:3	Vibhaṅgapāḷi	ရာဇဂုရု	否	0.608	mula_bi_02_sheet064.html	ရာဇဂုရုမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.05）→ ဘာသာဋီကာ
+74:3	Vibhaṅgapāḷi	ရာဇဂုရု	否	0.608	135.txt	ရာဇဂုရုမူ	同基础本 mula_bi_02：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.05）→ ဘာသာဋီကာ
+75:3	Dhātukathāpāḷi	ဘာသာဋီကာ	是	0.951	mula_bi_03_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.04）→ ဘာသာဋီကာ
+75:3	Dhātukathāpāḷi	ဘုံကျော်	否	0.59	mula_bi_03_sheet066.html	ဘုံကျော်မူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.04）→ ဘာသာဋီကာ
+75:3	Dhātukathāpāḷi	ဘုံကျော်?	否	0.524	mula_bi_03.html	ဘုံကျော်မူ?	释文对照 0.658（相近）	Bhāsāṭīkā-ဘာသာဋီကာ（0.04）→ ဘာသာဋီကာ
+75:3	Dhātukathāpāḷi	ဘုံကျော်?	否	0.524	136.txt	ဘုံကျော်မူ?	释文对照 0.63（相近）	Bhāsāṭīkā-ဘာသာဋီကာ（0.04）→ ဘာသာဋီကာ
+76:3	Puggalapaññattipāḷi	ဘာသာဋီကာ	是	0.95	mula_bi_04_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.38）→ ဘာသာဋီကာ
+76:3	Puggalapaññattipāḷi	ဘုံကျော်	否	0.46	mula_bi_04.html	ဘုံကျော်မူ	全文比对	Bhāsāṭīkā-ဘာသာဋီကာ（0.38）→ ဘာသာဋီကာ
+76:3	Puggalapaññattipāḷi	ဘုံကျော်	否	0.46	mula_bi_04_sheet066.html	ဘုံကျော်မူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.38）→ ဘာသာဋီကာ
+76:3	Puggalapaññattipāḷi	ဘုံကျော်	否	0.46	137.txt	ဘုံကျော်မူ	同基础本 mula_bi_04：全文比对	Bhāsāṭīkā-ဘာသာဋီကာ（0.38）→ ဘာသာဋီကာ
+77:3	Kathāvatthupāḷi	ဘာသာဋီကာ	是	0.892	mula_bi_05_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.32）→ ဘာသာဋီကာ
+77:3	Kathāvatthupāḷi	ရာဇဂုရု	否	0.477	mula_bi_05.html	ရာဇဂုရုမူ	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.32）→ ဘာသာဋီကာ
+77:3	Kathāvatthupāḷi	ရာဇဂုရု	否	0.477	mula_bi_05_sheet068.html	ရာဇဂုရုမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.32）→ ဘာသာဋီကာ
+77:3	Kathāvatthupāḷi	ရာဇဂုရု	否	0.477	138.txt	ရာဇဂုရုမူ	同基础本 mula_bi_05：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.32）→ ဘာသာဋီကာ
+82:3	Dasakanipātapāḷi	ဗားကရာ	否	0.428	mula_an_10.html	ဗားကရာမူ	全文比对	sāsanāre-သာသနာရေး（0.57）→ ဦးပညိဿရမူ (ပဉ္စ)
+82:3	Dasakanipātapāḷi	ဗားကရာ	否	0.428	mula_an_10_sheet518.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.57）→ ဦးပညိဿရမူ (ပဉ္စ)
+82:3	Dasakanipātapāḷi	ဗားကရာ	否	0.428	073.txt	ဗားကရာမူ	同基础本 mula_an_10：全文比对	sāsanāre-သာသနာရေး（0.57）→ ဦးပညိဿရမူ (ပဉ္စ)
+82:3	Dasakanipātapāḷi	ဦးပညိဿရ	是	0.945	mula_an_10_sheet035.html	ဦးပညိဿရမူ (ပဉ္စ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.57）→ ဦးပညိဿရမူ (ပဉ္စ)
+83:3	Ekādasakanipātapāḷi	ဗားကရာ	否	0.424	mula_an_11.html	ဗားကရာမူ	全文比对	sāsanāre-သာသနာရေး（0.49）→ ဦးပညိဿရမူ (ပဉ္စ)
+83:3	Ekādasakanipātapāḷi	ဗားကရာ	否	0.424	mula_an_11_sheet518.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.49）→ ဦးပညိဿရမူ (ပဉ္စ)
+83:3	Ekādasakanipātapāḷi	ဗားကရာ	否	0.424	074.txt	ဗားကရာမူ	同基础本 mula_an_11：全文比对	sāsanāre-သာသနာရေး（0.49）→ ဦးပညိဿရမူ (ပဉ္စ)
+83:3	Ekādasakanipātapāḷi	ဦးပညိဿရ	是	0.94	mula_an_11_sheet035.html	ဦးပညိဿရမူ (ပဉ္စ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.49）→ ဦးပညိဿရမူ (ပဉ္စ)
+84:3	Ekakanipātapāḷi	ဗားကရာ	否	0.298	mula_an_01_sheet516.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.58）→ ဦးပညိဿရမူ (ပ)
+84:3	Ekakanipātapāḷi	ဦးပညိဿရ	是	0.909	mula_an_01_sheet031.html	ဦးပညိဿရမူ (ပ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.58）→ ဦးပညိဿရမူ (ပ)
+84:3	Ekakanipātapāḷi	版本未知（mula_an_01）	否	0.281	mula_an_01.html	版本未知（mula_an_01）	释文对照 0.47（不同）	sāsanāre-သာသနာရေး（0.58）→ ဦးပညိဿရမူ (ပ)
+84:3	Ekakanipātapāḷi	版本未知（mula_an_01）	否	0.281	064.txt	版本未知（mula_an_01）	同基础本 mula_an_01：释文对照 0.47（不同）	sāsanāre-သာသနာရေး（0.58）→ ဦးပညိဿရမူ (ပ)
+85:3	Dukanipātapāḷi	ဗားကရာ	否	0.408	mula_an_02.html	ဗားကရာမူ	全文比对	sāsanāre-သာသနာရေး（0.60）→ ဦးပညိဿရမူ (ပ)
+85:3	Dukanipātapāḷi	ဗားကရာ	否	0.408	mula_an_02_sheet516.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.60）→ ဦးပညိဿရမူ (ပ)
+85:3	Dukanipātapāḷi	ဗားကရာ	否	0.408	065.txt	ဗားကရာမူ	同基础本 mula_an_02：全文比对	sāsanāre-သာသနာရေး（0.60）→ ဦးပညိဿရမူ (ပ)
+85:3	Dukanipātapāḷi	ဦးပညိဿရ	是	0.891	mula_an_02_sheet031.html	ဦးပညိဿရမူ (ပ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.60）→ ဦးပညိဿရမူ (ပ)
+86:3	Tikanipātapāḷi	ဗားကရာ	否	0.439	mula_an_03_sheet516.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (ပ)
+86:3	Tikanipātapāḷi	ဗားကရာ?	否	0.426	mula_an_03.html	ဗားကရာမူ?	释文对照 0.603（相近）	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (ပ)
+86:3	Tikanipātapāḷi	ဗားကရာ?	否	0.426	066.txt	ဗားကရာမူ?	同基础本 mula_an_03：释文对照 0.603（相近）	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (ပ)
+86:3	Tikanipātapāḷi	ဦးပညိဿရ	是	0.9	mula_an_03_sheet031.html	ဦးပညိဿရမူ (ပ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (ပ)
+87:3	Catukkanipātapāḷi	ဗားကရာ	否	0.409	mula_an_04.html	ဗားကရာမူ	释文对照 0.749	sāsanāre-သာသနာရေး（0.53）→ ဦးပညိဿရမူ (ဒု)
+87:3	Catukkanipātapāḷi	ဗားကရာ	否	0.409	mula_an_04_sheet516.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.53）→ ဦးပညိဿရမူ (ဒု)
+87:3	Catukkanipātapāḷi	ဗားကရာ	否	0.409	067.txt	ဗားကရာမူ	同基础本 mula_an_04：释文对照 0.749	sāsanāre-သာသနာရေး（0.53）→ ဦးပညိဿရမူ (ဒု)
+87:3	Catukkanipātapāḷi	ဦးပညိဿရ	是	0.97	mula_an_04_sheet032.html	ဦးပညိဿရမူ (ဒု)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.53）→ ဦးပညိဿရမူ (ဒု)
+88:3	Pañcakanipātapāḷi	ဗားကရာ	否	0.402	mula_an_05_sheet517.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+88:3	Pañcakanipātapāḷi	ဗားကရာ?	否	0.434	mula_an_05.html	ဗားကရာမူ?	释文对照 0.597（相近）	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+88:3	Pañcakanipātapāḷi	ဗားကရာ?	否	0.434	068.txt	ဗားကရာမူ?	同基础本 mula_an_05：释文对照 0.597（相近）	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+88:3	Pañcakanipātapāḷi	ဦးပညိဿရ	是	0.953	mula_an_05_sheet033.html	ဦးပညိဿရမူ (တ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+89:3	Chakkanipātapāḷi	ဗားကရာ	否	0.373	mula_an_06.html	ဗားကရာမူ	释文对照 0.75	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+89:3	Chakkanipātapāḷi	ဗားကရာ	否	0.373	mula_an_06_sheet517.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+89:3	Chakkanipātapāḷi	ဗားကရာ	否	0.373	069.txt	ဗားကရာမူ	同基础本 mula_an_06：释文对照 0.75	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+89:3	Chakkanipātapāḷi	ဦးပညိဿရ	是	0.948	mula_an_06_sheet033.html	ဦးပညိဿရမူ (တ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ ဦးပညိဿရမူ (တ)
+90:3	Sattakanipātapāḷi	ဗားကရာ	否	0.414	mula_an_07.html	ဗားကရာမူ	释文对照 0.781	sāsanāre-သာသနာရေး（0.72）→ ဦးပညိဿရမူ (စ)
+90:3	Sattakanipātapāḷi	ဗားကရာ	否	0.414	mula_an_07_sheet517.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.72）→ ဦးပညိဿရမူ (စ)
+90:3	Sattakanipātapāḷi	ဗားကရာ	否	0.414	070.txt	ဗားကရာမူ	同基础本 mula_an_07：释文对照 0.781	sāsanāre-သာသနာရေး（0.72）→ ဦးပညိဿရမူ (စ)
+90:3	Sattakanipātapāḷi	ဦးပညိဿရ	是	0.964	mula_an_07_sheet034.html	ဦးပညိဿရမူ (စ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.72）→ ဦးပညိဿရမူ (စ)
+91:3	Aṭṭhakanipātapāḷi	ဗားကရာ	否	0.404	mula_an_08.html	ဗားကရာမူ	全文比对	sāsanāre-သာသနာရေး（0.63）→ ဦးပညိဿရမူ (စ)
+91:3	Aṭṭhakanipātapāḷi	ဗားကရာ	否	0.404	mula_an_08_sheet518.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.63）→ ဦးပညိဿရမူ (စ)
+91:3	Aṭṭhakanipātapāḷi	ဗားကရာ	否	0.404	071.txt	ဗားကရာမူ	同基础本 mula_an_08：全文比对	sāsanāre-သာသနာရေး（0.63）→ ဦးပညိဿရမူ (စ)
+91:3	Aṭṭhakanipātapāḷi	ဦးပညိဿရ	是	0.973	mula_an_08_sheet034.html	ဦးပညိဿရမူ (စ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.63）→ ဦးပညိဿရမူ (စ)
+92:3	Navakanipātapāḷi	ဗားကရာ	否	0.38	mula_an_09_sheet518.html	ဗားကရာမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.69）→ ဦးပညိဿရမူ (ပဉ္စ)
+92:3	Navakanipātapāḷi	ဗားကရာ?	否	0.41	mula_an_09.html	ဗားကရာမူ?	释文对照 0.634（相近）	sāsanāre-သာသနာရေး（0.69）→ ဦးပညိဿရမူ (ပဉ္စ)
+92:3	Navakanipātapāḷi	ဗားကရာ?	否	0.41	072.txt	ဗားကရာမူ?	同基础本 mula_an_09：释文对照 0.634（相近）	sāsanāre-သာသနာရေး（0.69）→ ဦးပညိဿရမူ (ပဉ္စ)
+92:3	Navakanipātapāḷi	ဦးပညိဿရ	是	0.913	mula_an_09_sheet035.html	ဦးပညိဿရမူ (ပဉ္စ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.69）→ ဦးပညိဿရမူ (ပဉ္စ)
+93:3	(DN) Sīlakkhandhavaggapāḷi	နေရင်း	否	0.457	mula_di_01.html	နေရင်းမူ	释文对照 0.782	Bhāsāṭīkā-ဘာသာဋီကာ（0.58）→ ဘာသာဋီကာ
+93:3	(DN) Sīlakkhandhavaggapāḷi	နေရင်း	否	0.457	mula_di_01_sheet014.html	နေရင်းမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.58）→ ဘာသာဋီကာ
+93:3	(DN) Sīlakkhandhavaggapāḷi	နေရင်း	否	0.457	028.txt	နေရင်းမူ	同基础本 mula_di_01：释文对照 0.782	Bhāsāṭīkā-ဘာသာဋီကာ（0.58）→ ဘာသာဋီကာ
+93:3	(DN) Sīlakkhandhavaggapāḷi	ပခုက္ကူ	否	0.565	mula_di_01_pakhokku.html	ပခုက္ကူမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.58）→ ဘာသာဋီကာ
+93:3	(DN) Sīlakkhandhavaggapāḷi	ဘာသာဋီကာ	是	0.927	mula_di_01_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.58）→ ဘာသာဋီကာ
+94:3	(DN) Mahāvaggapāḷi	နေရင်း	否	0.361	mula_di_02.html	နေရင်းမူ (ဒု)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.28）→ ဘာသာဋီကာ
+94:3	(DN) Mahāvaggapāḷi	နေရင်း	否	0.361	mula_di_02_sheet017.html	နေရင်းမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.28）→ ဘာသာဋီကာ
+94:3	(DN) Mahāvaggapāḷi	နေရင်း	否	0.361	mula_di_02_sheet018.html	နေရင်းမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.28）→ ဘာသာဋီကာ
+94:3	(DN) Mahāvaggapāḷi	နေရင်း	否	0.361	029.txt	နေရင်းမူ (ဒု)	同基础本 mula_di_02：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.28）→ ဘာသာဋီကာ
+94:3	(DN) Mahāvaggapāḷi	ပခုက္ကူ	否	0.502	mula_di_02_pakhokku.html	ပခုက္ကူမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.28）→ ဘာသာဋီကာ
+94:3	(DN) Mahāvaggapāḷi	ဘာသာဋီကာ	是	0.849	mula_di_02_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.28）→ ဘာသာဋီကာ
+95:3	(DN) Pāthikavaggapāḷi	နေရင်း	否	0.431	mula_di_03_sheet022.html	နေရင်းမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.26）→ 版本未定
+95:3	(DN) Pāthikavaggapāḷi	ပခုက္ကူ	否	0.478	mula_di_03_pakhokku.html	ပခုက္ကူမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.26）→ 版本未定
+95:3	(DN) Pāthikavaggapāḷi	版本未知（mula_di_03）	否	0.395	mula_di_03.html	版本未知（mula_di_03）	释文对照 0.448（不同）	Bhāsāṭīkā-ဘာသာဋီကာ（0.26）→ 版本未定
+95:3	(DN) Pāthikavaggapāḷi	版本未知（mula_di_03）	否	0.395	030.txt	版本未知（mula_di_03）	同基础本 mula_di_03：释文对照 0.448（不同）	Bhāsāṭīkā-ဘာသာဋီကာ（0.26）→ 版本未定
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ပြည်	是	0.821	attha_bi_01_sheet173.html	ပြည်မူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ပြည်	是	0.821	attha_bi_01_sheet175.html	ပြည်မူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ပြည်	是	0.821	attha_bi_01_sheet174.html	ပြည်မူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.818	attha_bi_01_sheet176.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.818	attha_bi_01_sheet177.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.818	attha_bi_01_sheet178.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.818	attha_bi_01_sheet179.html	ဘာဋီမူ (စ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+96:4	Dhammasaṅgaṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.818	147.txt	ဘာဋီမူ (စ)	20字片段 0.433	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (စ); နိဿယ（0.28）→ ပြည်မူ (ပ)
+97:4	Vibhaṅga-aṭṭhakathā	ဘာသာဋီကာ	是	0.705	attha_bi_02_sheet180.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.93）→ ဘာဋီမူ (ပ)
+97:4	Vibhaṅga-aṭṭhakathā	ဘာသာဋီကာ	是	0.705	attha_bi_02_sheet181.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.93）→ ဘာဋီမူ (ပ)
+97:4	Vibhaṅga-aṭṭhakathā	ဘာသာဋီကာ	是	0.705	attha_bi_02_sheet182.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.93）→ ဘာဋီမူ (ပ)
+97:4	Vibhaṅga-aṭṭhakathā	ဘာသာဋီကာ	是	0.705	148.txt	ဘာဋီမူ (ပ)	20字片段 0.416	Bhāsāṭīkā-ဘာသာဋီကာ（0.93）→ ဘာဋီမူ (ပ)
+98:4	Dhātukathā-aṭṭhakathā	ဘာသာဋီကာ	是	0.864	attha_bi_03_sheet184.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.96）→ ဘာဋီ
+98:4	Dhātukathā-aṭṭhakathā	ဘာသာဋီကာ	是	0.864	attha_bi_03_sheet183.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.96）→ ဘာဋီ
+98:4	Dhātukathā-aṭṭhakathā	ဘာသာဋီကာ	是	0.864	attha_bi_03_sheet185.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.96）→ ဘာဋီ
+98:4	Dhātukathā-aṭṭhakathā	ဘာသာဋီကာ	是	0.864	attha_bi_03_sheet186.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.96）→ ဘာဋီ
+98:4	Dhātukathā-aṭṭhakathā	ဘာသာဋီကာ	是	0.864	attha_bi_03_sheet187.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.96）→ ဘာဋီ
+98:4	Dhātukathā-aṭṭhakathā	ဘာသာဋီကာ	是	0.864	149.txt	ဘာဋီ	20字片段 0.536	Bhāsāṭīkā-ဘာသာဋီကာ（0.96）→ ဘာဋီ
+98:173	Puggalapaññatti-aṭṭhakathā	ဘာသာဋီကာ	是	0.974	attha_bi_03_sheet184.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.84）→ ဘာဋီ
+98:173	Puggalapaññatti-aṭṭhakathā	ဘာသာဋီကာ	是	0.974	attha_bi_03_sheet183.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.84）→ ဘာဋီ
+98:173	Puggalapaññatti-aṭṭhakathā	ဘာသာဋီကာ	是	0.974	attha_bi_03_sheet185.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.84）→ ဘာဋီ
+98:173	Puggalapaññatti-aṭṭhakathā	ဘာသာဋီကာ	是	0.974	attha_bi_03_sheet186.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.84）→ ဘာဋီ
+98:173	Puggalapaññatti-aṭṭhakathā	ဘာသာဋီကာ	是	0.974	attha_bi_03_sheet187.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.84）→ ဘာဋီ
+98:173	Puggalapaññatti-aṭṭhakathā	ဘာသာဋီကာ	是	0.974	149.txt	ဘာဋီ	20字片段 0.536	Bhāsāṭīkā-ဘာသာဋီကာ（0.84）→ ဘာဋီ
+98:474	Kathāvatthu-aṭṭhakathā	ဘာသာဋီကာ	是	0.891	attha_bi_03_sheet184.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+98:474	Kathāvatthu-aṭṭhakathā	ဘာသာဋီကာ	是	0.891	attha_bi_03_sheet183.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+98:474	Kathāvatthu-aṭṭhakathā	ဘာသာဋီကာ	是	0.891	attha_bi_03_sheet185.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+98:474	Kathāvatthu-aṭṭhakathā	ဘာသာဋီကာ	是	0.891	attha_bi_03_sheet186.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+98:474	Kathāvatthu-aṭṭhakathā	ဘာသာဋီကာ	是	0.891	attha_bi_03_sheet187.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+98:474	Kathāvatthu-aṭṭhakathā	ဘာသာဋီကာ	是	0.891	149.txt	ဘာဋီ	20字片段 0.536	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+98:1623	Yamakappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.92	attha_bi_03_sheet184.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီ
+98:1623	Yamakappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.92	attha_bi_03_sheet183.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီ
+98:1623	Yamakappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.92	attha_bi_03_sheet185.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီ
+98:1623	Yamakappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.92	attha_bi_03_sheet186.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီ
+98:1623	Yamakappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.92	attha_bi_03_sheet187.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီ
+98:1623	Yamakappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.92	149.txt	ဘာဋီ	20字片段 0.536	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီ
+98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.956	attha_bi_03_sheet184.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.92）→ ဘာဋီ
+98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.956	attha_bi_03_sheet183.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.92）→ ဘာဋီ
+98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.956	attha_bi_03_sheet185.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.92）→ ဘာဋီ
+98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.956	attha_bi_03_sheet186.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.92）→ ဘာဋီ
+98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.956	attha_bi_03_sheet187.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.92）→ ဘာဋီ
+98:1880	Paṭṭhānappakaraṇa-aṭṭhakathā	ဘာသာဋီကာ	是	0.956	149.txt	ဘာဋီ	20字片段 0.536	Bhāsāṭīkā-ဘာသာဋီကာ（0.92）→ ဘာဋီ
+99:3	Ekakanipāta-aṭṭhakathā	မိုးထိ	是	0.743	attha_an_01.html	မိုးထိ (ဒု)	截图确认	miuthi-မိုးထိ（0.84）→ မိုးထိမူ (ဒု)
+99:3	Ekakanipāta-aṭṭhakathā	မိုးထိ	是	0.743	attha_an_01_sheet127.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.84）→ မိုးထိမူ (ဒု)
+99:3	Ekakanipāta-aṭṭhakathā	မိုးထိ	是	0.743	attha_an_01_sheet126.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.84）→ မိုးထိမူ (ဒု)
+99:3	Ekakanipāta-aṭṭhakathā	မိုးထိ	是	0.743	075.txt	မိုးထိ (ဒု)	同基础本 attha_an_01：截图确认	miuthi-မိုးထိ（0.84）→ မိုးထိမူ (ဒု)
+100:3	Dukanipāta-aṭṭhakathā	မိုးထိ	是	0.95	attha_an_02.html	မိုးထိ (ဒု-ဒု)	截图确认	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+100:3	Dukanipāta-aṭṭhakathā	မိုးထိ	是	0.95	attha_an_02_sheet127.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+100:3	Dukanipāta-aṭṭhakathā	မိုးထိ	是	0.95	attha_an_02_sheet129.html	မိုးထိမူ (စ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+100:3	Dukanipāta-aṭṭhakathā	မိုးထိ	是	0.95	attha_an_02_sheet128.html	မိုးထိမူ (ဒု-ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+100:3	Dukanipāta-aṭṭhakathā	မိုးထိ	是	0.95	076.txt	မိုးထိ (ဒု-ဒု)	同基础本 attha_an_02：截图确认	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+100:325	Tikanipāta-aṭṭhakathā	မိုးထိ	是	0.885	attha_an_02.html	မိုးထိ (ဒု-ဒု)	截图确认	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (ဒု)
+100:325	Tikanipāta-aṭṭhakathā	မိုးထိ	是	0.885	attha_an_02_sheet127.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (ဒု)
+100:325	Tikanipāta-aṭṭhakathā	မိုးထိ	是	0.885	attha_an_02_sheet129.html	မိုးထိမူ (စ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (ဒု)
+100:325	Tikanipāta-aṭṭhakathā	မိုးထိ	是	0.885	attha_an_02_sheet128.html	မိုးထိမူ (ဒု-ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (ဒု)
+100:325	Tikanipāta-aṭṭhakathā	မိုးထိ	是	0.885	076.txt	မိုးထိ (ဒု-ဒု)	同基础本 attha_an_02：截图确认	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (ဒု)
+100:997	Catukkanipāta-aṭṭhakathā	မိုးထိ	是	0.852	attha_an_02.html	မိုးထိ (ဒု-ဒု)	截图确认	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (ဒု)
+100:997	Catukkanipāta-aṭṭhakathā	မိုးထိ	是	0.852	attha_an_02_sheet127.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (ဒု)
+100:997	Catukkanipāta-aṭṭhakathā	မိုးထိ	是	0.852	attha_an_02_sheet129.html	မိုးထိမူ (စ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (ဒု)
+100:997	Catukkanipāta-aṭṭhakathā	မိုးထိ	是	0.852	attha_an_02_sheet128.html	မိုးထိမူ (ဒု-ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (ဒု)
+100:997	Catukkanipāta-aṭṭhakathā	မိုးထိ	是	0.852	076.txt	မိုးထိ (ဒု-ဒု)	同基础本 attha_an_02：截图确认	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (ဒု)
+101:3	Pañcakanipāta-aṭṭhakathā	မိုးထိ	是	0.901	attha_an_03.html	မိုးထိမူ (မ)	全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (မ)
+101:3	Pañcakanipāta-aṭṭhakathā	မိုးထိ	是	0.901	attha_an_03_sheet130.html	မိုးထိမူ (မ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (မ)
+101:3	Pañcakanipāta-aṭṭhakathā	မိုးထိ	是	0.901	077.txt	မိုးထိမူ (မ)	同基础本 attha_an_03：全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (မ)
+101:503	Chakkanipāta-aṭṭhakathā	မိုးထိ	是	0.911	attha_an_03.html	မိုးထိမူ (မ)	全文比对	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (မ)
+101:503	Chakkanipāta-aṭṭhakathā	မိုးထိ	是	0.911	attha_an_03_sheet130.html	မိုးထိမူ (မ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (မ)
+101:503	Chakkanipāta-aṭṭhakathā	မိုးထိ	是	0.911	077.txt	မိုးထိမူ (မ)	同基础本 attha_an_03：全文比对	miuthi-မိုးထိ（0.97）→ မိုးထိမူ (မ)
+101:792	Sattakanipāta-aṭṭhakathā	မိုးထိ	是	0.909	attha_an_03.html	မိုးထိမူ (မ)	全文比对	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (မ)
+101:792	Sattakanipāta-aṭṭhakathā	မိုးထိ	是	0.909	attha_an_03_sheet130.html	မိုးထိမူ (မ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (မ)
+101:792	Sattakanipāta-aṭṭhakathā	မိုးထိ	是	0.909	077.txt	မိုးထိမူ (မ)	同基础本 attha_an_03：全文比对	miuthi-မိုးထိ（0.98）→ မိုးထိမူ (မ)
+102:3	Aṭṭhakanipāta-aṭṭhakathā	မိုးထိ	是	0.924	attha_an_04.html	မိုးထိမူ (ဆ)	全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (ဆ)
+102:3	Aṭṭhakanipāta-aṭṭhakathā	မိုးထိ	是	0.924	attha_an_04_sheet131.html	မိုးထိမူ (ဆ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (ဆ)
+102:3	Aṭṭhakanipāta-aṭṭhakathā	မိုးထိ	是	0.924	078.txt	မိုးထိမူ (ဆ)	同基础本 attha_an_04：全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (ဆ)
+102:275	Navakanipāta-aṭṭhakathā	မိုးထိ	是	0.95	attha_an_04.html	မိုးထိမူ (ဆ)	全文比对	miuthi-မိုးထိ（0.95）→ မိုးထိမူ (ဆ)
+102:275	Navakanipāta-aṭṭhakathā	မိုးထိ	是	0.95	attha_an_04_sheet131.html	မိုးထိမူ (ဆ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.95）→ မိုးထိမူ (ဆ)
+102:275	Navakanipāta-aṭṭhakathā	မိုးထိ	是	0.95	078.txt	မိုးထိမူ (ဆ)	同基础本 attha_an_04：全文比对	miuthi-မိုးထိ（0.95）→ မိုးထိမူ (ဆ)
+102:409	Dasakanipāta-aṭṭhakathā	မိုးထိ	是	0.934	attha_an_04.html	မိုးထိမူ (ဆ)	全文比对	miuthi-မိုးထိ（0.91）→ မိုးထိမူ (ဆ)
+102:409	Dasakanipāta-aṭṭhakathā	မိုးထိ	是	0.934	attha_an_04_sheet131.html	မိုးထိမူ (ဆ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.91）→ မိုးထိမူ (ဆ)
+102:409	Dasakanipāta-aṭṭhakathā	မိုးထိ	是	0.934	078.txt	မိုးထိမူ (ဆ)	同基础本 attha_an_04：全文比对	miuthi-မိုးထိ（0.91）→ မိုးထိမူ (ဆ)
+102:706	Ekādasakanipāta-aṭṭhakathā	မိုးထိ	是	0.948	attha_an_04.html	မိုးထိမူ (ဆ)	全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (ဆ)
+102:706	Ekādasakanipāta-aṭṭhakathā	မိုးထိ	是	0.948	attha_an_04_sheet131.html	မိုးထိမူ (ဆ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (ဆ)
+102:706	Ekādasakanipāta-aṭṭhakathā	မိုးထိ	是	0.948	078.txt	မိုးထိမူ (ဆ)	同基础本 attha_an_04：全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိမူ (ဆ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	နေရင်း	否	0.43	attha_di_01_sheet100.html	နေရင်းမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	နေရင်း	否	0.43	attha_di_01_sheet099.html	နေရင်းမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ပခုက္ကူ	否	0.496	attha_di_01_sheet098.html	ပခုက္ကူမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ပခုက္ကူ	否	0.496	attha_di_01_sheet097.html	ပခုက္ကူမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.787	attha_di_01.html	ဘာဋီမူ (ပ)	全文比对；截图0.44（可能缺开头）	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.787	attha_di_01_sheet101.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.787	attha_di_01_sheet102.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.787	attha_di_01_sheet103.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.787	attha_di_01_sheet104.html	ဘာဋီမူ (စ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+103:3	(DN) Sīlakkhandhavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.787	031.txt	ဘာဋီမူ (ပ)	同基础本 attha_di_01：全文比对；截图0.44（可能缺开头）	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီမူ (ပ)
+104:3	(DN) Mahāvaggaṭṭhakathā	ပခုက္ကူ	否	0.429	attha_di_02_sheet105.html	ပခုက္ကူမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+104:3	(DN) Mahāvaggaṭṭhakathā	ပခုက္ကူ	否	0.429	attha_di_02_sheet106.html	ပခုက္ကူမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+104:3	(DN) Mahāvaggaṭṭhakathā	ဘာသာဋီကာ	是	0.774	attha_di_02.html	ဘာဋီ (ပ)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+104:3	(DN) Mahāvaggaṭṭhakathā	ဘာသာဋီကာ	是	0.774	attha_di_02_sheet108.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+104:3	(DN) Mahāvaggaṭṭhakathā	ဘာသာဋီကာ	是	0.774	attha_di_02_sheet107.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+104:3	(DN) Mahāvaggaṭṭhakathā	ဘာသာဋီကာ	是	0.774	attha_di_02_sheet109.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+104:3	(DN) Mahāvaggaṭṭhakathā	ဘာသာဋီကာ	是	0.774	032.txt	ဘာဋီမူ (ဒု)	20字片段 0.438	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီမူ (ဒု)
+105:3	(DN) Pāthikavaggaṭṭhakathā	ပခုက္ကူ	否	0.466	attha_di_03_sheet110.html	ပခုက္ကူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.39）→ ဘာဋီ
+105:3	(DN) Pāthikavaggaṭṭhakathā	ဘာသာဋီကာ	是	0.786	attha_di_03_sheet111.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.39）→ ဘာဋီ
+105:3	(DN) Pāthikavaggaṭṭhakathā	ဘာသာဋီကာ?	否	0.473	attha_di_03.html	ဘာဋီ?	截图存疑	Bhāsāṭīkā-ဘာသာဋီကာ（0.39）→ ဘာဋီ
+105:3	(DN) Pāthikavaggaṭṭhakathā	ဘာသာဋီကာ?	否	0.473	033.txt	ဘာဋီ?	同基础本 attha_di_03：截图存疑	Bhāsāṭīkā-ဘာသာဋီကာ（0.39）→ ဘာဋီ
+106:3	Therīgāthā-aṭṭhakathā	သကျဓီတာ	是	0.907	attha_ku_09_sheet334.html	သကျဓီတာ	palimyanmarpitaka 标签	kusalavatī-ကုသလဝတီ（0.83）→ သကျဓီတာ
+107:3	Apadāna-aṭṭhakathā	နပသ	是	0.611	attha_ku_11_sheet515.html	နပသ(ရန်ကုန်)မူ (ဒု)	palimyanmarpitaka 标签	Pāmokkha-ပါမောက္ခ（0.44）→ နပသ(ရန်ကုန်)မူ (ဒု)
+107:3	Apadāna-aṭṭhakathā	နပသ	是	0.611	attha_ku_11_sheet514.html	နပသ(ရန်ကုန်)မူ (ပ)	palimyanmarpitaka 标签	Pāmokkha-ပါမောက္ခ（0.44）→ နပသ(ရန်ကုန်)မူ (ဒု)
+107:3	Apadāna-aṭṭhakathā	版本未知（attha_ku_10）	否	0	attha_ku_10.html	版本未知（attha_ku_10）	截图与全文均未确认	Pāmokkha-ပါမောက္ခ（0.44）→ နပသ(ရန်ကုန်)မူ (ဒု)
+107:3	Apadāna-aṭṭhakathā	版本未知（attha_ku_10）	否	0	116.txt	版本未知（attha_ku_10）	同基础本 attha_ku_10：截图与全文均未确认	Pāmokkha-ပါမောက္ခ（0.44）→ နပသ(ရန်ကုန်)မူ (ဒု)
+107:3	Apadāna-aṭṭhakathā	版本未知（attha_ku_11）	否	0.346	attha_ku_11.html	版本未知（attha_ku_11）	截图与全文均未确认	Pāmokkha-ပါမောက္ခ（0.44）→ နပသ(ရန်ကုန်)မူ (ဒု)
+107:3	Apadāna-aṭṭhakathā	版本未知（attha_ku_11）	否	0.346	117.txt	版本未知（attha_ku_11）	同基础本 attha_ku_11：截图与全文均未确认	Pāmokkha-ပါမောက္ခ（0.44）→ နပသ(ရန်ကုန်)မူ (ဒု)
+108:3	Buddhavaṃsa-aṭṭhakathā	ဗုဒ္ဓဝသအဋ္ဌကထာနိဿယ	否	0.583	attha_ku_12_sheet335.html	ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ (ပထမတွဲ)	palimyanmarpitaka 标签	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.90）→ မဟာဇေယျမင်းကျောင်း
+108:3	Buddhavaṃsa-aṭṭhakathā	မဟာဇေယျမင်းကျောင်း	是	0.829	attha_ku_12_sheet336.html	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.90）→ မဟာဇေယျမင်းကျောင်း
+108:3	Buddhavaṃsa-aṭṭhakathā	မဟာဇေယျမင်းကျောင်း?	否	0.578	attha_ku_12.html	မဟာဇေယျမင်းကျောင်း?	释文对照 0.653（相近）	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.90）→ မဟာဇေယျမင်းကျောင်း
+108:3	Buddhavaṃsa-aṭṭhakathā	版本未知（bio 118）	否	0.483	118.txt	版本未知（bio 118）	未匹配	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.90）→ မဟာဇေယျမင်းကျောင်း
+110:4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	ဇယဝတီ	否	0.525	attha_ku_zat_01_sheet337.html	ဇယဝတီမူ (ပ)	palimyanmarpitaka 标签	Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.99）→ 版本未定
+110:4	Jātaka-aṭṭhakathā(Paṭhamo bhāgo)	版本未知（bio 120）	否	0.287	120.txt	版本未知（bio 120）	未匹配	Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.99）→ 版本未定
+111:3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	မဟာဇေယျမင်းကျောင်း	是	0.903	attha_ku_zat_02_sheet510.html	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	ပါမောက္ခ(待修改)（0.60）→ 版本未定; Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.39）→ မဟာဇေယျမင်းကျောင်း
+111:3	Jātaka-aṭṭhakathā(Dutiyo bhāgo)	版本未知（bio 121）	否	0.411	121.txt	版本未知（bio 121）	未匹配	ပါမောက္ခ(待修改)（0.60）→ 版本未定; Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.39）→ မဟာဇေယျမင်းကျောင်း
+113:4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	မဟာဇေယျမင်းကျောင်း	是	0.791	attha_ku_zat_04_sheet512.html	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.69）→ မဟာဇေယျမင်းကျောင်း
+113:4	Jātaka-aṭṭhakathā(Catuttho bhāgo)	မဟာဇေယျမင်းကျောင်း	是	0.791	attha_ku_zat_04_sheet511.html	မဟာဇေယျမင်းကျောင်း	palimyanmarpitaka 标签	Kovidābhivaṃsa-ကောဝိဒါဘိဝံသ（0.69）→ မဟာဇေယျမင်းကျောင်း
+113:5312	Jātaka-aṭṭhakathā(Pañcamo bhāgo 16)	နပသ	否	0.33	attha_ku_zat_05_sheet513.html	နပသ	palimyanmarpitaka 标签	Kesara-ကေသရ（0.95）→ 版本未定
+114:1	Jātaka-aṭṭhakathā(Pañcamo bhāgo 17-21)	နပသ	是	0.61	attha_ku_zat_05_sheet513.html	နပသ	palimyanmarpitaka 标签	paññananda-ပညနန္ဒ（0.60）→ နပသ; Kesara-ကေသရ（0.34）→ 版本未定
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet151.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet157.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet156.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet155.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet154.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet153.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	attha_ku_zat_06_sheet152.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+115:3	Jātaka-aṭṭhakathā(Chaṭṭho bhāgo)	ဒန့်တိုင်	是	0.875	125.txt	ဒန့်တိုင်	20字片段 0.468	နိဿယ（0.21）→ 版本未定; danatiuna-ဒန့်တိုင်（0.12）→ ဒန့်တိုင်
+116:3	Khuddakapāṭha-aṭṭhakathā	မိုးထိ	是	0.957	attha_ku_01.html	မိုးထိ	全文比对	miuthi-မိုးထိ（0.98）→ မိုးထိ
+116:3	Khuddakapāṭha-aṭṭhakathā	မိုးထိ	是	0.957	attha_ku_01_sheet132.html	မိုးထိ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.98）→ မိုးထိ
+116:3	Khuddakapāṭha-aṭṭhakathā	မိုးထိ	是	0.957	104.txt	မိုးထိ	同基础本 attha_ku_01：全文比对	miuthi-မိုးထိ（0.98）→ မိုးထိ
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	attha_ku_zat_07_sheet162.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.71）→ ဒန့်တိုင်
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	attha_ku_zat_07_sheet161.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.71）→ ဒန့်တိုင်
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	attha_ku_zat_07_sheet163.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.71）→ ဒန့်တိုင်
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	attha_ku_zat_07_sheet160.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.71）→ ဒန့်တိုင်
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	attha_ku_zat_07_sheet159.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.71）→ ဒန့်တိုင်
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	attha_ku_zat_07_sheet158.html	ဒန့်တိုင်	palimyanmarpitaka 标签	နိဿယ（0.71）→ ဒန့်တိုင်
+117:3	Jātaka-aṭṭhakathā(Sattamo bhāgo)	ဒန့်တိုင်	是	0.823	126.txt	ဒန့်တိုင်	20字片段 0.389	နိဿယ（0.71）→ ဒန့်တိုင်
+120:3	Paṭisambhidāmagga-aṭṭhakathā	သာသနာရေး	是	0.778	attha_ku_18_01.html	သာသနာရေး (ပ)	截图确认	sāsanāre-သာသနာရေး（0.99）→ သာသနာရေးမူ (ဒု)
+120:3	Paṭisambhidāmagga-aṭṭhakathā	သာသနာရေး	是	0.778	attha_ku_18_01_sheet164.html	သာသနာရေးမူ (ပ)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.99）→ သာသနာရေးမူ (ဒု)
+120:3	Paṭisambhidāmagga-aṭṭhakathā	သာသနာရေး	是	0.778	attha_ku_18_02.html	သာသနာရေး (ဒု)	截图确认	sāsanāre-သာသနာရေး（0.99）→ သာသနာရေးမူ (ဒု)
+120:3	Paṭisambhidāmagga-aṭṭhakathā	သာသနာရေး	是	0.778	attha_ku_18_02_sheet165.html	သာသနာရေးမူ (ဒု)	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.99）→ သာသနာရေးမူ (ဒု)
+120:3	Paṭisambhidāmagga-aṭṭhakathā	သာသနာရေး	是	0.778	129.txt	သာသနာရေး (ပ)	同基础本 attha_ku_18_01：截图确认	sāsanāre-သာသနာရေး（0.99）→ သာသနာရေးမူ (ဒု)
+120:3	Paṭisambhidāmagga-aṭṭhakathā	သာသနာရေး	是	0.778	130.txt	သာသနာရေး (ဒု)	同基础本 attha_ku_18_02：截图确认	sāsanāre-သာသနာရေး（0.99）→ သာသနာရေးမူ (ဒု)
+121:3	Nettippakaraṇa-aṭṭhakathā	ချောင်းကောက်	是	0.936	attha_ku_20.html	ချောင်းကောက် (ဒု)	截图确认	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္（0.66）→ ချောင်းကောက်မူ (ဒု)
+121:3	Nettippakaraṇa-aṭṭhakathā	ချောင်းကောက်	是	0.936	attha_ku_20_sheet167.html	ချောင်းကောက်မူ (ဒု)	palimyanmarpitaka 标签	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္（0.66）→ ချောင်းကောက်မူ (ဒု)
+121:3	Nettippakaraṇa-aṭṭhakathā	ချောင်းကောက်	是	0.936	attha_ku_20_sheet166.html	ချောင်းကောက်မူ (ပ)	palimyanmarpitaka 标签	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္（0.66）→ ချောင်းကောက်မူ (ဒု)
+121:3	Nettippakaraṇa-aṭṭhakathā	ချောင်းကောက်	是	0.936	131.txt	ချောင်းကောက် (ဒု)	同基础本 attha_ku_20：截图确认	arhaငasaddhammanandī-အရှင်သဒ္ဓမ္（0.66）→ ချောင်းကောက်မူ (ဒု)
+122:3	Dhammapada-aṭṭhakathā	ပြာသာဒ်	是	0.723	attha_ku_02_01_sheet133.html	ပြာသာဒ်မူ (ပ)	palimyanmarpitaka 标签	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ပြာသာဒ်	是	0.723	attha_ku_02_01_sheet134.html	ပြာသာဒ်မူ (ဒု)	palimyanmarpitaka 标签	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ပြာသာဒ်	是	0.723	attha_ku_02_02_sheet136.html	ပြာသာဒ်မူ (စ)	palimyanmarpitaka 标签	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ပြာသာဒ်	是	0.723	attha_ku_02_02_sheet135.html	ပြာသာဒ်မူ (တ)	palimyanmarpitaka 标签	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ပြာသာဒ်	是	0.723	105.txt	ပြာသာဒ်မူ (ဒု)	20字片段 0.634	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ပြာသာဒ်	是	0.723	106.txt	ပြာသာဒ်မူ (စ)	20字片段 0.516	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ဘာသာဋီကာ	是	0.842	attha_ku_02_01.html	ဘာဋီ	全文比对；截图0.32（可能缺开头）	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+122:3	Dhammapada-aṭṭhakathā	ဘာသာဋီကာ	是	0.842	attha_ku_02_02.html	ဘာဋီ	全文比对；截图0.35（可能缺开头）	သာရဒဿီ-sāradassī（0.61）→ ပြာသာဒ်မူ (စ); Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.58）→ ဘာဋီ
+123:3	Udāna-aṭṭhakathā	မိုးထိ	是	0.914	attha_ku_03.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+123:3	Udāna-aṭṭhakathā	မိုးထိ	是	0.914	attha_ku_03_sheet137.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+123:3	Udāna-aṭṭhakathā	မိုးထိ	是	0.914	attha_ku_03_sheet138.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+123:3	Udāna-aṭṭhakathā	မိုးထိ	是	0.914	107.txt	မိုးထိမူ (ဒု)	20字片段 0.452	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+124:3	Itivuttaka-aṭṭhakathā	မိုးထိ	是	0.763	attha_ku_04_sheet139.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.47）→ မိုးထိမူ (ပ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	attha_ku_05_01.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	attha_ku_05_01_sheet140.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	attha_ku_05_01_sheet141.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	attha_ku_05_02.html	မိုးထိမူ (ဒု)	全文比对	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	attha_ku_05_02_sheet141.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	attha_ku_05_02_sheet142.html	မိုးထိမူ (တ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	109.txt	မိုးထိမူ (ပ)	20字片段 0.395	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+125:3	Suttanipāta-aṭṭhakathā	မိုးထိ	是	0.727	110.txt	မိုးထိမူ (ဒု)	20字片段 0.397	miuthi-မိုးထိ（0.66）→ မိုးထိမူ (ဒု); နိဿယ（0.27）→ မိုးထိမူ (တ)
+126:3	Vimānavatthu-aṭṭhakathā	မိုးထိ	是	0.921	attha_ku_06.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.92）→ မိုးထိမူ (ပ)
+126:3	Vimānavatthu-aṭṭhakathā	မိုးထိ	是	0.921	attha_ku_06_sheet144.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.92）→ မိုးထိမူ (ပ)
+126:3	Vimānavatthu-aṭṭhakathā	မိုးထိ	是	0.921	attha_ku_06_sheet143.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.92）→ မိုးထိမူ (ပ)
+126:3	Vimānavatthu-aṭṭhakathā	မိုးထိ	是	0.921	111.txt	မိုးထိမူ (ပ)	20字片段 0.404	miuthi-မိုးထိ（0.92）→ မိုးထိမူ (ပ)
+127:3	Petavatthu-aṭṭhakathā	မိုးထိ	是	0.749	attha_ku_07_sheet145.html	မိုးထိ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.90）→ မိုးထိ
+128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	မိုးထိ	是	0.504	attha_ku_08_01_sheet146.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.89）→ မိုးထိ（据 channel 名）
+128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	မိုးထိ	是	0.504	attha_ku_08_01_sheet147.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.89）→ မိုးထိ（据 channel 名）
+128:3	Theragāthā-aṭṭhakathā(Paṭhamo bhāgo)	版本未知（bio 113）	否	0.217	113.txt	版本未知（bio 113）	未匹配	miuthi-မိုးထိ（0.89）→ မိုးထိ（据 channel 名）
+129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	မိုးထိ	是	0.58	attha_ku_08_02_sheet148.html	မိုးထိမူ (တ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.95）→ မိုးထိမူ (တ)
+129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	မိုးထိ	是	0.58	attha_ku_08_02_sheet149.html	မိုးထိမူ (စ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.95）→ မိုးထိမူ (တ)
+129:3	Theragāthā-aṭṭhakathā(Dutiyo bhāgo)	版本未知（bio 114）	否	0.204	114.txt	版本未知（bio 114）	未匹配	miuthi-မိုးထိ（0.95）→ မိုးထိမူ (တ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	attha_ma_01_01.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	attha_ma_01_01_sheet112.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	attha_ma_01_01_sheet113.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	attha_ma_01_02.html	မိုးထိမူ (တ)	全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	attha_ma_01_02_sheet114.html	မိုးထိမူ (တ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	attha_ma_01_02_sheet113.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	042.txt	မိုးထိမူ (ပ)	同基础本 attha_ma_01_01：全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+130:3	(MN) Mūlapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.588	043.txt	မိုးထိမူ (တ)	同基础本 attha_ma_01_02：全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.92	attha_ma_02.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.92	attha_ma_02_sheet116.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.92	attha_ma_02_sheet115.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+131:3	(MN) Majjhimapaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.92	044.txt	မိုးထိမူ (ဒု)	20字片段 0.442	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.889	attha_ma_03.html	မိုးထိမူ (ဒု)	全文比对	နိဿယ（0.98）→ မိုးထိမူ (ဒု)
+132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.889	attha_ma_03_sheet117.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.98）→ မိုးထိမူ (ဒု)
+132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.889	attha_ma_03_sheet118.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.98）→ မိုးထိမူ (ဒု)
+132:3	(MN) Uparipaṇṇāsa-aṭṭhakathā	မိုးထိ	是	0.889	045.txt	မိုးထိမူ (ဒု)	同基础本 attha_ma_03：全文比对	နိဿယ（0.98）→ မိုးထိမူ (ဒု)
+133:3	(SN) Sagāthāvagga-aṭṭhakathā	မိုးထိ	是	0.861	attha_sa_01.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+133:3	(SN) Sagāthāvagga-aṭṭhakathā	မိုးထိ	是	0.861	attha_sa_01_sheet119.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+133:3	(SN) Sagāthāvagga-aṭṭhakathā	မိုးထိ	是	0.861	attha_sa_01_sheet120.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+133:3	(SN) Sagāthāvagga-aṭṭhakathā	မိုးထိ	是	0.861	054.txt	မိုးထိမူ (ဒု)	20字片段 0.419	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ဒု)
+134:3	(SN) Nidānavagga-aṭṭhakathā	မိုးထိ	是	0.919	attha_sa_02.html	မိုးထိမူ (ပ)	全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+134:3	(SN) Nidānavagga-aṭṭhakathā	မိုးထိ	是	0.919	attha_sa_02_sheet121.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+134:3	(SN) Nidānavagga-aṭṭhakathā	မိုးထိ	是	0.919	attha_sa_02_sheet122.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+134:3	(SN) Nidānavagga-aṭṭhakathā	မိုးထိ	是	0.919	055.txt	မိုးထိမူ (ပ)	同基础本 attha_sa_02：全文比对	miuthi-မိုးထိ（0.99）→ မိုးထိမူ (ပ)
+135:3	(SN) Khandhavagga-aṭṭhakathā	မိုးထိ	是	0.89	attha_sa_03.html	မိုးထိ	全文比对	miuthi-မိုးထိ（0.97）→ မိုးထိ
+135:3	(SN) Khandhavagga-aṭṭhakathā	မိုးထိ	是	0.89	attha_sa_03_sheet123.html	မိုးထိ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.97）→ မိုးထိ
+135:3	(SN) Khandhavagga-aṭṭhakathā	မိုးထိ	是	0.89	056.txt	မိုးထိ	同基础本 attha_sa_03：全文比对	miuthi-မိုးထိ（0.97）→ မိုးထိ
+136:3	(SN) Saḷāyatanavagga-aṭṭhakathā	မိုးထိ	是	0.88	attha_sa_04.html	မိုးထိ	全文比对	miuthi-မိုးထိ（0.98）→ မိုးထိ
+136:3	(SN) Saḷāyatanavagga-aṭṭhakathā	မိုးထိ	是	0.88	attha_sa_04_sheet124.html	မိုးထိ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.98）→ မိုးထိ
+136:3	(SN) Saḷāyatanavagga-aṭṭhakathā	မိုးထိ	是	0.88	057.txt	မိုးထိ	同基础本 attha_sa_04：全文比对	miuthi-မိုးထိ（0.98）→ မိုးထိ
+137:3	(SN) Mahāvagga-aṭṭhakathā	မိုးထိ	是	0.836	attha_sa_05.html	မိုးထိ	全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိ
+137:3	(SN) Mahāvagga-aṭṭhakathā	မိုးထိ	是	0.836	attha_sa_05_sheet125.html	မိုးထိ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.96）→ မိုးထိ
+137:3	(SN) Mahāvagga-aṭṭhakathā	မိုးထိ	是	0.836	058.txt	မိုးထိ	同基础本 attha_sa_05：全文比对	miuthi-မိုးထိ（0.96）→ မိုးထိ
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_01.html	ဘာဋီ (တ)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_01_sheet079.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_01_sheet082.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_01_sheet078.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_02.html	ဘာဋီ (စ)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_02_sheet082.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	attha_vi_01_02_sheet083.html	ဘာဋီမူ (စ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	006.txt	ဘာဋီ (တ)	同基础本 attha_vi_01_01：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	ဘာသာဋီကာ	是	0.599	007.txt	ဘာဋီမူ (စ)	20字片段 0.488	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	မအူ	否	0.381	attha_vi_01_01_sheet077.html	မအူမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	မအူ	否	0.381	attha_vi_01_01_sheet080.html	မအူမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	မအူ	否	0.381	attha_vi_01_01_sheet076.html	မအူမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+138:3	Pārājikakaṇḍa-aṭṭhakathā	မအူ	否	0.381	attha_vi_01_02_sheet081.html	မအူမူ (စ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.95）→ ဘာဋီမူ (တ)
+139:3	(SP) Pācittiya-aṭṭhakathā	ဘာသာဋီကာ	是	0.773	attha_vi_02.html	ဘာဋီမူ (ဒု)	释文对照 0.944	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+139:3	(SP) Pācittiya-aṭṭhakathā	ဘာသာဋီကာ	是	0.773	attha_vi_02_sheet084.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+139:3	(SP) Pācittiya-aṭṭhakathā	ဘာသာဋီကာ	是	0.773	attha_vi_02_sheet085.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+139:3	(SP) Pācittiya-aṭṭhakathā	ဘာသာဋီကာ	是	0.773	008.txt	ဘာဋီမူ (ပ)	20字片段 0.452	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+139:925	Bhikkhunīvibhaṅgavaṇṇanā	ဘာသာဋီကာ	是	0.928	attha_vi_02.html	ဘာဋီမူ (ဒု)	释文对照 0.944	Bhāsāṭīkā-ဘာသာဋီကာ（0.80）→ ဘာဋီမူ (ဒု)
+139:925	Bhikkhunīvibhaṅgavaṇṇanā	ဘာသာဋီကာ	是	0.928	attha_vi_02_sheet084.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.80）→ ဘာဋီမူ (ဒု)
+139:925	Bhikkhunīvibhaṅgavaṇṇanā	ဘာသာဋီကာ	是	0.928	attha_vi_02_sheet085.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.80）→ ဘာဋီမူ (ဒု)
+139:925	Bhikkhunīvibhaṅgavaṇṇanā	ဘာသာဋီကာ	是	0.928	008.txt	ဘာဋီမူ (ပ)	20字片段 0.452	Bhāsāṭīkā-ဘာသာဋီကာ（0.80）→ ဘာဋီမူ (ဒု)
+140:3	(SP) Mahāvagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.827	attha_vi_03.html	ဘာဋီမူ (ပ)	释文对照 0.948	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+140:3	(SP) Mahāvagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.827	attha_vi_03_sheet087.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+140:3	(SP) Mahāvagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.827	attha_vi_03_sheet088.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+140:3	(SP) Mahāvagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.827	009.txt	ဘာဋီမူ (ပ)	同基础本 attha_vi_03：释文对照 0.948	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+140:3	(SP) Mahāvagga-aṭṭhakathā	မအူ	否	0.516	attha_vi_03_sheet086.html	မအူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီမူ (ပ)
+141:3	(SP) Cūḷavagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.87	attha_vi_04.html	ဘာဋီ	释文对照 0.933	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+141:3	(SP) Cūḷavagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.87	attha_vi_04_sheet089.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+141:3	(SP) Cūḷavagga-aṭṭhakathā	ဘာသာဋီကာ	是	0.87	010.txt	ဘာဋီ	20字片段 0.698	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+142:3	(SP) Parivāra-aṭṭhakathā	ဘာသာဋီကာ	是	0.899	attha_vi_05.html	ဘာဋီ	释文对照 0.955	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+142:3	(SP) Parivāra-aṭṭhakathā	ဘာသာဋီကာ	是	0.899	attha_vi_05_sheet090.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+142:3	(SP) Parivāra-aṭṭhakathā	ဘာသာဋီကာ	是	0.899	011.txt	ဘာဋီ	20字片段 0.648	Bhāsāṭīkā-ဘာသာဋီကာ（0.97）→ ဘာဋီ
+143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	မိုးထိ	是	0.889	mula_ku_10.html	မိုးထိမူ (ဒု)	全文比对	နိဿယ（0.66）→ မိုးထိမူ (ဒု)
+143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	မိုးထိ	是	0.889	mula_ku_10_sheet046.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.66）→ မိုးထိမူ (ဒု)
+143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	မိုးထိ	是	0.889	mula_ku_10_sheet045.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.66）→ မိုးထိမူ (ဒု)
+143:3	Therāpadānapāḷi(Paṭhamo bhāgo)	မိုးထိ	是	0.889	092.txt	မိုးထိမူ (ဒု)	同基础本 mula_ku_10：全文比对	နိဿယ（0.66）→ မိုးထိမူ (ဒု)
+144:3	Therāpadānapāḷi(Dutiyo bhāgo)	မိုးထိ	是	0.94	mula_ku_11.html	မိုးထိမူ	全文比对	နိဿယ（0.51）→ မိုးထိမူ
+144:3	Therāpadānapāḷi(Dutiyo bhāgo)	မိုးထိ	是	0.94	mula_ku_11_sheet046.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.51）→ မိုးထိမူ
+144:3	Therāpadānapāḷi(Dutiyo bhāgo)	မိုးထိ	是	0.94	mula_ku_11_sheet047.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.51）→ မိုးထိမူ
+144:3	Therāpadānapāḷi(Dutiyo bhāgo)	မိုးထိ	是	0.94	093.txt	မိုးထိမူ	同基础本 mula_ku_11：全文比对	နိဿယ（0.51）→ မိုးထိမူ
+144:6534	Therīapadānapāḷi	မိုးထိ	是	0.904	mula_ku_11.html	မိုးထိမူ	全文比对	နိဿယ（0.97）→ မိုးထိမူ
+144:6534	Therīapadānapāḷi	မိုးထိ	是	0.904	mula_ku_11_sheet046.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.97）→ မိုးထိမူ
+144:6534	Therīapadānapāḷi	မိုးထိ	是	0.904	mula_ku_11_sheet047.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.97）→ မိုးထိမူ
+144:6534	Therīapadānapāḷi	မိုးထိ	是	0.904	093.txt	မိုးထိမူ	同基础本 mula_ku_11：全文比对	နိဿယ（0.97）→ မိုးထိမူ
+145:3	Buddhavaṃsapāḷi	မိုးထိ	是	0.899	mula_ku_12.html	မိုးထိမူ	全文比对	နိဿယ（0.99）→ မိုးထိမူ
+145:3	Buddhavaṃsapāḷi	မိုးထိ	是	0.899	mula_ku_12_sheet048.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.99）→ မိုးထိမူ
+145:3	Buddhavaṃsapāḷi	မိုးထိ	是	0.899	094.txt	မိုးထိမူ	同基础本 mula_ku_12：全文比对	နိဿယ（0.99）→ မိုးထိမူ
+146:3	Cariyāpiṭakapāḷi	မိုးထိ	是	0.889	mula_ku_13.html	မိုးထိမူ	释文对照 0.823	နိဿယ（0.52）→ မိုးထိမူ
+146:3	Cariyāpiṭakapāḷi	မိုးထိ	是	0.889	mula_ku_13_sheet049.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.52）→ မိုးထိမူ
+146:3	Cariyāpiṭakapāḷi	မိုးထိ	是	0.889	095.txt	မိုးထိမူ	同基础本 mula_ku_13：释文对照 0.823	နိဿယ（0.52）→ မိုးထိမူ
+148:3	Jātakapāḷi(Paṭhamo bhāgo)	ညောင်ကန်	是	0.848	mula_ku_14_sheet050.html	ညောင်ကန်မူ (ပ)	palimyanmarpitaka 标签	နိဿယ-1（0.13）→ ညောင်ကန်မူ (ပ)
+148:3	Jātakapāḷi(Paṭhamo bhāgo)	ညောင်ကန်	是	0.848	mula_ku_14_sheet051.html	ညောင်ကန်မူ (ဒု)	palimyanmarpitaka 标签	နိဿယ-1（0.13）→ ညောင်ကန်မူ (ပ)
+148:3	Jātakapāḷi(Paṭhamo bhāgo)	မိုးထိ	否	0.263	mula_ku_14.html	မိုးထိမူ	截图确认	နိဿယ-1（0.13）→ ညောင်ကန်မူ (ပ)
+148:3	Jātakapāḷi(Paṭhamo bhāgo)	မိုးထိ	否	0.263	mula_ku_14_sheet052.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ-1（0.13）→ ညောင်ကန်မူ (ပ)
+148:3	Jātakapāḷi(Paṭhamo bhāgo)	မိုးထိ	否	0.263	096.txt	မိုးထိမူ	同基础本 mula_ku_14：截图确认	နိဿယ-1（0.13）→ ညောင်ကန်မူ (ပ)
+149:3	Mahāniddesapāḷi	မိုးထိ	是	0.894	mula_ku_16.html	မိုးထိမူ (ပ)	全文比对	နိဿယ（0.45）→ မိုးထိမူ (ပ); miuthi-မိုးထိ（0.06）→ မိုးထိမူ (ပ)
+149:3	Mahāniddesapāḷi	မိုးထိ	是	0.894	mula_ku_16_sheet054.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.45）→ မိုးထိမူ (ပ); miuthi-မိုးထိ（0.06）→ မိုးထိမူ (ပ)
+149:3	Mahāniddesapāḷi	မိုးထိ	是	0.894	mula_ku_16_sheet055.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.45）→ မိုးထိမူ (ပ); miuthi-မိုးထိ（0.06）→ မိုးထိမူ (ပ)
+149:3	Mahāniddesapāḷi	မိုးထိ	是	0.894	098.txt	မိုးထိမူ (ပ)	同基础本 mula_ku_16：全文比对	နိဿယ（0.45）→ မိုးထိမူ (ပ); miuthi-မိုးထိ（0.06）→ မိုးထိမူ (ပ)
+150:3	Cūḷaniddesapāḷi	မိုးထိ	是	0.938	mula_ku_17.html	မိုးထိမူ	全文比对	နိဿယ（0.91）→ မိုးထိမူ
+150:3	Cūḷaniddesapāḷi	မိုးထိ	是	0.938	mula_ku_17_sheet056.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.91）→ မိုးထိမူ
+150:3	Cūḷaniddesapāḷi	မိုးထိ	是	0.938	099.txt	မိုးထိမူ	同基础本 mula_ku_17：全文比对	နိဿယ（0.91）→ မိုးထိမူ
+151:3	Paṭisambhidāmaggapāḷi	သာသနာရေး	是	0.937	mula_ku_18_sheet057.html	သာသနာရေးမူ	palimyanmarpitaka 标签	နိဿယ（0.64）→ သာသနာရေးမူ
+151:3	Paṭisambhidāmaggapāḷi	သာသနာရေး?	否	0.667	mula_ku_18.html	သာသနာရေးမူ?	释文对照 0.678（相近）	နိဿယ（0.64）→ သာသနာရေးမူ
+151:3	Paṭisambhidāmaggapāḷi	သာသနာရေး?	否	0.667	100.txt	သာသနာရေးမူ?	同基础本 mula_ku_18：释文对照 0.678（相近）	နိဿယ（0.64）→ သာသနာရေးမူ
+152:3	Milindapañhapāḷi	မိုးထိ	否	0.417	mula_ku_19_sheet058.html	မိုးထိမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.87）→ အာဒိစ္စဝံသမူ
+152:3	Milindapañhapāḷi	မိုးထိ	否	0.417	mula_ku_19_sheet059.html	မိုးထိမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.87）→ အာဒိစ္စဝံသမူ
+152:3	Milindapañhapāḷi	အာဒိစ္စဝံသ	是	0.683	mula_ku_19_sheet522.html	အာဒိစ္စဝံသမူ	palimyanmarpitaka 标签	နိဿယ（0.87）→ အာဒိစ္စဝံသမူ
+152:3	Milindapañhapāḷi	版本未知（mula_ku_19）	否	0.478	mula_ku_19.html	版本未知（mula_ku_19）	释文对照 0.397（不同）	နိဿယ（0.87）→ အာဒိစ္စဝံသမူ
+152:3	Milindapañhapāḷi	版本未知（mula_ku_19）	否	0.478	101.txt	版本未知（mula_ku_19）	同基础本 mula_ku_19：释文对照 0.397（不同）	နိဿယ（0.87）→ အာဒိစ္စဝံသမူ
+153:3	Nettippakaraṇapāḷi	မိုးထိ	是	0.929	mula_ku_20.html	မိုးထိမူ	全文比对	နိဿယ（0.98）→ မိုးထိမူ
+153:3	Nettippakaraṇapāḷi	မိုးထိ	是	0.929	mula_ku_20_sheet060.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.98）→ မိုးထိမူ
+153:3	Nettippakaraṇapāḷi	မိုးထိ	是	0.929	102.txt	မိုးထိမူ	同基础本 mula_ku_20：全文比对	နိဿယ（0.98）→ မိုးထိမူ
+154:3	Khuddakapāṭhapāḷi	မိုးထိ	是	0.941	mula_ku_01.html	မိုးထိမူ	全文比对	နိဿယ（0.65）→ မိုးထိမူ
+154:3	Khuddakapāṭhapāḷi	မိုးထိ	是	0.941	mula_ku_01_sheet036.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.65）→ မိုးထိမူ
+154:3	Khuddakapāṭhapāḷi	မိုးထိ	是	0.941	083.txt	မိုးထိမူ	同基础本 mula_ku_01：全文比对	နိဿယ（0.65）→ မိုးထိမူ
+155:3	Peṭakopadesapāḷi	မိုးထိ	是	0.921	mula_ku_21.html	မိုးထိမူ	全文比对	နိဿယ（0.99）→ မိုးထိမူ
+155:3	Peṭakopadesapāḷi	မိုးထိ	是	0.921	mula_ku_21_sheet061.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.99）→ မိုးထိမူ
+155:3	Peṭakopadesapāḷi	မိုးထိ	是	0.921	103.txt	မိုးထိမူ	同基础本 mula_ku_21：全文比对	နိဿယ（0.99）→ မိုးထိမူ
+157:3	Udānapāḷi	မိုးထိ	否	0.432	mula_ku_03.html	မိုးထိမူ	截图确认	miuthi-မိုးထိ（0.85）→ သဇ္ဇနောဒယ
+157:3	Udānapāḷi	မိုးထိ	否	0.432	mula_ku_03_sheet038.html	မိုးထိမူ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.85）→ သဇ္ဇနောဒယ
+157:3	Udānapāḷi	မိုးထိ	否	0.432	085.txt	မိုးထိမူ	同基础本 mula_ku_03：截图确认	miuthi-မိုးထိ（0.85）→ သဇ္ဇနောဒယ
+157:3	Udānapāḷi	သဇ္ဇနောဒယ	是	0.912	mula_ku_03_sheet519.html	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	miuthi-မိုးထိ（0.85）→ သဇ္ဇနောဒယ
+158:3	Itivuttakapāḷi	မိုးထိ	否	0.297	mula_ku_04.html	မိုးထိမူ	全文比对	နိဿယ（0.69）→ သဇ္ဇနောဒယ
+158:3	Itivuttakapāḷi	မိုးထိ	否	0.297	mula_ku_04_sheet039.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.69）→ သဇ္ဇနောဒယ
+158:3	Itivuttakapāḷi	မိုးထိ	否	0.297	086.txt	မိုးထိမူ	20字片段 0.443	နိဿယ（0.69）→ သဇ္ဇနောဒယ
+158:3	Itivuttakapāḷi	သဇ္ဇနောဒယ	是	0.886	mula_ku_04_sheet520.html	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	နိဿယ（0.69）→ သဇ္ဇနောဒယ
+159:3	Suttanipātapāḷi	မိုးထိ	是	0.956	mula_ku_05.html	မိုးထိမူ	全文比对	နိဿယ（0.58）→ မိုးထိမူ
+159:3	Suttanipātapāḷi	မိုးထိ	是	0.956	mula_ku_05_sheet040.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.58）→ မိုးထိမူ
+159:3	Suttanipātapāḷi	မိုးထိ	是	0.956	087.txt	မိုးထိမူ	同基础本 mula_ku_05：全文比对	နိဿယ（0.58）→ မိုးထိမူ
+159:3	Suttanipātapāḷi	သဇ္ဇနောဒယ	否	0.406	mula_ku_05_sheet521.html	သဇ္ဇနောဒယ	palimyanmarpitaka 标签	နိဿယ（0.58）→ မိုးထိမူ
+160:3	Vimānavatthupāḷi	မိုးထိ	是	0.844	mula_ku_06.html	မိုးထိမူ	全文比对	နိဿယ（0.96）→ မိုးထိမူ (ပ)
+160:3	Vimānavatthupāḷi	မိုးထိ	是	0.844	mula_ku_06_sheet041.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.96）→ မိုးထိမူ (ပ)
+160:3	Vimānavatthupāḷi	မိုးထိ	是	0.844	088.txt	မိုးထိမူ	同基础本 mula_ku_06：全文比对	နိဿယ（0.96）→ မိုးထိမူ (ပ)
+161:3	Petavatthupāḷi	မိုးထိ	是	0.845	mula_ku_07.html	မိုးထိမူ	全文比对	နိဿယ（0.87）→ မိုးထိမူ
+161:3	Petavatthupāḷi	မိုးထိ	是	0.845	mula_ku_07_sheet042.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.87）→ မိုးထိမူ
+161:3	Petavatthupāḷi	မိုးထိ	是	0.845	089.txt	မိုးထိမူ	同基础本 mula_ku_07：全文比对	နိဿယ（0.87）→ မိုးထိမူ
+162:3	Theragāthāpāḷi	မိုးထိ	是	0.833	mula_ku_08.html	မိုးထိမူ	全文比对	နိဿယ（0.92）→ မိုးထိမူ
+162:3	Theragāthāpāḷi	မိုးထိ	是	0.833	mula_ku_08_sheet043.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.92）→ မိုးထိမူ
+162:3	Theragāthāpāḷi	မိုးထိ	是	0.833	090.txt	မိုးထိမူ	同基础本 mula_ku_08：全文比对	နိဿယ（0.92）→ မိုးထိမူ
+163:3	Therīgāthāpāḷi	မိုးထိ	是	0.923	mula_ku_09.html	မိုးထိမူ	截图确认	နိဿယ（0.50）→ မိုးထိမူ
+163:3	Therīgāthāpāḷi	မိုးထိ	是	0.923	mula_ku_09_sheet044.html	မိုးထိမူ	palimyanmarpitaka 标签	နိဿယ（0.50）→ မိုးထိမူ
+163:3	Therīgāthāpāḷi	မိုးထိ	是	0.923	091.txt	မိုးထိမူ	同基础本 mula_ku_09：截图确认	နိဿယ（0.50）→ မိုးထိမူ
+164:3	(MN)Mūlapaṇṇāsapāḷi	သာသနာရေး	是	0.919	mula_ma_01_sheet023.html	သာသနာရေးမူ	palimyanmarpitaka 标签	Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.61）→ သာသနာရေးမူ
+164:3	(MN)Mūlapaṇṇāsapāḷi	版本未知（mula_ma_01）	否	0.589	mula_ma_01.html	版本未知（mula_ma_01）	释文对照 0.43（不同）	Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.61）→ သာသနာရေးမူ
+164:3	(MN)Mūlapaṇṇāsapāḷi	版本未知（mula_ma_01）	否	0.589	039.txt	版本未知（mula_ma_01）	同基础本 mula_ma_01：释文对照 0.43（不同）	Sujanābhivaṃsa-သုဇနာဘိဝံသ（0.61）→ သာသနာရေးမူ
+165:3	(MN)Majjhimapaṇṇāsapāḷi	သာသနာရေး	是	0.942	mula_ma_02.html	သာသနာရေးမူ	释文对照 0.709	နိဿယ（0.11）→ သာသနာရေးမူ
+165:3	(MN)Majjhimapaṇṇāsapāḷi	သာသနာရေး	是	0.942	mula_ma_02_sheet024.html	သာသနာရေးမူ	palimyanmarpitaka 标签	နိဿယ（0.11）→ သာသနာရေးမူ
+165:3	(MN)Majjhimapaṇṇāsapāḷi	သာသနာရေး	是	0.942	040.txt	သာသနာရေးမူ	同基础本 mula_ma_02：释文对照 0.709	နိဿယ（0.11）→ သာသနာရေးမူ
+166:3	(MN)Uparipaṇṇāsapāḷi	သာသနာရေး	是	0.837	mula_ma_03_sheet025.html	သာသနာရေးမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.58）→ သာသနာရေးမူ
+166:3	(MN)Uparipaṇṇāsapāḷi	版本未知（mula_ma_03）	否	0.46	mula_ma_03.html	版本未知（mula_ma_03）	释文对照 0.515（不同）	sāsanāre-သာသနာရေး（0.58）→ သာသနာရေးမူ
+166:3	(MN)Uparipaṇṇāsapāḷi	版本未知（mula_ma_03）	否	0.46	041.txt	版本未知（mula_ma_03）	同基础本 mula_ma_03：释文对照 0.515（不同）	sāsanāre-သာသနာရေး（0.58）→ သာသနာရေးမူ
+167:3	(SN)Sagāthāvaggo	သာသနာရေး	是	0.888	mula_sa_01_sheet026.html	သာသနာရေးမူ	palimyanmarpitaka 标签	နိဿယ（0.51）→ သာသနာရေးမူ
+167:3	(SN)Sagāthāvaggo	သာသနာရေး?	否	0.581	mula_sa_01.html	သာသနာရေးမူ?	释文对照 0.593（相近）	နိဿယ（0.51）→ သာသနာရေးမူ
+167:3	(SN)Sagāthāvaggo	သာသနာရေး?	否	0.581	049.txt	သာသနာရေးမူ?	同基础本 mula_sa_01：释文对照 0.593（相近）	နိဿယ（0.51）→ သာသနာရေးမူ
+168:3	(SN)Nidānavaggo	သာသနာရေး	是	0.772	mula_sa_02_sheet027.html	သာသနာရေးမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.64）→ သာသနာရေးမူ
+168:3	(SN)Nidānavaggo	版本未知（mula_sa_02）	否	0.437	mula_sa_02.html	版本未知（mula_sa_02）	释文对照 0.415（不同）	sāsanāre-သာသနာရေး（0.64）→ သာသနာရေးမူ
+168:3	(SN)Nidānavaggo	版本未知（mula_sa_02）	否	0.437	050.txt	版本未知（mula_sa_02）	同基础本 mula_sa_02：释文对照 0.415（不同）	sāsanāre-သာသနာရေး（0.64）→ သာသနာရေးမူ
+169:3	(SN)Khandhavaggo	သာသနာရေး	是	0.841	mula_sa_03_sheet028.html	သာသနာရေးမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.36）→ သာသနာရေးမူ
+169:3	(SN)Khandhavaggo	版本未知（mula_sa_03）	否	0.46	mula_sa_03.html	版本未知（mula_sa_03）	释文对照 0.472（不同）	sāsanāre-သာသနာရေး（0.36）→ သာသနာရေးမူ
+169:3	(SN)Khandhavaggo	版本未知（mula_sa_03）	否	0.46	051.txt	版本未知（mula_sa_03）	同基础本 mula_sa_03：释文对照 0.472（不同）	sāsanāre-သာသနာရေး（0.36）→ သာသနာရေးမူ
+170:3	(SN)Saḷāyatanavaggo	သာသနာရေး	是	0.866	mula_sa_04_sheet029.html	သာသနာရေးမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.55）→ သာသနာရေးမူ
+170:3	(SN)Saḷāyatanavaggo	သာသနာရေး?	否	0.55	mula_sa_04.html	သာသနာရေးမူ?	释文对照 0.566（相近）	sāsanāre-သာသနာရေး（0.55）→ သာသနာရေးမူ
+170:3	(SN)Saḷāyatanavaggo	သာသနာရေး?	否	0.55	052.txt	သာသနာရေးမူ?	同基础本 mula_sa_04：释文对照 0.566（相近）	sāsanāre-သာသနာရေး（0.55）→ သာသနာရေးမူ
+171:3	(SN)Mahāvaggo	သာသနာရေး	是	0.888	mula_sa_05_sheet030.html	သာသနာရေးမူ	palimyanmarpitaka 标签	sāsanāre-သာသနာရေး（0.63）→ သာသနာရေးမူ
+171:3	(SN)Mahāvaggo	သာသနာရေး?	否	0.474	mula_sa_05.html	သာသနာရေးမူ?	释文对照 0.646（相近）	sāsanāre-သာသနာရေး（0.63）→ သာသနာရေးမူ
+171:3	(SN)Mahāvaggo	သာသနာရေး?	否	0.474	053.txt	သာသနာရေးမူ?	同基础本 mula_sa_05：释文对照 0.646（相近）	sāsanāre-သာသနာရေး（0.63）→ သာသနာရေးမူ
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ကြာခံ	否	0.387	tika_bi_01_sheet535.html	ကြာခံ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဂူကြီး	否	0.384	tika_bi_01_sheet328.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဂူကြီး	否	0.384	tika_bi_01_sheet329.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01.html	ဘာဋီ (တ)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01_sheet205.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01_sheet204.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01_sheet206.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01_sheet207.html	ဘာဋီမူ (စ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01_sheet525.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_01_sheet524.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+172:3	Dhammasaṅgaṇī-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	150.txt	ဘာဋီမူ (ဒု)	20字片段 0.548	Bhāsāṭīkā-ဘာသာဋီကာ（0.77）→ ဘာဋီမူ (ဒု)
+173:3	Vibhaṅga-mūlaṭīkā	ဂူကြီး	否	0.394	tika_bi_02_01_sheet331.html	ဂူကြီး (စ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.81）→ ဘာဋီမူ (ဒု)
+173:3	Vibhaṅga-mūlaṭīkā	ဂူကြီး	否	0.394	tika_bi_02_01_sheet330.html	ဂူကြီး (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.81）→ ဘာဋီမူ (ဒု)
+173:3	Vibhaṅga-mūlaṭīkā	ဘာသာဋီကာ	是	0.62	tika_bi_02_01_sheet209.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.81）→ ဘာဋီမူ (ဒု)
+173:3	Vibhaṅga-mūlaṭīkā	ဘာသာဋီကာ	是	0.62	tika_bi_02_01_sheet208.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.81）→ ဘာဋီမူ (ဒု)
+173:3	Vibhaṅga-mūlaṭīkā	ဘာသာဋီကာ	是	0.62	tika_bi_02_01_sheet210.html	ဘာဋီမူ (တ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.81）→ ဘာဋီမူ (ဒု)
+173:3	Vibhaṅga-mūlaṭīkā	ဘာသာဋီကာ	是	0.62	152.txt	ဘာဋီမူ (ဒု)	20字片段 0.645	Bhāsāṭīkā-ဘာသာဋီကာ（0.81）→ ဘာဋီမူ (ဒု)
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ကြာခံ	否	0.555	tika_bi_03_sheet536.html	ကြာခံ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.512	tika_bi_03_sheet332.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.512	tika_bi_03_sheet333.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.881	tika_bi_03_sheet213.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.881	tika_bi_03_sheet214.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.881	tika_bi_03_sheet212.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.881	tika_bi_03_sheet215.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.881	tika_bi_03_sheet211.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:4	Dhātukathāpakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.881	154.txt	ဘာဋီ	20字片段 0.344	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ကြာခံ	否	0	tika_bi_03_sheet536.html	ကြာခံ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.48	tika_bi_03_sheet332.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.48	tika_bi_03_sheet333.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_03_sheet213.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_03_sheet214.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_03_sheet212.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_03_sheet215.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	tika_bi_03_sheet211.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:100	Puggalapaññattipakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.888	154.txt	ဘာဋီ	20字片段 0.344	Bhāsāṭīkā-ဘာသာဋီကာ（0.99）→ ဘာဋီ
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ကြာခံ	否	0	tika_bi_03_sheet536.html	ကြာခံ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.493	tika_bi_03_sheet332.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.493	tika_bi_03_sheet333.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.54	tika_bi_03_sheet213.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.54	tika_bi_03_sheet214.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.54	tika_bi_03_sheet212.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.54	tika_bi_03_sheet215.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.54	tika_bi_03_sheet211.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:201	Kathāvatthupakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.54	154.txt	ဘာဋီ	20字片段 0.344	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+174:865	Yamakapakaraṇa-mūlaṭīkā	ကြာခံ	否	0.203	tika_bi_03_sheet536.html	ကြာခံ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.55	tika_bi_03_sheet332.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.55	tika_bi_03_sheet333.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.897	tika_bi_03_sheet213.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.897	tika_bi_03_sheet214.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.897	tika_bi_03_sheet212.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.897	tika_bi_03_sheet215.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.897	tika_bi_03_sheet211.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:865	Yamakapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.897	154.txt	ဘာဋီ	20字片段 0.344	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ကြာခံ	否	0	tika_bi_03_sheet536.html	ကြာခံ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.532	tika_bi_03_sheet332.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဂူကြီး	否	0.532	tika_bi_03_sheet333.html	ဂူကြီး	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.885	tika_bi_03_sheet213.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.885	tika_bi_03_sheet214.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.885	tika_bi_03_sheet212.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.885	tika_bi_03_sheet215.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.885	tika_bi_03_sheet211.html	ဘာဋီ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+174:1059	Paṭṭhānapakaraṇa-mūlaṭīkā	ဘာသာဋီကာ	是	0.885	154.txt	ဘာဋီ	20字片段 0.344	Bhāsāṭīkā-ဘာသာဋီကာ（0.98）→ ဘာဋီ
+178:875	Abhidhammatthavibhāvinīṭīkā	မေဒိနီ	否	0.439	annya_bi_06_sheet539.html	မေဒိနီ	palimyanmarpitaka 标签	နိဿယ（0.96）→ 版本未定
+178:875	Abhidhammatthavibhāvinīṭīkā	မေဒိနီ	否	0.439	annya_bi_06_sheet538.html	မေဒိနီ	palimyanmarpitaka 标签	နိဿယ（0.96）→ 版本未定
+186:3	(DN)Mahāvaggaṭīkā	ဦးပညိဿရ	是	0.571	tika_di_02_sheet198.html	ဦးပညိဿရမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.99）→ ဦးပညိဿရမူ (ပ)
+186:3	(DN)Mahāvaggaṭīkā	ဦးပညိဿရ	是	0.571	tika_di_02_sheet199.html	ဦးပညိဿရမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.99）→ ဦးပညိဿရမူ (ပ)
+188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.908	tika_di_01_02.html	ညောင်ရမ်း (ဒု)	截图确认	နိဿယ（0.99）→ ညောင်ရမ်းမူ (ဒု)
+188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.908	tika_di_01_02_sheet195.html	ညောင်ရမ်းမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.99）→ ညောင်ရမ်းမူ (ဒု)
+188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.908	tika_di_01_02_sheet194.html	ညောင်ရမ်းမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.99）→ ညောင်ရမ်းမူ (ဒု)
+188:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.908	037.txt	ညောင်ရမ်း (ဒု)	同基础本 tika_di_01_02：截图确认	နိဿယ（0.99）→ ညောင်ရမ်းမူ (ဒု)
+189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.863	tika_di_01_03.html	ညောင်ရမ်း (စ)	截图确认	နိဿယ（0.97）→ ညောင်ရမ်းမူ (စ)
+189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.863	tika_di_01_03_sheet196.html	ညောင်ရမ်းမူ (တ)	palimyanmarpitaka 标签	နိဿယ（0.97）→ ညောင်ရမ်းမူ (စ)
+189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.863	tika_di_01_03_sheet197.html	ညောင်ရမ်းမူ (စ)	palimyanmarpitaka 标签	နိဿယ（0.97）→ ညောင်ရမ်းမူ (စ)
+189:3	(DN)Sīlakkhandhavaggaabhinavaṭīkā	ညောင်ရမ်း	是	0.863	038.txt	ညောင်ရမ်း (စ)	同基础本 tika_di_01_03：截图确认	နိဿယ（0.97）→ ညောင်ရမ်းမူ (စ)
+203:3	Khuddasikkhā	ဘာသာဋီကာ	是	0.663	annya_vi_05_01_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	နိဿယ（0.52）→ ဘာသာဋီကာ
+204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	ရှေး	否	0.575	tika_vi_01_sheet528.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.63）→ 版本未定
+204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	ရှေး	否	0.575	tika_vi_01_sheet527.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.63）→ 版本未定
+204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	ရှေး	否	0.575	tika_vi_01_sheet534.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.63）→ 版本未定
+204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	版本未知（bio 012）	是	0.735	012.txt	版本未知（bio 012）	释文对照 0.442（不同）	နိဿယ（0.63）→ 版本未定
+204:3	Sāratthadīpanī-ṭīkā (paṭhamo bhāgo)	版本未知（tika_vi_01）	否	0.603	tika_vi_01.html	版本未知（tika_vi_01）	截图与全文均未确认	နိဿယ（0.63）→ 版本未定
+205:3	(SAD) Pārājika-ṭīkā	ရှေး	是	0.969	tika_vi_02_sheet529.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.37）→ ရှေးမူ
+205:3	(SAD) Pārājika-ṭīkā	ရှေး	是	0.969	tika_vi_02_sheet530.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.37）→ ရှေးမူ
+205:3	(SAD) Pārājika-ṭīkā	ရှေး	是	0.969	tika_vi_02_sheet531.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.37）→ ရှေးမူ
+205:3	(SAD) Pārājika-ṭīkā	版本未知（bio 013）	否	0.69	013.txt	版本未知（bio 013）	释文对照 0.354（不同）	နိဿယ（0.37）→ ရှေးမူ
+206:3	(SAD) Pācittiya-ṭīkā	ရှေး	否	0.671	tika_vi_03_sheet533.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.02）→ 版本未定
+206:3	(SAD) Pācittiya-ṭīkā	ရှေး	否	0.671	tika_vi_03_sheet532.html	ရှေးမူ	palimyanmarpitaka 标签	နိဿယ（0.02）→ 版本未定
+206:3	(SAD) Pācittiya-ṭīkā	版本未知（bio 014）	是	0.922	014.txt	版本未知（bio 014）	未匹配	နိဿယ（0.02）→ 版本未定
+207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.811	annya_vi_01_02_sheet093.html	ဘာဋီမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.811	annya_vi_01_02_sheet094.html	ဘာဋီမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.811	annya_vi_01_02_sheet429.html	ဘာသာဋီကာ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.811	annya_vi_01_02_sheet430.html	ဘာသာဋီကာ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+207:1215	Kaṅkhāvitaraṇī-aṭṭhakathā	ဘာသာဋီကာ	是	0.811	015.txt	ဘာဋီမူ (ပ)	释文对照 0.945	Bhāsāṭīkā-ဘာသာဋီကာ（0.94）→ ဘာသာဋီကာ（据 channel 名）
+208:3	Vinayasaṅgaha-aṭṭhakathā	မလှိုင်ဆရာတော်	否	0.593	annya_vi_02_sheet096.html	မလှိုင်ဆရာတော်မူ (ဒု)	palimyanmarpitaka 标签	malhiuငacharātoa（0.92）→ 版本未定
+208:3	Vinayasaṅgaha-aṭṭhakathā	မလှိုင်ဆရာတော်	否	0.593	annya_vi_02_sheet095.html	မလှိုင်ဆရာတော်မူ (ပ)	palimyanmarpitaka 标签	malhiuငacharātoa（0.92）→ 版本未定
+208:3	Vinayasaṅgaha-aṭṭhakathā	မလှိုင်ဆရာတော်?	是	0.894	016.txt	မလှိုင်ဆရာတော်မူ (ပ)?	释文对照 0.69（相近）	malhiuငacharātoa（0.92）→ 版本未定
+209:3	Vajirabuddhi-ṭīkā	ဆင်တဲ	是	0.881	tika_vi_04_sheet191.html	ဆင်တဲမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:3	Vajirabuddhi-ṭīkā	ဆင်တဲ	是	0.881	tika_vi_04_sheet190.html	ဆင်တဲမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:3	Vajirabuddhi-ṭīkā	ဆင်တဲ	是	0.881	017.txt	ဆင်တဲမူ (ဒု)	20字片段 0.557	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:166	Pārājikavaṇṇanā	ဆင်တဲ	是	0.95	tika_vi_04_sheet191.html	ဆင်တဲမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:166	Pārājikavaṇṇanā	ဆင်တဲ	是	0.95	tika_vi_04_sheet190.html	ဆင်တဲမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:166	Pārājikavaṇṇanā	ဆင်တဲ	是	0.95	017.txt	ဆင်တဲမူ (ဒု)	20字片段 0.557	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:992	Pācittiyavaṇṇanā	ဆင်တဲ	是	0.942	tika_vi_04_sheet191.html	ဆင်တဲမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ ဆင်တဲမူ (ဒု)
+209:992	Pācittiyavaṇṇanā	ဆင်တဲ	是	0.942	tika_vi_04_sheet190.html	ဆင်တဲမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ ဆင်တဲမူ (ဒု)
+209:992	Pācittiyavaṇṇanā	ဆင်တဲ	是	0.942	017.txt	ဆင်တဲမူ (ဒု)	20字片段 0.557	arhaငaindāsabha（0.99）→ ဆင်တဲမူ (ဒု)
+209:1708	Mahāvaggavaṇṇanā	ဆင်တဲ	是	0.955	tika_vi_04_sheet191.html	ဆင်တဲမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:1708	Mahāvaggavaṇṇanā	ဆင်တဲ	是	0.955	tika_vi_04_sheet190.html	ဆင်တဲမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:1708	Mahāvaggavaṇṇanā	ဆင်တဲ	是	0.955	017.txt	ဆင်တဲမူ (ဒု)	20字片段 0.557	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:2217	Cūḷavaggavaṇṇanā	ဆင်တဲ	是	0.931	tika_vi_04_sheet191.html	ဆင်တဲမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:2217	Cūḷavaggavaṇṇanā	ဆင်တဲ	是	0.931	tika_vi_04_sheet190.html	ဆင်တဲမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:2217	Cūḷavaggavaṇṇanā	ဆင်တဲ	是	0.931	017.txt	ဆင်တဲမူ (ဒု)	20字片段 0.557	arhaငaindāsabha（0.98）→ ဆင်တဲမူ (ဒု)
+209:2428	Parivāravaṇṇanā	ဆင်တဲ	是	0.945	tika_vi_04_sheet191.html	ဆင်တဲမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ ဆင်တဲမူ (ဒု)
+209:2428	Parivāravaṇṇanā	ဆင်တဲ	是	0.945	tika_vi_04_sheet190.html	ဆင်တဲမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ ဆင်တဲမူ (ဒု)
+209:2428	Parivāravaṇṇanā	ဆင်တဲ	是	0.945	017.txt	ဆင်တဲမူ (ဒု)	20字片段 0.557	arhaငaindāsabha（0.99）→ ဆင်တဲမူ (ဒု)
+210:3	Bhikkhuvibhaṅgavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.599	tika_vi_05.html	အရှင်ဣန္ဒာသဘမူ (ပ)	全文比对	arhaငaindāsabha（1.00）→ အရှင်ဣန္ဒာသဘမူ (ပ)
+210:3	Bhikkhuvibhaṅgavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.599	tika_vi_05_sheet188.html	အရှင်ဣန္ဒာသဘမူ (ပ)	palimyanmarpitaka 标签	arhaငaindāsabha（1.00）→ အရှင်ဣန္ဒာသဘမူ (ပ)
+210:3	Bhikkhuvibhaṅgavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.599	018.txt	အရှင်ဣန္ဒာသဘမူ (ပ)	同基础本 tika_vi_05：全文比对	arhaငaindāsabha（1.00）→ အရှင်ဣန္ဒာသဘမူ (ပ)
+210:1658	Bhikkhunīvibhaṅgavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.91	tika_vi_06.html	အရှင်ဣန္ဒာသဘ (ဒု)	截图确认	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:1658	Bhikkhunīvibhaṅgavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.91	tika_vi_06_sheet189.html	အရှင်ဣန္ဒာသဘမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:1658	Bhikkhunīvibhaṅgavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.91	019.txt	အရှင်ဣန္ဒာသဘ (ဒု)	同基础本 tika_vi_06：截图确认	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:1779	Mahāvaggavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.882	tika_vi_06.html	အရှင်ဣန္ဒာသဘ (ဒု)	截图确认	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:1779	Mahāvaggavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.882	tika_vi_06_sheet189.html	အရှင်ဣန္ဒာသဘမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:1779	Mahāvaggavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.882	019.txt	အရှင်ဣန္ဒာသဘ (ဒု)	同基础本 tika_vi_06：截图确认	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:2431	Cūḷavaggavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.92	tika_vi_06.html	အရှင်ဣန္ဒာသဘ (ဒု)	截图确认	arhaငaindāsabha（1.00）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:2431	Cūḷavaggavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.92	tika_vi_06_sheet189.html	အရှင်ဣန္ဒာသဘမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（1.00）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:2431	Cūḷavaggavaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.92	019.txt	အရှင်ဣန္ဒာသဘ (ဒု)	同基础本 tika_vi_06：截图确认	arhaငaindāsabha（1.00）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:2792	Parivāravaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.906	tika_vi_06.html	အရှင်ဣန္ဒာသဘ (ဒု)	截图确认	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:2792	Parivāravaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.906	tika_vi_06_sheet189.html	အရှင်ဣန္ဒာသဘမူ (ဒု)	palimyanmarpitaka 标签	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+210:2792	Parivāravaṇṇanā	အရှင်ဣန္ဒာသဘ	是	0.906	019.txt	အရှင်ဣန္ဒာသဘ (ဒု)	同基础本 tika_vi_06：截图确认	arhaငaindāsabha（0.99）→ အရှင်ဣန္ဒာသဘမူ (ဒု)
+212:2	Kaṅkhāvitaraṇīpurāṇa-ṭīkā	အရှင်ပညာဓိက-ကင်္ခါဋီဟော	是	0.928	annya_vi_01_03_sheet437.html	အရှင်ပညာဓိက-ကင်္ခါဋီဟော	palimyanmarpitaka 标签	နိဿယ（0.95）→ အရှင်ပညာဓိက-ကင်္ခါဋီဟော
+212:671	Kaṅkhāvitaraṇī-abhinavaṭīkā	ပခုက္ကူ	是	0.792	annya_vi_01_04_sheet192.html	ပခုက္ကူမူ (ပ)	palimyanmarpitaka 标签	နိဿယ（0.99）→ ပခုက္ကူမူ (ဒု)
+212:671	Kaṅkhāvitaraṇī-abhinavaṭīkā	ပခုက္ကူ	是	0.792	annya_vi_01_04_sheet193.html	ပခုက္ကူမူ (ဒု)	palimyanmarpitaka 标签	နိဿယ（0.99）→ ပခုက္ကူမူ (ဒု)
+213:3	(VN)Pārājikapāḷi	ပခုက္ကူ	否	0.644	mula_vi_01_pakhokku.html	ပခုက္ကူမူ	palimyanmarpitaka 标签	bhurākrī（0.51）→ ဘုရားကြီးမူ?; Bhāsāṭīkā-ဘာသာဋီကာ（0.37）→ ဘာသာဋီကာ
+213:3	(VN)Pārājikapāḷi	ဘာသာဋီကာ	是	0.896	mula_vi_01_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	bhurākrī（0.51）→ ဘုရားကြီးမူ?; Bhāsāṭīkā-ဘာသာဋီကာ（0.37）→ ဘာသာဋီကာ
+213:3	(VN)Pārājikapāḷi	ဘုရားကြီး	否	0.68	mula_vi_01_bhurakyi.html	ဘုရားကြီးမူ	palimyanmarpitaka 标签	bhurākrī（0.51）→ ဘုရားကြီးမူ?; Bhāsāṭīkā-ဘာသာဋီကာ（0.37）→ ဘာသာဋီကာ
+213:3	(VN)Pārājikapāḷi	ဘုရားကြီး?	是	0.998	mula_vi_01.html	ဘုရားကြီးမူ?	释文对照 0.562（相近）	bhurākrī（0.51）→ ဘုရားကြီးမူ?; Bhāsāṭīkā-ဘာသာဋီကာ（0.37）→ ဘာသာဋီကာ
+213:3	(VN)Pārājikapāḷi	ဘုရားကြီး?	是	0.998	001.txt	ဘုရားကြီးမူ?	同基础本 mula_vi_01：释文对照 0.562（相近）	bhurākrī（0.51）→ ဘုရားကြီးမူ?; Bhāsāṭīkā-ဘာသာဋီကာ（0.37）→ ဘာသာဋီကာ
+214:3	(VN)Pācittiyapāḷi	ဘာသာဋီကာ	是	0.859	mula_vi_02_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.34）→ ဘာသာဋီကာ
+214:3	(VN)Pācittiyapāḷi	ဘုရားကြီး	否	0.385	mula_vi_02.html	ဘုရားကြီးမူ	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.34）→ ဘာသာဋီကာ
+214:3	(VN)Pācittiyapāḷi	ဘုရားကြီး	否	0.385	mula_vi_02_bhurakyi.html	ဘုရားကြီးမူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.34）→ ဘာသာဋီကာ
+214:3	(VN)Pācittiyapāḷi	ဘုရားကြီး	否	0.385	002.txt	ဘုရားကြီးမူ	同基础本 mula_vi_02：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.34）→ ဘာသာဋီကာ
+215:3	(VN)Mahāvaggapāḷi	ဘာသာဋီကာ	是	0.944	mula_vi_03_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.18）→ ဘာသာဋီကာ; နိဿယ-2（0.16）→ ဘာသာဋီကာ
+215:3	(VN)Mahāvaggapāḷi	ဝေယံဘုံသာ	否	0.528	mula_vi_03.html	ဝေယံဘုံသာမူ (ဒု)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.18）→ ဘာသာဋီကာ; နိဿယ-2（0.16）→ ဘာသာဋီကာ
+215:3	(VN)Mahāvaggapāḷi	ဝေယံဘုံသာ	否	0.528	mula_vi_03_sheet006.html	ဝေယံဘုံသာမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.18）→ ဘာသာဋီကာ; နိဿယ-2（0.16）→ ဘာသာဋီကာ
+215:3	(VN)Mahāvaggapāḷi	ဝေယံဘုံသာ	否	0.528	mula_vi_03_sheet007.html	ဝေယံဘုံသာမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.18）→ ဘာသာဋီကာ; နိဿယ-2（0.16）→ ဘာသာဋီကာ
+215:3	(VN)Mahāvaggapāḷi	ဝေယံဘုံသာ	否	0.528	003.txt	ဝေယံဘုံသာမူ (ဒု)	同基础本 mula_vi_03：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.18）→ ဘာသာဋီကာ; နိဿယ-2（0.16）→ ဘာသာဋီကာ
+216:3	(VN)Cūḷavaggapāḷi	စံကျောင်း	否	0.366	mula_vi_04.html	စံကျောင်းမူ (ဒု)	截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.30）→ ဘာသာဋီကာ
+216:3	(VN)Cūḷavaggapāḷi	စံကျောင်း	否	0.366	mula_vi_04_sheet010.html	စံကျောင်းမူ (ဒု)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.30）→ ဘာသာဋီကာ
+216:3	(VN)Cūḷavaggapāḷi	စံကျောင်း	否	0.366	mula_vi_04_sheet009.html	စံကျောင်းမူ (ပ)	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.30）→ ဘာသာဋီကာ
+216:3	(VN)Cūḷavaggapāḷi	စံကျောင်း	否	0.366	004.txt	စံကျောင်းမူ (ဒု)	同基础本 mula_vi_04：截图确认	Bhāsāṭīkā-ဘာသာဋီကာ（0.30）→ ဘာသာဋီကာ
+216:3	(VN)Cūḷavaggapāḷi	ဘာသာဋီကာ	是	0.869	mula_vi_04_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.30）→ ဘာသာဋီကာ
+217:3	(VN)Parivārapāḷi	ဘာသာဋီကာ	是	0.934	mula_vi_05_bhasatika.html	ဘာသာဋီကာ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.21）→ ဘာသာဋီကာ
+217:3	(VN)Parivārapāḷi	သစ်ဆိမ့်	否	0.369	mula_vi_05_sheet012.html	သစ်ဆိမ့်မူ	palimyanmarpitaka 标签	Bhāsāṭīkā-ဘာသာဋီကာ（0.21）→ ဘာသာဋီကာ
+217:3	(VN)Parivārapāḷi	版本未知（mula_vi_05）	否	0.362	mula_vi_05.html	版本未知（mula_vi_05）	释文对照 0.464（不同）	Bhāsāṭīkā-ဘာသာဋီကာ（0.21）→ ဘာသာဋီကာ
+217:3	(VN)Parivārapāḷi	版本未知（mula_vi_05）	否	0.362	005.txt	版本未知（mula_vi_05）	同基础本 mula_vi_05：释文对照 0.464（不同）	Bhāsāṭīkā-ဘာသာဋီကာ（0.21）→ ဘာသာဋီကာ

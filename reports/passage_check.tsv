@@ -1,0 +1,118 @@
+文本	对照本子	版本标签	释文相似度中位数	有效锚点数
+mula_vi_01	mula_vi_01_pakhokku	ပခုက္ကူမူ	0.502	11
+mula_vi_01	mula_vi_01_bhurakyi	ဘုရားကြီးမူ	0.562	9
+mula_vi_01	mula_vi_01_bhasatika	ဘာသာဋီကာ	0.39	9
+mula_vi_05	mula_vi_05_bhasatika	ဘာသာဋီကာ	0.352	8
+mula_vi_05	mula_vi_05_sheet012	သစ်ဆိမ့်မူ	0.464	10
+mula_di_01	mula_di_01_pakhokku	ပခုက္ကူမူ	0.623	11
+mula_di_01	mula_di_01_bhasatika	ဘာသာဋီကာ	0.556	11
+mula_di_01	mula_di_01_sheet014	နေရင်းမူ	0.782	11
+mula_di_03	mula_di_03_pakhokku	ပခုက္ကူမူ	0.448	10
+mula_di_03	mula_di_03_sheet022	နေရင်းမူ	0.397	11
+mula_ma_01	mula_ma_01_sheet023	သာသနာရေးမူ	0.43	11
+mula_ma_02	mula_ma_02_sheet024	သာသနာရေးမူ	0.709	9
+mula_ma_03	mula_ma_03_sheet025	သာသနာရေးမူ	0.515	8
+mula_sa_01	mula_sa_01_sheet026	သာသနာရေးမူ	0.593	9
+mula_sa_02	mula_sa_02_sheet027	သာသနာရေးမူ	0.415	7
+mula_sa_03	mula_sa_03_sheet028	သာသနာရေးမူ	0.472	10
+mula_sa_04	mula_sa_04_sheet029	သာသနာရေးမူ	0.566	12
+mula_sa_05	mula_sa_05_sheet030	သာသနာရေးမူ	0.646	11
+mula_an_01	mula_an_01_sheet031	ဦးပညိဿရမူ (ပ)	0.431	9
+mula_an_01	mula_an_01_sheet516	ဗားကရာမူ	0.47	8
+mula_an_03	mula_an_03_sheet031	ဦးပညိဿရမူ (ပ)	0.401	10
+mula_an_03	mula_an_03_sheet516	ဗားကရာမူ	0.603	9
+mula_an_04	mula_an_04_sheet032	ဦးပညိဿရမူ (ဒု)	0.5	10
+mula_an_04	mula_an_04_sheet516	ဗားကရာမူ	0.749	9
+mula_an_05	mula_an_05_sheet033	ဦးပညိဿရမူ (တ)	0.566	12
+mula_an_05	mula_an_05_sheet517	ဗားကရာမူ	0.597	10
+mula_an_06	mula_an_06_sheet033	ဦးပညိဿရမူ (တ)	0.549	9
+mula_an_06	mula_an_06_sheet517	ဗားကရာမူ	0.75	9
+mula_an_07	mula_an_07_sheet034	ဦးပညိဿရမူ (စ)	0.512	8
+mula_an_07	mula_an_07_sheet517	ဗားကရာမူ	0.781	10
+mula_an_09	mula_an_09_sheet035	ဦးပညိဿရမူ (ပဉ္စ)	0.487	12
+mula_an_09	mula_an_09_sheet518	ဗားကရာမူ	0.634	12
+mula_ku_02	mula_ku_02_sheet037	သင်္ဂဇာမူ	0.878	9
+mula_ku_02	mula_ku_02_sheet523	ပန်းကုံး	0.455	10
+mula_ku_13	mula_ku_13_sheet049	မိုးထိမူ	0.823	8
+mula_ku_15	mula_ku_15_sheet053	မိုးထိမူ	0.838	7
+mula_ku_18	mula_ku_18_sheet057	သာသနာရေးမူ	0.678	12
+mula_ku_19	mula_ku_19_sheet058	မိုးထိမူ (ပ)	None	4
+mula_ku_19	mula_ku_19_sheet059	မိုးထိမူ (ဒု)	None	4
+mula_ku_19	mula_ku_19_sheet522	အာဒိစ္စဝံသမူ	0.397	8
+mula_bi_01	mula_bi_01_sheet062	ထနောင်းဝန်းမူ	0.816	10
+mula_bi_01	mula_bi_01_bhasatika	ဘာသာဋီကာ	0.536	8
+mula_bi_03	mula_bi_03_bhasatika	ဘာသာဋီကာ	None	4
+mula_bi_03	mula_bi_03_sheet066	ဘုံကျော်မူ	0.658	6
+mula_bi_06_01	mula_bi_06_01_sheet070	အရှင်နန္ဒမေဓာမူ (ပ)	0.392	9
+mula_bi_06_02	mula_bi_06_02_sheet071	အရှင်နန္ဒမေဓာမူ (ဒု)	0.413	10
+attha_vi_02	attha_vi_02_sheet084	ဘာဋီမူ (ပ)	0.904	8
+attha_vi_02	attha_vi_02_sheet085	ဘာဋီမူ (ဒု)	0.944	6
+attha_vi_03	attha_vi_03_sheet086	မအူ	0.638	10
+attha_vi_03	attha_vi_03_sheet087	ဘာဋီမူ (ပ)	0.948	6
+attha_vi_03	attha_vi_03_sheet088	ဘာဋီမူ (ဒု)	0.745	6
+attha_vi_04	attha_vi_04_sheet089	ဘာဋီ	0.933	12
+attha_vi_05	attha_vi_05_sheet090	ဘာဋီ	0.955	10
+attha_di_01	attha_di_01_sheet098	ပခုက္ကူမူ (ဒု)	0.518	9
+attha_di_01	attha_di_01_sheet100	နေရင်းမူ (ဒု)	0.443	9
+attha_di_01	attha_di_01_sheet101	ဘာဋီမူ (ပ)	0.371	6
+attha_di_01	attha_di_01_sheet102	ဘာဋီမူ (ဒု)	0.364	6
+attha_di_01	attha_di_01_sheet103	ဘာဋီမူ (တ)	0.409	9
+attha_di_01	attha_di_01_sheet104	ဘာဋီမူ (စ)	None	4
+attha_di_01	attha_di_01_sheet097	ပခုက္ကူမူ (ပ)	None	5
+attha_di_01	attha_di_01_sheet099	နေရင်းမူ (ပ)	None	5
+attha_di_03	attha_di_03_sheet110	ပခုက္ကူ	None	4
+attha_di_03	attha_di_03_sheet111	ဘာဋီ	None	5
+attha_ku_02_01	attha_ku_02_01_sheet133	ပြာသာဒ်မူ (ပ)	None	2
+attha_ku_02_01	attha_ku_02_01_sheet134	ပြာသာဒ်မူ (ဒု)	None	2
+attha_ku_02_02	attha_ku_02_02_sheet136	ပြာသာဒ်မူ (စ)	None	1
+attha_ku_02_02	attha_ku_02_02_sheet135	ပြာသာဒ်မူ (တ)	None	3
+attha_ku_11	attha_ku_11_sheet515	နပသ(ရန်ကုန်)မူ (ဒု)	None	2
+attha_ku_11	attha_ku_11_sheet514	နပသ(ရန်ကုန်)မူ (ပ)	None	2
+attha_ku_12	attha_ku_12_sheet336	မဟာဇေယျမင်းကျောင်း	0.653	6
+attha_ku_12	attha_ku_12_sheet335	ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ (ပထမတွဲ)	0.444	8
+tika_vi_01	tika_vi_01_sheet528	ရှေးမူ	None	1
+tika_vi_01	tika_vi_01_sheet527	ရှေးမူ	None	4
+tika_vi_01	tika_vi_01_sheet534	ရှေးမူ	None	4
+bio:012	tika_vi_01_sheet528	ရှေးမူ	None	5
+bio:012	tika_vi_01_sheet527	ရှေးမူ	0.442	6
+bio:012	tika_vi_01_sheet534	ရှေးမူ	0.404	6
+bio:013	tika_vi_02_sheet529	ရှေးမူ	0.354	6
+bio:013	tika_vi_02_sheet530	ရှေးမူ	None	4
+bio:013	tika_vi_02_sheet531	ရှေးမူ	None	3
+bio:014	tika_vi_02_sheet529	ရှေးမူ	None	2
+bio:014	tika_vi_02_sheet530	ရှေးမူ	None	2
+bio:014	tika_vi_02_sheet531	ရှေးမူ	None	3
+bio:015	annya_vi_01_02_sheet093	ဘာဋီမူ (ပ)	0.945	6
+bio:015	annya_vi_01_02_sheet094	ဘာဋီမူ (ဒု)	0.619	9
+bio:015	annya_vi_01_02_sheet429	ဘာသာဋီကာ (ပ)	0.938	6
+bio:015	annya_vi_01_02_sheet430	ဘာသာဋီကာ (ဒု)	0.781	8
+bio:016	annya_vi_02_sheet096	မလှိုင်ဆရာတော်မူ (ဒု)	0.333	7
+bio:016	annya_vi_02_sheet095	မလှိုင်ဆရာတော်မူ (ပ)	0.69	7
+bio:113	attha_ku_08_01_sheet146	မိုးထိမူ (ပ)	None	4
+bio:113	attha_ku_08_01_sheet147	မိုးထိမူ (ဒု)	None	2
+bio:114	attha_ku_08_02_sheet148	မိုးထိမူ (တ)	None	4
+bio:114	attha_ku_08_02_sheet149	မိုးထိမူ (စ)	None	5
+bio:118	attha_ku_12_sheet336	မဟာဇေယျမင်းကျောင်း	None	2
+bio:118	attha_ku_12_sheet335	ဗုဒ္ဓဝသအဋ္ဌကထာ နိဿယမူ (ပထမတွဲ)	None	2
+bio:120	attha_ku_zat_06_sheet151	ဒန့်တိုင်	None	2
+bio:120	attha_ku_zat_06_sheet157	ဒန့်တိုင်	None	2
+bio:120	attha_ku_zat_06_sheet156	ဒန့်တိုင်	None	3
+bio:120	attha_ku_zat_06_sheet155	ဒန့်တိုင်	None	2
+bio:120	attha_ku_zat_06_sheet154	ဒန့်တိုင်	None	2
+bio:120	attha_ku_zat_06_sheet153	ဒန့်တိုင်	None	2
+bio:120	attha_ku_zat_06_sheet152	ဒန့်တိုင်	None	0
+bio:121	attha_ku_zat_02_sheet510	မဟာဇေယျမင်းကျောင်း	None	4
+bio:122	attha_ku_zat_04_sheet512	မဟာဇေယျမင်းကျောင်း	None	1
+bio:122	attha_ku_zat_04_sheet511	မဟာဇေယျမင်းကျောင်း	None	1
+bio:127	attha_ku_18_01_sheet164	သာသနာရေးမူ (ပ)	None	1
+bio:128	attha_ku_18_01_sheet164	သာသနာရေးမူ (ပ)	None	2
+bio:136	mula_bi_03_bhasatika	ဘာသာဋီကာ	0.51	8
+bio:136	mula_bi_03_sheet066	ဘုံကျော်မူ	0.63	9
+bio:139	mula_bi_06_01_sheet070	အရှင်နန္ဒမေဓာမူ (ပ)	0.321	7
+bio:140	mula_bi_06_02_sheet071	အရှင်နန္ဒမေဓာမူ (ဒု)	None	5
+bio:142	mula_bi_07_01_sheet072	အရှင်နန္ဒမေဓာမူ (ပ)	0.42	6
+bio:142	mula_bi_07_01_sheet073	အရှင်နန္ဒမေဓာမူ (ဒု)	0.378	7
+bio:142	mula_bi_07_01_sheet074	အရှင်နန္ဒမေဓာမူ (တ)	None	3
+bio:144	mula_bi_07_01_sheet072	အရှင်နန္ဒမေဓာမူ (ပ)	0.485	7
+bio:144	mula_bi_07_01_sheet073	အရှင်နန္ဒမေဓာမူ (ဒု)	0.469	7
+bio:144	mula_bi_07_01_sheet074	အရှင်နန္ဒမေဓာမူ (တ)	None	4
