@@ -76,17 +76,22 @@ def load_base_final():
     return {x["基础本"]: x for x in csv.DictReader(open(ROOT / "reports/base_edition_final.tsv", encoding="utf-8"), delimiter="\t")}
 
 
-def bio_version(x, base_final):
-    """返回 (版本, 置信度)。bio 属于某个 palimyanmarpitaka 基础本时沿用基础本的综合结论（截图 + 全文比对）。"""
-    base = x["对应pmp基础本"][4:] if x["对应pmp基础本"].startswith("pmp/") else ""
-    bf = base_final.get(base)
-    if bf:
-        if bf["综合版本"] == "未知":
-            return "—", "同基础本：截图与全文均未确认"
-        return bf["综合版本"], "同基础本：" + bf["依据"].split("；")[0]
-    if x["置信度"] == "未匹配":
-        return "—", "未匹配"
-    return x["推断版本"], x["置信度"]
+def load_final():
+    """reports/text_edition_final.tsv（edition_inventory.py 产出）：基础本 id / bio:NNN → (版本, 依据)"""
+    return {x["文本"]: (x["版本"], x["依据"]) for x in csv.DictReader(open(ROOT / "reports/text_edition_final.tsv", encoding="utf-8"), delimiter="\t")}
+
+
+FINAL = None
+
+
+def bio_version(x, base_final=None):
+    """返回 (版本, 依据)。证据优先级：段落释文对照 > 截图 > 20 字片段；bio 属于基础本时沿用基础本结论。"""
+    global FINAL
+    FINAL = FINAL or load_final()
+    v, why = FINAL.get("bio:" + x["id"], ("未知", ""))
+    if v == "未知":
+        return "—", why or "未匹配"
+    return v, why
 
 
 def missing_table(em, title):
@@ -105,7 +110,9 @@ def missing_table(em, title):
         cells = []
         for f in pmp:
             if f in base_final:
-                v = base_final[f]["综合版本"]
+                global FINAL
+                FINAL = FINAL or load_final()
+                v = FINAL.get(f, ("未知", ""))[0]
                 cells.append(f"{f}（基础本，{v if v != '未知' else '版本未知'}）")
             else:
                 cells.append(f"{f}（{label.get(f, '')}）")
@@ -142,7 +149,7 @@ def main():
         if qq:
             diff = f"{(int(qq['bio差异字数']) + int(qq['pmp差异字数'])) / (int(qq['bio字数']) + int(qq['pmp字数'])):.2%}"
         rows.append([x["id"], work, base or near, ver, x["得分"], conf, diff])
-    (OUT / "bio.md").write_text(md(["bio", "典籍（缅）", "palimyanmarpitaka 基础本", "推断版本", "20字得分", "依据/置信度", "与基础本字差异率"], rows), encoding="utf-8")
+    (OUT / "bio.md").write_text(md(["bio", "典籍（缅）", "palimyanmarpitaka 基础本", "版本", "20字得分", "依据", "与基础本字差异率"], rows), encoding="utf-8")
 
     wm = tsv("wikipali_edition_map.tsv")
     rows = [[x["book"], x["para"], x["书名"], x["progress"], x["样本章节数"], x["最佳匹配"].split("/")[-1][:34], x["包含度"],
@@ -155,6 +162,7 @@ def main():
 
     rows = [[x["book"], x["书名"], x["channel名"], x["progress"], x["版本"], x["版本置信度"], x["候选文本"]] for x in tsv("completion_candidates.tsv")]
     (OUT / "missing.md").write_text(missing_table(em, title), encoding="utf-8")
+    (OUT / "inventory.md").write_text((ROOT / "work/report_tables/inventory.md").read_text(encoding="utf-8"), encoding="utf-8")
     (OUT / "completion.md").write_text(md(["book", "书名", "channel", "完成度", "版本", "置信度", "可用于补全的文本"], rows), encoding="utf-8")
 
 

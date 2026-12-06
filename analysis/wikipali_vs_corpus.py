@@ -6,6 +6,7 @@
 比对：样本的全部 8-gram（归一化后）在每个语料文件中出现的比例（包含度）。
 
 输出：reports/wikipali_vs_corpus.tsv  每组样本的前 5 个最佳匹配
+     work/wikipali_vs_corpus_all.tsv  每组样本 × 每个文件 包含度 ≥ 0.2 的全部得分
 用法：python3 -I analysis/wikipali_vs_corpus.py
 """
 import bisect
@@ -67,6 +68,12 @@ def main():
             best[k].append((len(gs) / max(total[k], 1), src, rel))
         print("done", rel, file=sys.stderr)
 
+    with open(ROOT / "work/wikipali_vs_corpus_all.tsv", "w", encoding="utf-8") as f:
+        f.write("channel\tbook\tpara\t样本shingle数\t来源\t文件\t包含度\n")
+        for key, lst in best.items():
+            for score, src, rel in lst:
+                if score >= 0.2:
+                    f.write(f"{key[0]}\t{key[1]}\t{key[2]}\t{total[key]}\t{src}\t{rel}\t{round(score, 3)}\n")
     with open(ROOT / "reports/wikipali_vs_corpus.tsv", "w", encoding="utf-8") as f:
         f.write("channel\tchannel名\tbook\tpara\t书名\t样本章节数\t样本shingle数\t名次\t来源\t文件\t包含度\n")
         for key in sorted(groups, key=lambda k: (k[1], k[2], k[0])):

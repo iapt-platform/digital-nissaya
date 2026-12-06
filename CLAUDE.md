@@ -25,6 +25,7 @@
 - WikiPali 一级章节完成度：`GET https://next.wikipali.cc/api/v3/tipitaka-chapter-channels/{book}/{para}?per_page=200`，(book, para) 取自 `wikipali books`；筛 `channel.type=nissaya`、`lang=my`。不要用子章节进度拼接。`wikipali versions` 不含进度。
 - WikiPali 正文只抽样提取（`wikipali get --channel`），不要全量拉取。
 - 版本比对结论见 `reports/版本比对报告.md`（由 `analysis/report_template.md` + `analysis/build_report_tables.py` 生成）。要点：palimyanmarpitaka 带版本本子的标签与 nissaya-app 截图一致（112/114），可当版本证据；判同一版本用 **20 字片段**包含度（同版本 0.4–0.7，异版本 ≤0.1），8 字片段会被共用的巴利原文干扰。
+- 判定两个 nissaya 是否同一版本，证据优先级：段落释文对照（`analysis/passage_check.py`，≥0.70 同版本，0.55–0.70 相近，<0.55 不同）> 截图 > 20 字片段。最终结论在 `reports/text_edition_final.tsv`。归并版本名时忽略册次和“မူ”，ဘာဋီ = ဘာသာဋီကာ。
 - WikiPali 部分 channel 名与文本不符（如增支根本 `sāsanāre` 实为 ဦးပညိဿရမူ），引用 channel 名前先查报告第 4.2 节。
 
 ## 文本格式差异（比对时必须先归一化）

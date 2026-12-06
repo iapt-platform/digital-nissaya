@@ -7,11 +7,9 @@
 1. **bio 与 palimyanmarpitaka 基础本是同一份文本的两个分支。** bio 的 123 个文件中，77 个与 palimyanmarpitaka 的“基础本”（标签为 `မူလနိဿယ`、无版本名的那 99 个文件）双向包含度都在 0.8 以上。逐字比对 83 对文件（约 8100 万字），差异率中位数 1.3%，绝大多数是 1–2 个字的差别。两边页码标记相同，都用巴利原文页；连一些错误也一样，例如双论第三册中误混入了一段藏释（Peṭakopadesa）。
 2. **两者质量各有长短，palimyanmarpitaka 略好。** bio 的问题集中在 Zawgyi→Unicode 转换残留和漏字。palimyanmarpitaka 做过拼写规范化（ါ→ာ），并补上了不少漏字；但 palimyanmarpitaka 也有自己的漏段，bio 也有 palimyanmarpitaka 没有的段落。详见第 5 节。
 3. **palimyanmarpitaka 另有 297 个带版本名的本子，标签可信。**palimyanmarpitaka 的“版本本子”（`_sheetNNN`、`_bhurakyi` 等）与 nissaya-app PDF 截图（正文前两页）逐张对照，版本名一致的有 112/114。所以这些标签可以直接当作版本证据用。
-4. **bio 的版本归属**（以 20 字片段与带版本本子比对）：
-   - 同一版本 54 个，很可能同一版本 23 个；
-   - 相近但不是同一个本子 21 个：主要是律藏根本五本（001–005）、长部根本（028–030）、增支部根本部分分册、几部律藏复注（012、013、015、016）；
-   - palimyanmarpitaka 没有对应版本、无法判定 25 个：中部根本（039–041）、相应部根本（050–053）、长部巴提卡品义注（033）、部分小部义注和本生义注、论藏根本若干册（136、138–140、142、144）等。
-   - 结合 nissaya-app 截图（第 5.5 节），又确认了 6 个基础本及其对应的 bio 文件：律藏波逸提、大品、小品根本，长部大品根本，分别论、论事根本。第 7 节总表已采用综合结论。
+4. **bio 的版本归属。** 综合 20 字片段、截图和段落释文对照三种证据（第 3、5.5 节）：123 个 bio 文件中，版本已定 87 个，与某版本相近、未能确认 11 个，版本未知 25 个。99 个 palimyanmarpitaka 基础本中，已定 75 个，相近 11 个，未知 13 个。
+   - 段落释文对照新确认了几组，例如：长部戒蕴品根本（နေရင်းမူ）、增支根本四、六、七集（ဗားကရာမူ）、法句经根本（သင်္ဂဇာမူ）、所行藏和本生根本第 2 册（မိုးထိမူ）、中部中五十经（သာသနာရေးမူ）。
+   - 也确认了一批不同版本，例如：波罗夷根本基础本（= bio 001）与 app 三种波罗夷都不同；增支一集基础本与 ဗားကရာ 不同；中部根本第一、三册和相应部根本第二、三册与 သာသနာရေး 不同。
 5. **WikiPali 上名为 `နိဿယ`（当时不知道版本）的 channel，共 39 个“书 × channel”组合。** 其中能确定版本的 19 个，很可能的 11 个，无法判定的 9 个。主体是小部根本（မိုးထိမူ）、相应/中部根本（သာသနာရေးမူ）、长部新复注（ညောင်ရမ်းမူ），以及几部律藏复注。详见第 4.1 节。
 6. **WikiPali 有几个 channel 的名字和实际文本不符**，例如：
    - 增支部根本的 `sāsanāre` channel，实际是 ဦးပညိဿရမူ；
@@ -21,6 +19,14 @@
 
    详见第 4.2 节。
 7. **WikiPali 完成度偏低、但另外两个来源有同版本文本的，共 63 条**，可以考虑拿来补全，见第 6 节。最直接的一例：WikiPali 的 `bhurākrī` 波罗夷（完成度 0.51）与 bio 001 / palimyanmarpitaka 基础本 `mula_vi_01` 是同一文本（样本包含度 0.998），可以直接补齐。
+
+8. **WikiPali 已有、但另外两个来源还有别的版本的。** WikiPali 有缅文 nissaya 的 143 个一级章节中，有 62 个在 bio 或 palimyanmarpitaka 中还有 WikiPali 未收录的版本，共 87 个版本条目，见第 6.3 节。较集中的有：
+   - 律藏根本五本（ဘုရားကြီးမူ、ပခုက္ကူမူ、ဝေယံဘုံသာမူ、စံကျောင်းမူ、သစ်ဆိမ့်မူ）；
+   - 长部根本及义注（နေရင်းမူ、ပခုက္ကူမူ）；
+   - 增支根本十一集（ဗားကရာမူ）；
+   - 论藏根本（ထနောင်းဝန်းမူ、ရာဇဂုရုမူ、ဘုံကျော်မူ）；
+   - 论藏复注（ဂူကြီး、ကြာခံ）；
+   - 律藏义注（မအူမူ）。
 
 ## 2. 数据
 
@@ -60,6 +66,16 @@ palimyanmarpitaka 的下载页是 `https://sayadawtejinda.github.io/tipitaka/nis
    - 最佳匹配是带标签本子：直接取该标签。
    - 最佳匹配是 bio 或 palimyanmarpitaka 基础本：沿用第 2 步对它的推断；如果那一步是“相近”或“未匹配”，结果标为不确定，版本名后加 `?`。
 4. **bio ↔ palimyanmarpitaka 基础本的质量比较**：每个字符一行，用 GNU `diff` 求全文差异块，再按块的大小和类型分类。
+5. **段落释文对照**（`analysis/passage_check.py`）：用来裁决第 2 步落在“相近”或“未匹配”的文本。从文本 A 均匀取 12 处，每处以一个长巴利词为锚点，在本子 B 中找到同一锚点，比较其后 150 字释文的相似度，取中位数。用已知案例校准：
+
+   | 情况 | 例子 | 释文相似度 |
+   |---|---|---|
+   | 同一版本 | 小品义注基础本对 ဘာဋီ 本 0.93；Kaṅkhāvitaraṇī 的 ဘာဋီ 与 ဘာသာဋီကာ 两份录入 0.95 | 0.93–0.95 |
+   | 同一版本、个别增补 | 增支根本四集对 ဗားကရာမူ | 0.75 |
+   | 不同版本 | 波罗夷根本基础本对 ပခုက္ကူ、ဘာသာဋီကာ | 0.39–0.50 |
+
+   判定：≥ 0.70 为同一版本，0.55–0.70 为相近，< 0.55 为不同版本。各项证据的优先级是：**段落释文对照 > 截图 > 20 字片段**。各文本的最终结论见 `reports/text_edition_final.tsv`；第 6.2、6.3、7 节都用这个结论。
+6. **版本名归并**：忽略册次（(ပ)、(ဒု)…）和后缀 ‘မူ’。ဘာဋီ 视同 ဘာသာဋီကာ，因为它是马哈甘达勇本 Bhāsāṭīkā 的简称：nissaya-app 中义注本写作 ဘာဋီ，根本写作 ဘာသာဋီကာ，Kaṅkhāvitaraṇī 两种标签的本子释文相似度为 0.95。
 
 ## 4. WikiPali channel 的版本识别
 
@@ -177,15 +193,42 @@ WikiPali 上不少 channel 的样本与 palimyanmarpitaka 版本本子高度相�
 
 三个来源都没有的书：增支、中部、相应部的复注（181–199），论藏的随复注（175、176），Vinayavinicchaya 及其复注（200、201），Pācityādiyojanā（202），等等。
 
+### 6.3 WikiPali 已有缅文 nissaya、但另外两个来源还有 WikiPali 未收录的版本
+
+按 WikiPali `books` 的一级章节逐行列出，顺序同 `books`。只列 WikiPali 上至少有一个完成度 ≥ 0.02 的缅文 nissaya channel、而 bio 或 palimyanmarpitaka 中还有其他版本的章节；完全没有的见 6.2。
+
+**判断方法**
+- **典籍对应：** palimyanmarpitaka 各典籍和 bio 文件对应到哪个一级章节，是人工核定的（`analysis/edition_inventory.py` 中的 `WORK_MAP`、`BIO_EXTRA`）。
+- **WikiPali 已收录某版本，满足任一条件即可：**
+  1. 该章节某个 channel 的样本，与这个版本的任一文件 8 字片段包含度 ≥ 0.70；
+  2. channel 的推断版本与之同名，“相近（X?）”不算；
+  3. channel 名本身是 Bhāsāṭīkā 或 miuthi，且样本与该版本文件包含度 ≥ 0.45。`sāsanāre` 已证实名不副实，不用这条规则。
+- **样本来源：** v2 进度表里缺样本的 channel（如 144:3、146:3、163:3、214:3、215:3），另用 `wikipali get --channel` 补抽约 8000 字（`analysis/wikipali_extra_samples.py`）。
+
+**表格读法**
+- **“与 WikiPali 现有文本相近”**：最高包含度在 0.55–0.70 之间，可能其实是同一版本的另一份录入，需要人工确认。
+- **“与该版本相近，未确认”**：bio 或基础本只是与该版本相近（释文对照 0.55–0.70），不能算作该版本。
+- **“版本未知（文件）”**：无法命名的版本，以文件代称。bio 与它所属的基础本算同一个。
+- **同一格里的多个文件，** 是同一版本的不同分册或不同录入。
+
+逐文件明细（含是否已收录、最高包含度、版本依据）见 `reports/edition_inventory.tsv`。
+
+{{TABLE_INVENTORY}}
+
 ## 7. bio 文件总表
 
-“palimyanmarpitaka 基础本”一栏为空时，表示该文件不属于 palimyanmarpitaka 基础本；括号里是最接近的 palimyanmarpitaka 文件及包含度。“与基础本字差异率”只对属于基础本的文件计算。
+“palimyanmarpitaka 基础本”一栏为空时，表示该文件不属于 palimyanmarpitaka 基础本；括号里是最接近的 palimyanmarpitaka 文件及包含度。
+
+- **“版本”与“依据”：** 取第 3 节第 5 步的最终结论。“X?” 表示与 X 相近、未确认；“—” 表示版本未知。
+- **“20字得分”：** 仅供参考。
+- **“与基础本字差异率”：** 只对属于基础本的文件计算。
 
 {{TABLE_BIO}}
 
 ## 8. 局限
 
-- **得分依赖录入质量。** 同一版本的两份独立录入，20 字片段包含度只有 0.4–0.7，所以“相近版本(存疑)”里可能混有错误率较高的同一版本。律藏、长部、相应部根本这几组，建议人工抽几段释文对照，或者找到对应 PDF 再确认。
+- **得分依赖录入质量。** 同一版本的两份独立录入，20 字片段包含度只有 0.4–0.7，所以已用段落释文对照复核。释文对照落在 0.55–0.70 的“相近”条目（如增支三、五、九集，相应部根本一、四、五册，无碍解道根本），可能是同一版本的不同印次或修订本，最好对照 PDF 确认。
+- **释文对照只取 12 处。** 锚点词在两边都找不到时（多为分册范围不同），结果记为未定，例如本生义注、长老偈义注的部分 bio 文件。
 - **palimyanmarpitaka 基础本本身没有版本名。** 基础本的版本，只能通过“与某个版本本子相同”来间接推断。palimyanmarpitaka 没有收录的版本（例如中部根本的基础本），本报告无法命名。
 - **WikiPali 样本是每章开头约 300 字。** 一个 channel 如果在同一本书里混用多个版本，可能判断不出来。
 - **截图 OCR 有噪声。** 截图只用于验证 palimyanmarpitaka 标签（112/114 一致），没有直接作为版本判定依据。
@@ -203,5 +246,8 @@ WikiPali 上不少 channel 的样本与 palimyanmarpitaka 版本本子高度相�
 | WikiPali 样本 ↔ 来源 | `analysis/wikipali_vs_corpus.py` | `reports/wikipali_vs_corpus.tsv` |
 | 版本推断汇总 | `analysis/edition_infer.py` | `reports/edition_map.tsv`、`reports/wikipali_edition_map.tsv` |
 | 截图判定基础本版本 | `analysis/base_vs_screenshots.py` | `reports/base_vs_app_screenshots.tsv`、`reports/base_edition_final.tsv` |
+| 段落释文对照 | `analysis/passage_check.py --all` | `reports/passage_check.tsv` |
+| WikiPali 缺样本 channel 补抽 | `analysis/wikipali_extra_samples.py` | `work/wikipali/extra_samples.json` |
+| 版本清单（6.3）与最终版本结论 | `analysis/edition_inventory.py` | `reports/edition_inventory.tsv`、`reports/text_edition_final.tsv` |
 | 补全候选 | `analysis/completion_candidates.py` | `reports/completion_candidates.tsv` |
 | 报告表格 | `analysis/build_report_tables.py` | 本文第 4、6、7 节 |
